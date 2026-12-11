@@ -1,0 +1,12 @@
+{
+ "TR-INE-Embarcados": {
+  "name": "Passageiros embarcados (N.º) nos aeroportos por Localização geográfica, Tipo de tráfego e Natureza do tráfego; Mensal - INE, Inquérito aos aeroportos e aeródromos",
+  "url": "https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000861&lang=PT",
+  "modified": "2026-11-13"
+ },
+ "TR-INE-Desembarcados": {
+  "name": "Passageiros desembarcados (N.º) nos aeroportos por Localização geográfica, Tipo de tráfego e Natureza do tráfego; Mensal - INE, Inquérito aos aeroportos e aeródromos",
+  "url": "https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000862&lang=PT",
+  "modified": "2026-11-13"
+ }
+}
