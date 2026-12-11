@@ -37,16 +37,14 @@ TARGETS = {
     "AL-Hospedes-PR-Total": r"^AL-Hospedes-PR-Total",
     "AL-Cap-Taxas-Ocupacao": r"^AL-Cap\.?-e-Taxas",
     # Turismo no espaço rural
-    "TER-Dormidas-Ilha": r"^TER-Dormidas-Ilha",
-    "TER-Hospedes-Ilha": r"^TER-Hospedes-Ilha",
-    "TER-Dormidas-PR-Total": r"^TER-Dormidas-PR",
-    "TER-Hospedes-PR-Total": r"^TER-Hospedes-PR",
-    "TER-Cap-Taxas-Ocupacao": r"^TER-Cap",
-    "TER-Proveitos": r"^TER-Prov",
+    "TER": r"^TER\.xlsx$",
+    "TER-Serie": r"^Turismo-no-Espaco-Rural",
+    # Quadros mensais Q1..Q5 (publicados ~dia 9: suspeita de transportes; confirmar)
+    **{f"Q{n}": rf"^Q{n}(?:[-_](?!pesca)[A-Za-z0-9_-]*)?\.xlsx$" for n in range(1, 6)},
 }
 # Transportes: nomes ainda por confirmar; apanha tudo o que pareça transportes.
 TRANSPORT_RE = re.compile(
-    r"(passageir|aeroport|aerona|aere|portos?[-_]|navio|maritim|mercadorias|transport|movimento)",
+    r"(passageir|aeroport|aerona|navio|mercadorias|transportes)",
     re.I,
 )
 SHEET_EXT = (".xlsx", ".xls", ".csv")
@@ -124,6 +122,8 @@ def main() -> int:
             chosen.setdefault(key, f)
 
     RAW.mkdir(parents=True, exist_ok=True)
+    for old in RAW.iterdir():
+        old.unlink()
     manifest = {}
     for key, f in sorted(chosen.items()):
         ext = f["name"].rsplit(".", 1)[1].lower()

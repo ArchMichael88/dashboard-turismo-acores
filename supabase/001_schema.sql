@@ -47,9 +47,7 @@ create table if not exists public.execucoes (
 alter table public.series enable row level security;
 alter table public.ficheiros enable row level security;
 alter table public.execucoes enable row level security;
-drop policy if exists leitura_publica on public.series;
-drop policy if exists leitura_publica on public.ficheiros;
-drop policy if exists leitura_publica on public.execucoes;
+
 create policy leitura_publica on public.series for select to anon, authenticated using (true);
 create policy leitura_publica on public.ficheiros for select to anon, authenticated using (true);
 create policy leitura_publica on public.execucoes for select to anon, authenticated using (true);
@@ -94,19 +92,23 @@ returns void language plpgsql security definer set search_path = '' as $$
 declare n int;
 begin
   perform privado.check_token(p_token);
-  delete from public.series s where s.fonte in (select distinct fonte from privado.staging);
-  insert into public.series (fonte, folha, serie, periodo, valor)
-  select distinct on (fonte, folha, serie, periodo) fonte, folha, serie, periodo, valor
-  from privado.staging order by fonte, folha, serie, periodo;
+  -- Upsert: o SREA só publica os 2 últimos anos, por isso o histórico vai-se acumulando aqui.
+  insert into public.series (fonte, folha, serie, periodo, valor, atualizado_em)
+  select distinct on (fonte, folha, serie, periodo) fonte, folha, serie, periodo, valor, now()
+  from privado.staging order by fonte, folha, serie, periodo
+  on conflict (fonte, folha, serie, periodo)
+  do update set valor = excluded.valor, atualizado_em = excluded.atualizado_em
+  where public.series.valor is distinct from excluded.valor;
   get diagnostics n = row_count;
   delete from privado.staging;
   update public.execucoes set fim = now(), linhas = n
   where id = (select max(id) from public.execucoes);
 end $$;
 
-revoke all on function public.ingest_begin(text, text[], jsonb) from public;
-revoke all on function public.ingest_series(text, jsonb) from public;
-revoke all on function public.ingest_end(text) from public;
+revoke all on function privado.check_token(text) from public;
+revoke all on function public.ingest_begin(text, text[], jsonb) from public, anon, authenticated;
+revoke all on function public.ingest_series(text, jsonb) from public, anon, authenticated;
+revoke all on function public.ingest_end(text) from public, anon, authenticated;
 grant execute on function public.ingest_begin(text, text[], jsonb) to anon;
 grant execute on function public.ingest_series(text, jsonb) to anon;
 grant execute on function public.ingest_end(text) to anon;

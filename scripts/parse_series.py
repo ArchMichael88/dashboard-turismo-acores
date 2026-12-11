@@ -62,7 +62,70 @@ def to_num(v: str) -> float | None:
             return None
 
 
+def parse_srea_mensal(rows: list[list[str]]) -> list[tuple[str, str, float]] | None:
+    """Layout típico SREA: cabeçalho jan..dez; linhas = rótulo (só na 1.ª linha), ano, 12 meses."""
+    for i, row in enumerate(rows[:15]):
+        meses = {j: MESES[c.strip().lower()[:3]] for j, c in enumerate(row)
+                 if c.strip().lower()[:3] in MESES and len(c.strip()) <= 9}
+        if len(meses) >= 6:
+            break
+    else:
+        return None
+    first = min(meses)
+    ycol = first - 1
+    out, label = [], None
+    for r in rows[i + 1:]:
+        if not r:
+            continue
+        lab = " ".join(c.strip() for c in r[:ycol] if c.strip())
+        if lab:
+            if lab.lower().startswith(("nota", "fonte", "notas", "sinais")):
+                break
+            label = lab
+        if ycol < 0 or ycol >= len(r):
+            continue
+        m = re.match(r"^(\d{4})(?:\.0)?$", r[ycol].strip())
+        if not m or not label:
+            continue
+        ano = m.group(1)
+        for j, mes in meses.items():
+            if j < len(r):
+                v = to_num(r[j])
+                if v is not None:
+                    out.append((label, f"{ano}-{mes:02d}", v))
+    return out
+
+
+def parse_trimestral(rows: list[list[str]]) -> list[tuple[str, str, float]] | None:
+    for i, row in enumerate(rows[:15]):
+        tri = {}
+        for j, c in enumerate(row):
+            m = re.match(r"^\s*([1-4])\.?\s*º?\s*trim\.?\s*(\d{4})", c, re.I)
+            if m:
+                tri[j] = f"{m.group(2)}-T{m.group(1)}"
+        if len(tri) >= 4:
+            break
+    else:
+        return None
+    first = min(tri)
+    out = []
+    for r in rows[i + 1:]:
+        lab = " - ".join(c.strip() for c in r[:first] if c.strip())
+        if not lab or lab.lower().startswith(("nota", "fonte")):
+            continue
+        for j, p in tri.items():
+            if j < len(r):
+                v = to_num(r[j])
+                if v is not None:
+                    out.append((lab, p, v))
+    return out
+
+
 def parse_rows(rows: list[list[str]]) -> list[tuple[str, str, float]]:
+    for fn in (parse_srea_mensal, parse_trimestral):
+        res = fn(rows)
+        if res:
+            return res
     out = []
     # 1) períodos em linha de cabeçalho
     best = None
