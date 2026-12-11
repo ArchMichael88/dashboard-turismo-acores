@@ -5,7 +5,7 @@
   "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/AL-Cap.-e-Taxas-de-ocup.-Tot.xlsx",
   "modified": "2026-11-26 17:27",
   "size": "59K",
-  "file": "AL-Cap-Taxas-Ocupacao.xlsx"
+  "file": "AL-Cap-Taxas-Ocupacao/01_2026-11-26.xlsx"
  },
  "AL-Dormidas-Ilha": {
   "folder": "2026/11/",
@@ -13,7 +13,7 @@
   "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/AL-Dormidas-Ilha.xlsx",
   "modified": "2026-11-26 17:25",
   "size": "59K",
-  "file": "AL-Dormidas-Ilha.xlsx"
+  "file": "AL-Dormidas-Ilha/01_2026-11-26.xlsx"
  },
  "AL-Dormidas-PR-Total": {
   "folder": "2026/11/",
@@ -21,7 +21,7 @@
   "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/AL-Dormidas-PR-Total.xlsx",
   "modified": "2026-11-26 17:22",
   "size": "69K",
-  "file": "AL-Dormidas-PR-Total.xlsx"
+  "file": "AL-Dormidas-PR-Total/01_2026-11-26.xlsx"
  },
  "AL-Hospedes-Ilha": {
   "folder": "2026/11/",
@@ -29,7 +29,7 @@
   "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/AL-Hospedes-Ilha.xlsx",
   "modified": "2026-11-26 17:24",
   "size": "59K",
-  "file": "AL-Hospedes-Ilha.xlsx"
+  "file": "AL-Hospedes-Ilha/01_2026-11-26.xlsx"
  },
  "AL-Hospedes-PR-Total": {
   "folder": "2026/11/",
@@ -37,7 +37,7 @@
   "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/AL-Hospedes-PR-Total.xlsx",
   "modified": "2026-11-26 17:21",
   "size": "69K",
-  "file": "AL-Hospedes-PR-Total.xlsx"
+  "file": "AL-Hospedes-PR-Total/01_2026-11-26.xlsx"
  },
  "HT-Cap-Taxas-Ocupacao": {
   "folder": "2026/11/",
@@ -45,7 +45,7 @@
   "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/HT-Cap.-e-Taxas-de-ocup.-Total.xlsx",
   "modified": "2026-11-26 17:09",
   "size": "60K",
-  "file": "HT-Cap-Taxas-Ocupacao.xlsx"
+  "file": "HT-Cap-Taxas-Ocupacao/01_2026-11-26.xlsx"
  },
  "HT-Dormidas-Ilha": {
   "folder": "2026/11/",
@@ -53,7 +53,7 @@
   "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/HT-Dormidas-Ilha.xlsx",
   "modified": "2026-11-26 17:12",
   "size": "60K",
-  "file": "HT-Dormidas-Ilha.xlsx"
+  "file": "HT-Dormidas-Ilha/01_2026-11-26.xlsx"
  },
  "HT-Dormidas-PR-Total": {
   "folder": "2026/11/",
@@ -61,7 +61,7 @@
   "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/HT-Dormidas-PR-Total.xlsx",
   "modified": "2026-11-26 17:18",
   "size": "73K",
-  "file": "HT-Dormidas-PR-Total.xlsx"
+  "file": "HT-Dormidas-PR-Total/01_2026-11-26.xlsx"
  },
  "HT-Hospedes-Ilha": {
   "folder": "2026/11/",
@@ -69,7 +69,7 @@
   "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/HT-Hospedes-Ilha.xlsx",
   "modified": "2026-11-26 17:11",
   "size": "59K",
-  "file": "HT-Hospedes-Ilha.xlsx"
+  "file": "HT-Hospedes-Ilha/01_2026-11-26.xlsx"
  },
  "HT-Hospedes-PR-Total": {
   "folder": "2026/11/",
@@ -77,7 +77,7 @@
   "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/HT-Hospedes-PR-Total.xlsx",
   "modified": "2026-11-26 17:17",
   "size": "69K",
-  "file": "HT-Hospedes-PR-Total.xlsx"
+  "file": "HT-Hospedes-PR-Total/01_2026-11-26.xlsx"
  },
  "HT-Proveitos-Custos": {
   "folder": "2026/11/",
@@ -85,7 +85,7 @@
   "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/HT-Prov.-e-Custos-Total.xlsx",
   "modified": "2026-11-26 17:08",
   "size": "61K",
-  "file": "HT-Proveitos-Custos.xlsx"
+  "file": "HT-Proveitos-Custos/01_2026-11-26.xlsx"
  },
  "HT-TER-AL-Dormidas-PR-Total": {
   "folder": "2026/11/",
@@ -93,7 +93,7 @@
   "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/HT-TER-e-AL-Dormidas-PR-Total.xlsx",
   "modified": "2026-11-26 17:01",
   "size": "69K",
-  "file": "HT-TER-AL-Dormidas-PR-Total.xlsx"
+  "file": "HT-TER-AL-Dormidas-PR-Total/01_2026-11-26.xlsx"
  },
  "TER": {
   "folder": "2026/11/",
@@ -101,7 +101,7 @@
   "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/Turismo-no-Espaco-Rural.xlsx",
   "modified": "2026-11-26 17:28",
   "size": "63K",
-  "file": "TER.xlsx"
+  "file": "TER/01_2026-11-26.xlsx"
  },
  "TR-Mercadorias-Maritimas": {
   "folder": "2026/11/",
@@ -109,7 +109,7 @@
   "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/Entradas-e-saidas-de-mercadorias-por-via-maritima-infranual.xlsx",
   "modified": "2026-10-28 12:17",
   "size": "37K",
-  "file": "TR-Mercadorias-Maritimas.xlsx"
+  "file": "TR-Mercadorias-Maritimas/00_2026-10-28.xlsx"
  },
  "TR-Passageiros-Horta-Madalena": {
   "folder": "2026/01/",
@@ -117,7 +117,7 @@
   "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/01/transportes-Horta-madalena.xlsx",
   "modified": "2026-02-26 11:09",
   "size": "11K",
-  "file": "TR-Passageiros-Horta-Madalena.xlsx"
+  "file": "TR-Passageiros-Horta-Madalena/00_2026-02-26.xlsx"
  },
  "TR-Passageiros-Horta-Madalena-Q3": {
   "folder": "2026/11/",
@@ -125,6 +125,6 @@
   "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/Q3-1.xlsx",
   "modified": "2026-11-25 16:57",
   "size": "11K",
-  "file": "TR-Passageiros-Horta-Madalena-Q3.xlsx"
+  "file": "TR-Passageiros-Horta-Madalena-Q3/00_2026-11-25.xlsx"
  }
 }

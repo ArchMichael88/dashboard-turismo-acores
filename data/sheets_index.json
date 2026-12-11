@@ -2,7 +2,17 @@
  "AL-Cap-Taxas-Ocupacao": [
   {
    "sheet": "AL- Cap.e Taxas de ocup.- Total",
-   "csv": "AL-Cap-Taxas-Ocupacao__AL-_Cap.e_Taxas_de_ocup.-_Total.csv",
+   "versao": "00_2025-12-29",
+   "csv": "AL-Cap-Taxas-Ocupacao__00_2025-12-29__AL-_Cap.e_Taxas_de_ocup.-_Total.csv",
+   "shape": [
+    9,
+    15
+   ]
+  },
+  {
+   "sheet": "AL- Cap.e Taxas de ocup.- Total",
+   "versao": "01_2026-11-26",
+   "csv": "AL-Cap-Taxas-Ocupacao__01_2026-11-26__AL-_Cap.e_Taxas_de_ocup.-_Total.csv",
    "shape": [
     11,
     14
@@ -12,7 +22,17 @@
  "AL-Dormidas-Ilha": [
   {
    "sheet": "AL- Dormidas- Ilha",
-   "csv": "AL-Dormidas-Ilha__AL-_Dormidas-_Ilha.csv",
+   "versao": "00_2025-12-29",
+   "csv": "AL-Dormidas-Ilha__00_2025-12-29__AL-_Dormidas-_Ilha.csv",
+   "shape": [
+    22,
+    16
+   ]
+  },
+  {
+   "sheet": "AL- Dormidas- Ilha",
+   "versao": "01_2026-11-26",
+   "csv": "AL-Dormidas-Ilha__01_2026-11-26__AL-_Dormidas-_Ilha.csv",
    "shape": [
     25,
     15
@@ -22,7 +42,17 @@
  "AL-Dormidas-PR-Total": [
   {
    "sheet": "AL- Dormidas PR - Total",
-   "csv": "AL-Dormidas-PR-Total__AL-_Dormidas_PR_-_Total.csv",
+   "versao": "00_2025-12-29",
+   "csv": "AL-Dormidas-PR-Total__00_2025-12-29__AL-_Dormidas_PR_-_Total.csv",
+   "shape": [
+    48,
+    17
+   ]
+  },
+  {
+   "sheet": "AL- Dormidas PR - Total",
+   "versao": "01_2026-11-26",
+   "csv": "AL-Dormidas-PR-Total__01_2026-11-26__AL-_Dormidas_PR_-_Total.csv",
    "shape": [
     51,
     15
@@ -32,7 +62,17 @@
  "AL-Hospedes-Ilha": [
   {
    "sheet": "AL- Hospedes- Ilha ",
-   "csv": "AL-Hospedes-Ilha__AL-_Hospedes-_Ilha.csv",
+   "versao": "00_2025-12-29",
+   "csv": "AL-Hospedes-Ilha__00_2025-12-29__AL-_Hospedes-_Ilha.csv",
+   "shape": [
+    22,
+    16
+   ]
+  },
+  {
+   "sheet": "AL- Hospedes- Ilha ",
+   "versao": "01_2026-11-26",
+   "csv": "AL-Hospedes-Ilha__01_2026-11-26__AL-_Hospedes-_Ilha.csv",
    "shape": [
     25,
     15
@@ -42,7 +82,17 @@
  "AL-Hospedes-PR-Total": [
   {
    "sheet": "AL- Hospedes PR - Total ",
-   "csv": "AL-Hospedes-PR-Total__AL-_Hospedes_PR_-_Total.csv",
+   "versao": "00_2025-12-29",
+   "csv": "AL-Hospedes-PR-Total__00_2025-12-29__AL-_Hospedes_PR_-_Total.csv",
+   "shape": [
+    48,
+    17
+   ]
+  },
+  {
+   "sheet": "AL- Hospedes PR - Total ",
+   "versao": "01_2026-11-26",
+   "csv": "AL-Hospedes-PR-Total__01_2026-11-26__AL-_Hospedes_PR_-_Total.csv",
    "shape": [
     51,
     15
@@ -52,7 +102,17 @@
  "HT-Cap-Taxas-Ocupacao": [
   {
    "sheet": "HT-Cap. e Taxas de ocup.- Total",
-   "csv": "HT-Cap-Taxas-Ocupacao__HT-Cap._e_Taxas_de_ocup.-_Total.csv",
+   "versao": "00_2025-12-29",
+   "csv": "HT-Cap-Taxas-Ocupacao__00_2025-12-29__HT-Cap._e_Taxas_de_ocup.-_Total.csv",
+   "shape": [
+    10,
+    15
+   ]
+  },
+  {
+   "sheet": "HT-Cap. e Taxas de ocup.- Total",
+   "versao": "01_2026-11-26",
+   "csv": "HT-Cap-Taxas-Ocupacao__01_2026-11-26__HT-Cap._e_Taxas_de_ocup.-_Total.csv",
    "shape": [
     13,
     14
@@ -62,7 +122,17 @@
  "HT-Dormidas-Ilha": [
   {
    "sheet": "HT- Dormidas- Ilha",
-   "csv": "HT-Dormidas-Ilha__HT-_Dormidas-_Ilha.csv",
+   "versao": "00_2025-12-29",
+   "csv": "HT-Dormidas-Ilha__00_2025-12-29__HT-_Dormidas-_Ilha.csv",
+   "shape": [
+    22,
+    16
+   ]
+  },
+  {
+   "sheet": "HT- Dormidas- Ilha",
+   "versao": "01_2026-11-26",
+   "csv": "HT-Dormidas-Ilha__01_2026-11-26__HT-_Dormidas-_Ilha.csv",
    "shape": [
     25,
     15
@@ -72,7 +142,17 @@
  "HT-Dormidas-PR-Total": [
   {
    "sheet": "HT- Dormidas PR - Total",
-   "csv": "HT-Dormidas-PR-Total__HT-_Dormidas_PR_-_Total.csv",
+   "versao": "00_2025-12-29",
+   "csv": "HT-Dormidas-PR-Total__00_2025-12-29__HT-_Dormidas_PR_-_Total.csv",
+   "shape": [
+    48,
+    17
+   ]
+  },
+  {
+   "sheet": "HT- Dormidas PR - Total",
+   "versao": "01_2026-11-26",
+   "csv": "HT-Dormidas-PR-Total__01_2026-11-26__HT-_Dormidas_PR_-_Total.csv",
    "shape": [
     51,
     15
@@ -81,8 +161,18 @@
  ],
  "HT-Hospedes-Ilha": [
   {
+   "sheet": "HT - Hospedes- Ilha",
+   "versao": "00_2025-12-29",
+   "csv": "HT-Hospedes-Ilha__00_2025-12-29__HT_-_Hospedes-_Ilha.csv",
+   "shape": [
+    22,
+    16
+   ]
+  },
+  {
    "sheet": "HT- Hóspedes- Ilha",
-   "csv": "HT-Hospedes-Ilha__HT-_H_spedes-_Ilha.csv",
+   "versao": "01_2026-11-26",
+   "csv": "HT-Hospedes-Ilha__01_2026-11-26__HT-_H_spedes-_Ilha.csv",
    "shape": [
     25,
     15
@@ -92,7 +182,17 @@
  "HT-Hospedes-PR-Total": [
   {
    "sheet": "HT - Hospedes PR - Total",
-   "csv": "HT-Hospedes-PR-Total__HT_-_Hospedes_PR_-_Total.csv",
+   "versao": "00_2025-12-29",
+   "csv": "HT-Hospedes-PR-Total__00_2025-12-29__HT_-_Hospedes_PR_-_Total.csv",
+   "shape": [
+    48,
+    17
+   ]
+  },
+  {
+   "sheet": "HT - Hospedes PR - Total",
+   "versao": "01_2026-11-26",
+   "csv": "HT-Hospedes-PR-Total__01_2026-11-26__HT_-_Hospedes_PR_-_Total.csv",
    "shape": [
     51,
     15
@@ -102,7 +202,17 @@
  "HT-Proveitos-Custos": [
   {
    "sheet": "HT- Prov. e Custos - Total",
-   "csv": "HT-Proveitos-Custos__HT-_Prov._e_Custos_-_Total.csv",
+   "versao": "00_2025-12-29",
+   "csv": "HT-Proveitos-Custos__00_2025-12-29__HT-_Prov._e_Custos_-_Total.csv",
+   "shape": [
+    15,
+    16
+   ]
+  },
+  {
+   "sheet": "HT- Prov. e Custos - Total",
+   "versao": "01_2026-11-26",
+   "csv": "HT-Proveitos-Custos__01_2026-11-26__HT-_Prov._e_Custos_-_Total.csv",
    "shape": [
     17,
     15
@@ -112,7 +222,17 @@
  "HT-TER-AL-Dormidas-PR-Total": [
   {
    "sheet": "HT, TER e AL- Dormidas PR-Total",
-   "csv": "HT-TER-AL-Dormidas-PR-Total__HT_TER_e_AL-_Dormidas_PR-Total.csv",
+   "versao": "00_2025-12-29",
+   "csv": "HT-TER-AL-Dormidas-PR-Total__00_2025-12-29__HT_TER_e_AL-_Dormidas_PR-Total.csv",
+   "shape": [
+    49,
+    17
+   ]
+  },
+  {
+   "sheet": "HT, TER e AL- Dormidas PR-Total",
+   "versao": "01_2026-11-26",
+   "csv": "HT-TER-AL-Dormidas-PR-Total__01_2026-11-26__HT_TER_e_AL-_Dormidas_PR-Total.csv",
    "shape": [
     51,
     15
@@ -122,7 +242,17 @@
  "TER": [
   {
    "sheet": "TER",
-   "csv": "TER__TER.csv",
+   "versao": "00_2025-12-29",
+   "csv": "TER__00_2025-12-29__TER.csv",
+   "shape": [
+    32,
+    15
+   ]
+  },
+  {
+   "sheet": "TER",
+   "versao": "01_2026-11-26",
+   "csv": "TER__01_2026-11-26__TER.csv",
    "shape": [
     33,
     15
@@ -132,7 +262,8 @@
  "TR-Mercadorias-Maritimas": [
   {
    "sheet": "ENTRADA (Série Longa)",
-   "csv": "TR-Mercadorias-Maritimas__ENTRADA_S_rie_Longa.csv",
+   "versao": "00_2026-10-28",
+   "csv": "TR-Mercadorias-Maritimas__00_2026-10-28__ENTRADA_S_rie_Longa.csv",
    "shape": [
     24,
     69
@@ -140,7 +271,8 @@
   },
   {
    "sheet": "SAÍDA (Série Longa)",
-   "csv": "TR-Mercadorias-Maritimas__SA_DA_S_rie_Longa.csv",
+   "versao": "00_2026-10-28",
+   "csv": "TR-Mercadorias-Maritimas__00_2026-10-28__SA_DA_S_rie_Longa.csv",
    "shape": [
     24,
     69
@@ -148,27 +280,30 @@
   },
   {
    "sheet": "Sinais Convencionais",
-   "csv": "TR-Mercadorias-Maritimas__Sinais_Convencionais.csv",
+   "versao": "00_2026-10-28",
+   "csv": "TR-Mercadorias-Maritimas__00_2026-10-28__Sinais_Convencionais.csv",
    "shape": [
     28,
     2
    ]
   }
  ],
- "TR-Passageiros-Horta-Madalena-Q3": [
+ "TR-Passageiros-Horta-Madalena": [
   {
    "sheet": "Q3",
-   "csv": "TR-Passageiros-Horta-Madalena-Q3__Q3.csv",
+   "versao": "00_2026-02-26",
+   "csv": "TR-Passageiros-Horta-Madalena__00_2026-02-26__Q3.csv",
    "shape": [
     9,
     15
    ]
   }
  ],
- "TR-Passageiros-Horta-Madalena": [
+ "TR-Passageiros-Horta-Madalena-Q3": [
   {
    "sheet": "Q3",
-   "csv": "TR-Passageiros-Horta-Madalena__Q3.csv",
+   "versao": "00_2026-11-25",
+   "csv": "TR-Passageiros-Horta-Madalena-Q3__00_2026-11-25__Q3.csv",
    "shape": [
     9,
     15
