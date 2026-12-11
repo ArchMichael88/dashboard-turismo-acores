@@ -68,7 +68,7 @@ returns void language plpgsql security definer set search_path = '' as $$
 declare k text; v jsonb;
 begin
   perform privado.check_token(p_token);
-  delete from privado.staging;
+  delete from privado.staging where true;
   for k, v in select * from jsonb_each(p_manifest) loop
     insert into public.ficheiros (fonte, nome_original, url, modificado_srea, descarregado_em)
     values (k, v->>'name', v->>'url', v->>'modified', now())
@@ -100,7 +100,7 @@ begin
   do update set valor = excluded.valor, atualizado_em = excluded.atualizado_em
   where public.series.valor is distinct from excluded.valor;
   get diagnostics n = row_count;
-  delete from privado.staging;
+  delete from privado.staging where true;
   update public.execucoes set fim = now(), linhas = n
   where id = (select max(id) from public.execucoes);
 end $$;
