@@ -60,5 +60,6 @@ jobs:
             echo "Sem alterações."
           else
             git commit -m "Dados SREA atualizados $(date -u +%Y-%m-%d)"
+            git pull --rebase
             git push
           fi
