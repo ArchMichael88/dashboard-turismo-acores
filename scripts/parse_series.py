@@ -125,6 +125,14 @@ def parse_trimestral(rows: list[list[str]]) -> list[tuple[str, str, float]] | No
     return out
 
 
+def norm_label(s: str) -> str:
+    """Harmoniza rótulos que o SREA escreve de forma diferente entre versões."""
+    s = re.sub(r"\s*\((unidades|número|n\.º de noites|camas|%|N\.º)\)", "", s.strip(), flags=re.I)
+    s = re.sub(r"\bNº\s", "N.º ", s)
+    s = s.replace("Custos com Pessoal", "Gastos com Pessoal")
+    return re.sub(r"\s+", " ", s).strip()
+
+
 def parse_rows(rows: list[list[str]]) -> list[tuple[str, str, float]]:
     for fn in (parse_srea_mensal, parse_trimestral):
         res = fn(rows)
@@ -198,7 +206,7 @@ def main() -> int:
             nomes_folha[pos] = sh["sheet"]
             recs = parse_rows(rows)
             for label, p, v in recs:
-                valores[(fonte, pos, label, p)] = v
+                valores[(fonte, pos, norm_label(label), p)] = v
             resumo[f"{fonte}/{sh.get('versao', '')}/{sh['sheet']}"] = len(recs)
         index[fonte] = nomes_folha
     with open(ROOT / "data" / "series.csv", "w", newline="", encoding="utf-8") as fh:
