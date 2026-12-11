@@ -32,6 +32,11 @@ def get(name: str, url: str) -> str:
 
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
+    # INE (API pública): passageiros desembarcados/embarcados por aeroporto, mensal
+    for v in ("0002485", "0002484"):
+        get(f"ine_{v}_meta.json", f"https://www.ine.pt/ine/json_indicador/pindica.jsp?op=1&varcd={v}&lang=PT")
+        get(f"ine_{v}_dados.json", f"https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd={v}&Dim1=S3A202609&lang=PT")
+        get(f"ine_{v}_tudo.json", f"https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd={v}&lang=PT")
     root = get("raiz.html", f"{BASE}?/&rs:Command=ListChildren")
     quadros = get("quadros.html", f"{BASE}?%2fQuadros&rs:Command=ListChildren")
     nomes = sorted(set(re.findall(r"%2fQuadros%2f([A-Za-z0-9_%\-\.]+)", quadros)))
