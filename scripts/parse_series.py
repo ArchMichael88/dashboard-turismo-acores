@@ -73,15 +73,19 @@ def parse_srea_mensal(rows: list[list[str]]) -> list[tuple[str, str, float]] | N
         return None
     first = min(meses)
     ycol = first - 1
-    out, label = [], None
+    out, label, parent = [], None, None
     for r in rows[i + 1:]:
         if not r:
             continue
         lab = " ".join(c.strip() for c in r[:ycol] if c.strip())
         if lab:
-            if lab.lower().startswith(("nota", "fonte", "notas", "sinais")):
+            if lab.lower().startswith(("nota", "fonte", "notas", "sinais", "*")):
                 break
-            label = lab
+            # Subcategorias que se repetem sob vários indicadores (ex.: TER) levam o indicador à frente
+            if lab.lower().startswith(("residentes", "portugal", "estrangeiro")) and parent:
+                label = f"{parent} - {lab}"
+            else:
+                label = parent = lab
         if ycol < 0 or ycol >= len(r):
             continue
         m = re.match(r"^(\d{4})(?:\.0)?$", r[ycol].strip())

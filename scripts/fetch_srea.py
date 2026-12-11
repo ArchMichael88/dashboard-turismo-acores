@@ -37,16 +37,14 @@ TARGETS = {
     "AL-Hospedes-PR-Total": r"^AL-Hospedes-PR-Total",
     "AL-Cap-Taxas-Ocupacao": r"^AL-Cap\.?-e-Taxas",
     # Turismo no espaço rural
-    "TER": r"^TER\.xlsx$",
-    "TER-Serie": r"^Turismo-no-Espaco-Rural",
-    # Quadros mensais Q1..Q5 (publicados ~dia 9: suspeita de transportes; confirmar)
-    **{f"Q{n}": rf"^Q{n}(?:[-_](?!pesca)[A-Za-z0-9_-]*)?\.xlsx$" for n in range(1, 6)},
+    "TER": r"^Turismo-no-Espaco-Rural",
+    # Transportes
+    "TR-Mercadorias-Maritimas": r"^Entradas-e-saidas-de-mercadorias-por-via-maritima-infranual",
+    "TR-Passageiros-Horta-Madalena": r"^transportes-Horta-madalena",
+    # O SREA republica o quadro Horta-Madalena como Q3.xlsx; só fica se o conteúdo o confirmar
+    "TR-Passageiros-Horta-Madalena-Q3": r"^Q3(?:[-_](?!pesca)[A-Za-z0-9_-]*)?\.xlsx$",
 }
-# Transportes: nomes ainda por confirmar; apanha tudo o que pareça transportes.
-TRANSPORT_RE = re.compile(
-    r"(passageir|aeroport|aerona|navio|mercadorias|transportes)",
-    re.I,
-)
+CONTENT_CHECK = {"TR-Passageiros-Horta-Madalena-Q3": "Horta e Madalena"}
 SHEET_EXT = (".xlsx", ".xls", ".csv")
 
 ROW_RE = re.compile(
@@ -85,6 +83,15 @@ def list_folder(folder: str) -> list[dict]:
     return files
 
 
+def content_has(path: Path, needle: str) -> bool:
+    import pandas as pd
+    try:
+        sheets = pd.read_excel(path, sheet_name=None, header=None, nrows=5)
+    except Exception:  # noqa: BLE001
+        return False
+    return any(needle.lower() in df.astype(str).to_string().lower() for df in sheets.values())
+
+
 def base_name(name: str) -> str:
     stem, ext = name.rsplit(".", 1)
     stem = re.sub(r"-\d+$", "", stem)  # WordPress acrescenta -1, -2 a duplicados
@@ -117,9 +124,6 @@ def main() -> int:
         for key, pat in TARGETS.items():
             if key not in chosen and re.search(pat, f["name"], re.I):
                 chosen[key] = f
-        if TRANSPORT_RE.search(f["name"]):
-            key = "TR-" + base_name(f["name"]).rsplit(".", 1)[0]
-            chosen.setdefault(key, f)
 
     RAW.mkdir(parents=True, exist_ok=True)
     for old in RAW.iterdir():
@@ -131,6 +135,10 @@ def main() -> int:
         r = session.get(f["url"], timeout=120)
         r.raise_for_status()
         dest.write_bytes(r.content)
+        if key in CONTENT_CHECK and not content_has(dest, CONTENT_CHECK[key]):
+            dest.unlink()
+            print(f"ignorado {key}: {f['name']} não é o quadro esperado")
+            continue
         manifest[key] = {**f, "file": dest.name}
         print(f"descarregado {key} <- {f['folder']}{f['name']} ({f['modified']})")
 
