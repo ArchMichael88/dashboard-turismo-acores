@@ -2,8 +2,8 @@ name: Atualizar dados SREA
 
 on:
   schedule:
-    - cron: "0 6 * * 1"   # todas as segundas às 06:00 UTC
-    - cron: "0 6 1,11,29 * *"  # dias típicos de publicação do SREA
+    # Todos os dias às 13:00 UTC (12:00 nos Açores); o passo "Calendário" decide se há algo novo.
+    - cron: "0 13 * * *"
   workflow_dispatch:
 
 permissions:
@@ -31,17 +31,24 @@ jobs:
       - name: Instalar dependências
         run: pip install -r requirements.txt
 
+      - name: Calendário de divulgações do SREA
+        id: cal
+        run: python scripts/calendario.py
+
       - name: Descarregar do SREA
+        if: steps.cal.outputs.recolher == 'true'
         run: python scripts/fetch_srea.py
 
       - name: Converter folhas para CSV
+        if: steps.cal.outputs.recolher == 'true'
         run: python scripts/dump_sheets.py
 
       - name: Extrair séries
+        if: steps.cal.outputs.recolher == 'true'
         run: python scripts/parse_series.py
 
       - name: Gravar no Supabase
-        if: env.INGEST_TOKEN != ''
+        if: steps.cal.outputs.recolher == 'true' && env.INGEST_TOKEN != ''
         run: python scripts/load_supabase.py
 
       - name: Guardar dados no repositório
