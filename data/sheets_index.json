@@ -119,6 +119,76 @@
    ]
   }
  ],
+ "Q1": [
+  {
+   "sheet": "Folha1",
+   "csv": "Q1__Folha1.csv",
+   "shape": [
+    17,
+    16
+   ]
+  }
+ ],
+ "Q2": [
+  {
+   "sheet": "Folha1",
+   "csv": "Q2__Folha1.csv",
+   "shape": [
+    23,
+    16
+   ]
+  }
+ ],
+ "Q3": [
+  {
+   "sheet": "Q3",
+   "csv": "Q3__Q3.csv",
+   "shape": [
+    9,
+    15
+   ]
+  }
+ ],
+ "Q4": [
+  {
+   "sheet": "Q4",
+   "csv": "Q4__Q4.csv",
+   "shape": [
+    521,
+    14
+   ]
+  }
+ ],
+ "Q5": [
+  {
+   "sheet": "Q5",
+   "csv": "Q5__Q5.csv",
+   "shape": [
+    53,
+    14
+   ]
+  }
+ ],
+ "TER-Serie": [
+  {
+   "sheet": "TER",
+   "csv": "TER-Serie__TER.csv",
+   "shape": [
+    33,
+    15
+   ]
+  }
+ ],
+ "TER": [
+  {
+   "sheet": "TER",
+   "csv": "TER__TER.csv",
+   "shape": [
+    32,
+    15
+   ]
+  }
+ ],
  "TR-Entradas-e-saidas-de-mercadorias-por-via-maritima-infranual": [
   {
    "sheet": "ENTRADA (Série Longa)",
@@ -168,142 +238,6 @@
    "shape": [
     27,
     2
-   ]
-  }
- ],
- "TR-Movimento-da-Populacao-2013-e-2014-Anual-XLS": [
-  {
-   "sheet": "Mov_Popu",
-   "csv": "TR-Movimento-da-Populacao-2013-e-2014-Anual-XLS__Mov_Popu.csv",
-   "shape": [
-    36,
-    17
-   ]
-  }
- ],
- "TR-Movimento-da-Populacao-2014-e-2015-Mensal-XLS": [
-  {
-   "sheet": "Sheet1",
-   "csv": "TR-Movimento-da-Populacao-2014-e-2015-Mensal-XLS__Sheet1.csv",
-   "shape": [
-    39,
-    15
-   ]
-  },
-  {
-   "sheet": "Sheet3",
-   "csv": "TR-Movimento-da-Populacao-2014-e-2015-Mensal-XLS__Sheet3.csv",
-   "shape": [
-    0,
-    0
-   ]
-  }
- ],
- "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2016": [
-  {
-   "sheet": "Mov_Popu_Ilha",
-   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2016__Mov_Popu_Ilha.csv",
-   "shape": [
-    36,
-    17
-   ]
-  }
- ],
- "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2017-2018-Anual": [
-  {
-   "sheet": "Mov_Popu_Ilha",
-   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2017-2018-Anual__Mov_Popu_Ilha.csv",
-   "shape": [
-    36,
-    17
-   ]
-  }
- ],
- "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2018": [
-  {
-   "sheet": "Mov_Popu_Ilha",
-   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2018__Mov_Popu_Ilha.csv",
-   "shape": [
-    36,
-    17
-   ]
-  },
-  {
-   "sheet": "Sheet1",
-   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2018__Sheet1.csv",
-   "shape": [
-    1,
-    5
-   ]
-  }
- ],
- "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2019": [
-  {
-   "sheet": "Mov_Popu_Ilha",
-   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2019__Mov_Popu_Ilha.csv",
-   "shape": [
-    36,
-    17
-   ]
-  }
- ],
- "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-mes-2016": [
-  {
-   "sheet": "Mov_Pop_Mensal",
-   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-mes-2016__Mov_Pop_Mensal.csv",
-   "shape": [
-    41,
-    15
-   ]
-  }
- ],
- "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-mes-2017": [
-  {
-   "sheet": "Mov_Pop_Mensal",
-   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-mes-2017__Mov_Pop_Mensal.csv",
-   "shape": [
-    41,
-    15
-   ]
-  }
- ],
- "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-mes-2018": [
-  {
-   "sheet": "Mov_Pop_Mensal",
-   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-mes-2018__Mov_Pop_Mensal.csv",
-   "shape": [
-    41,
-    15
-   ]
-  }
- ],
- "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-mes-2019": [
-  {
-   "sheet": "Mov_Pop_Mensal",
-   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-mes-2019__Mov_Pop_Mensal.csv",
-   "shape": [
-    41,
-    15
-   ]
-  }
- ],
- "TR-Peixe-Fresco-Via-Aerea-PORTAL": [
-  {
-   "sheet": "Peixe Fresco (via aérea)",
-   "csv": "TR-Peixe-Fresco-Via-Aerea-PORTAL__Peixe_Fresco_via_a_rea.csv",
-   "shape": [
-    24,
-    15
-   ]
-  }
- ],
- "TR-Saida-de-peixe-fresco-da-RAA-via-aerea": [
-  {
-   "sheet": "Saída de peixe fresco da RAA",
-   "csv": "TR-Saida-de-peixe-fresco-da-RAA-via-aerea__Sa_da_de_peixe_fresco_da_RAA.csv",
-   "shape": [
-    24,
-    15
    ]
   }
  ],
