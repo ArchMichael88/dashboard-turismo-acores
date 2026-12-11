@@ -101,29 +101,6 @@ AL-Cap-Taxas-Ocupacao,AL- Cap.e Taxas de ocup.- Total,Taxa bruta ocupação-cama
 AL-Cap-Taxas-Ocupacao,AL- Cap.e Taxas de ocup.- Total,Taxa bruta ocupação-cama,2026-08,51.1151826418143
 AL-Cap-Taxas-Ocupacao,AL- Cap.e Taxas de ocup.- Total,Taxa bruta ocupação-cama,2026-09,37.87077967839067
 AL-Cap-Taxas-Ocupacao,AL- Cap.e Taxas de ocup.- Total,Taxa bruta ocupação-cama,2026-10,25.665346586693676
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2024-01,43967.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2024-02,55351.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2024-03,83816.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2024-04,137732.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2024-05,184221.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2024-06,222245.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2024-07,296830.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2024-08,319916.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2024-09,231749.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2024-10,146887.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2024-11,61056.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2024-12,45889.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2025-01,48626.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2025-02,57766.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2025-03,82040.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2025-04,169261.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2025-05,199820.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2025-06,250297.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2025-07,328918.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2025-08,353129.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2025-09,241494.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2025-10,149101.0
-AL-Dormidas-Ilha,AL- Dormidas- Ilha,Açores,2025-11,51624.0
 AL-Dormidas-Ilha,AL- Dormidas- Ilha,Corvo,2024-01,84.0
 AL-Dormidas-Ilha,AL- Dormidas- Ilha,Corvo,2024-02,98.0
 AL-Dormidas-Ilha,AL- Dormidas- Ilha,Corvo,2024-03,51.0
@@ -158,6 +135,18 @@ AL-Dormidas-Ilha,AL- Dormidas- Ilha,Corvo,2026-07,218.0
 AL-Dormidas-Ilha,AL- Dormidas- Ilha,Corvo,2026-08,443.0
 AL-Dormidas-Ilha,AL- Dormidas- Ilha,Corvo,2026-09,256.0
 AL-Dormidas-Ilha,AL- Dormidas- Ilha,Corvo,2026-10,179.0
+AL-Dormidas-Ilha,AL- Dormidas- Ilha,Dormidas,2024-01,43967.0
+AL-Dormidas-Ilha,AL- Dormidas- Ilha,Dormidas,2024-02,55351.0
+AL-Dormidas-Ilha,AL- Dormidas- Ilha,Dormidas,2024-03,83816.0
+AL-Dormidas-Ilha,AL- Dormidas- Ilha,Dormidas,2024-04,137732.0
+AL-Dormidas-Ilha,AL- Dormidas- Ilha,Dormidas,2024-05,184221.0
+AL-Dormidas-Ilha,AL- Dormidas- Ilha,Dormidas,2024-06,222245.0
+AL-Dormidas-Ilha,AL- Dormidas- Ilha,Dormidas,2024-07,296830.0
+AL-Dormidas-Ilha,AL- Dormidas- Ilha,Dormidas,2024-08,319916.0
+AL-Dormidas-Ilha,AL- Dormidas- Ilha,Dormidas,2024-09,231749.0
+AL-Dormidas-Ilha,AL- Dormidas- Ilha,Dormidas,2024-10,146887.0
+AL-Dormidas-Ilha,AL- Dormidas- Ilha,Dormidas,2024-11,61056.0
+AL-Dormidas-Ilha,AL- Dormidas- Ilha,Dormidas,2024-12,45889.0
 AL-Dormidas-Ilha,AL- Dormidas- Ilha,Dormidas,2025-01,48650.0
 AL-Dormidas-Ilha,AL- Dormidas- Ilha,Dormidas,2025-02,57718.0
 AL-Dormidas-Ilha,AL- Dormidas- Ilha,Dormidas,2025-03,82211.0
@@ -486,75 +475,6 @@ AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Alemanha,2026-07,43874.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Alemanha,2026-08,44888.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Alemanha,2026-09,38634.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Alemanha,2026-10,20649.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2024-01,43967.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2024-02,55351.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2024-03,83816.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2024-04,137732.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2024-05,184221.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2024-06,222245.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2024-07,296830.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2024-08,319916.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2024-09,231749.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2024-10,146887.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2024-11,61056.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2024-12,45889.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2025-01,48626.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2025-02,57766.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2025-03,82040.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2025-04,169261.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2025-05,199820.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2025-06,250297.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2025-07,328918.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2025-08,353129.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2025-09,241494.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2025-10,149101.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores,2025-11,51624.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2024-01,27971.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2024-02,33792.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2024-03,53531.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2024-04,92178.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2024-05,137693.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2024-06,172840.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2024-07,255328.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2024-08,273194.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2024-09,187792.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2024-10,109743.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2024-11,39085.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2024-12,29947.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2025-01,29837.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2025-02,34726.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2025-03,50552.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2025-04,121807.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2025-05,156686.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2025-06,200577.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2025-07,288660.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2025-08,307429.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2025-09,200026.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2025-10,115023.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Estrangeiro,2025-11,33583.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2024-01,15996.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2024-02,21559.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2024-03,30285.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2024-04,45554.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2024-05,46528.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2024-06,49405.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2024-07,41502.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2024-08,46722.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2024-09,43957.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2024-10,37144.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2024-11,21971.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2024-12,15942.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2025-01,18789.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2025-02,23040.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2025-03,31488.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2025-04,47454.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2025-05,43134.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2025-06,49720.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2025-07,40258.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2025-08,45700.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2025-09,41468.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2025-10,34078.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Açores - Portugal,2025-11,18041.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Brasil,2024-01,439.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Brasil,2024-02,442.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Brasil,2024-03,422.0
@@ -725,6 +645,18 @@ AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dinamarca,2026-07,3674.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dinamarca,2026-08,1394.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dinamarca,2026-09,1072.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dinamarca,2026-10,580.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2024-01,43967.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2024-02,55351.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2024-03,83816.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2024-04,137732.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2024-05,184221.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2024-06,222245.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2024-07,296830.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2024-08,319916.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2024-09,231749.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2024-10,146887.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2024-11,61056.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2024-12,45889.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2025-01,48650.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2025-02,57718.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2025-03,82211.0
@@ -747,6 +679,18 @@ AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2026-07,332036.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2026-08,354310.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2026-09,236450.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas,2026-10,126958.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-01,15996.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-02,21559.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-03,30285.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-04,45554.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-05,46528.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-06,49405.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-07,41502.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-08,46722.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-09,43957.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-10,37144.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-11,21971.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-12,15942.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2025-01,18783.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2025-02,23008.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2025-03,31509.0
@@ -769,6 +713,18 @@ AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2026-08,45988.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2026-09,35396.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes em Portugal,2026-10,30039.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-01,27971.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-02,33792.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-03,53531.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-04,92178.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-05,137693.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-06,172840.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-07,255328.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-08,273194.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-09,187792.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-10,109743.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-11,39085.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-12,29947.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2025-01,29867.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2025-02,34710.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2025-03,50702.0
@@ -882,29 +838,18 @@ AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Espanha,2026-07,36705.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Espanha,2026-08,53387.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Espanha,2026-09,28922.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Espanha,2026-10,11927.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2024-01,3993.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2024-02,5809.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2024-03,9359.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2024-04,13627.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2024-05,17465.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2024-06,31693.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2024-07,32518.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2024-08,25960.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2024-09,23155.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2024-10,11886.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2024-11,6028.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2024-12,4384.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2025-01,4373.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2025-02,5072.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2025-03,9095.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2025-04,13657.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2025-05,19089.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2025-06,33527.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2025-07,33038.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2025-08,28357.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2025-09,22513.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2025-10,10823.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos,2025-11,4940.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos da América,2024-01,3993.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos da América,2024-02,5809.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos da América,2024-03,9359.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos da América,2024-04,13627.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos da América,2024-05,17465.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos da América,2024-06,31693.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos da América,2024-07,32518.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos da América,2024-08,25960.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos da América,2024-09,23155.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos da América,2024-10,11886.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos da América,2024-11,6028.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos da América,2024-12,4384.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos da América,2025-01,4379.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos da América,2025-02,5072.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Estados Unidos da América,2025-03,9160.0
@@ -1199,29 +1144,18 @@ AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Reino Unido,2026-07,7336.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Reino Unido,2026-08,7570.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Reino Unido,2026-09,5496.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Reino Unido,2026-10,2747.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2024-01,688.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2024-02,498.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2024-03,976.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2024-04,2846.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2024-05,4340.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2024-06,5509.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2024-07,11777.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2024-08,6264.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2024-09,6507.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2024-10,4520.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2024-11,806.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2024-12,814.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2025-01,516.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2025-02,436.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2025-03,868.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2025-04,4350.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2025-05,4815.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2025-06,6475.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2025-07,15100.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2025-08,7002.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2025-09,6723.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2025-10,3735.0
-AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suiça,2025-11,641.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suíça,2024-01,688.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suíça,2024-02,498.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suíça,2024-03,976.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suíça,2024-04,2846.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suíça,2024-05,4340.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suíça,2024-06,5509.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suíça,2024-07,11777.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suíça,2024-08,6264.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suíça,2024-09,6507.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suíça,2024-10,4520.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suíça,2024-11,806.0
+AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suíça,2024-12,814.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suíça,2025-01,516.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suíça,2025-02,436.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Suíça,2025-03,868.0
@@ -1300,29 +1234,6 @@ AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Áustria,2026-07,6231.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Áustria,2026-08,6988.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Áustria,2026-09,3906.0
 AL-Dormidas-PR-Total,AL- Dormidas PR - Total,Áustria,2026-10,1671.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2024-01,11491.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2024-02,14151.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2024-03,21495.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2024-04,36967.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2024-05,49166.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2024-06,58661.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2024-07,74940.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2024-08,83766.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2024-09,61073.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2024-10,38539.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2024-11,16121.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2024-12,11935.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2025-01,13063.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2025-02,15318.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2025-03,21673.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2025-04,44534.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2025-05,54017.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2025-06,64096.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2025-07,81935.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2025-08,90919.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2025-09,62681.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2025-10,38694.0
-AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Açores,2025-11,13885.0
 AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Corvo,2024-01,24.0
 AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Corvo,2024-02,31.0
 AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Corvo,2024-03,21.0
@@ -1459,6 +1370,18 @@ AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Graciosa,2026-07,406.0
 AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Graciosa,2026-08,533.0
 AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Graciosa,2026-09,308.0
 AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Graciosa,2026-10,149.0
+AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Hóspedes,2024-01,11491.0
+AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Hóspedes,2024-02,14151.0
+AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Hóspedes,2024-03,21495.0
+AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Hóspedes,2024-04,36967.0
+AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Hóspedes,2024-05,49166.0
+AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Hóspedes,2024-06,58661.0
+AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Hóspedes,2024-07,74940.0
+AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Hóspedes,2024-08,83766.0
+AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Hóspedes,2024-09,61073.0
+AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Hóspedes,2024-10,38539.0
+AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Hóspedes,2024-11,16121.0
+AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Hóspedes,2024-12,11935.0
 AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Hóspedes,2025-01,13098.0
 AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Hóspedes,2025-02,15321.0
 AL-Hospedes-Ilha,AL- Hospedes- Ilha ,Hóspedes,2025-03,21696.0
@@ -1685,75 +1608,6 @@ AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Alemanha,2026-07,9532.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Alemanha,2026-08,10110.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Alemanha,2026-09,9348.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Alemanha,2026-10,4885.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2024-01,11491.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2024-02,14151.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2024-03,21495.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2024-04,36967.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2024-05,49166.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2024-06,58661.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2024-07,74940.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2024-08,83766.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2024-09,61073.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2024-10,38539.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2024-11,16121.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2024-12,11935.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2025-01,13063.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2025-02,15318.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2025-03,21673.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2025-04,44534.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2025-05,54017.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2025-06,64096.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2025-07,81935.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2025-08,90919.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2025-09,62681.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2025-10,38694.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores,2025-11,13885.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2024-01,6536.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2024-02,7387.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2024-03,12794.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2024-04,23501.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2024-05,35827.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2024-06,44518.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2024-07,63197.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2024-08,71248.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2024-09,48370.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2024-10,27257.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2024-11,9644.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2024-12,7155.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2025-01,7321.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2025-02,8015.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2025-03,12408.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2025-04,31343.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2025-05,41487.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2025-06,50356.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2025-07,70890.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2025-08,78462.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2025-09,50619.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2025-10,28524.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Estrangeiro,2025-11,8481.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2024-01,4955.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2024-02,6764.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2024-03,8701.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2024-04,13466.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2024-05,13339.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2024-06,14143.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2024-07,11743.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2024-08,12518.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2024-09,12703.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2024-10,11282.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2024-11,6477.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2024-12,4780.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2025-01,5742.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2025-02,7303.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2025-03,9265.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2025-04,13191.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2025-05,12530.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2025-06,13740.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2025-07,11045.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2025-08,12457.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2025-09,12062.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2025-10,10170.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Açores - Portugal,2025-11,5404.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Brasil,2024-01,95.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Brasil,2024-02,77.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Brasil,2024-03,74.0
@@ -2015,29 +1869,18 @@ AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Espanha,2026-07,8633.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Espanha,2026-08,12643.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Espanha,2026-09,7180.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Espanha,2026-10,2955.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2024-01,856.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2024-02,1192.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2024-03,2067.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2024-04,3165.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2024-05,4150.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2024-06,7384.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2024-07,7422.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2024-08,5850.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2024-09,5615.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2024-10,2949.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2024-11,1372.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2024-12,918.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2025-01,884.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2025-02,1057.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2025-03,2117.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2025-04,3322.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2025-05,4770.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2025-06,7366.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2025-07,7400.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2025-08,6481.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2025-09,5404.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2025-10,2614.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos,2025-11,1075.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos da América,2024-01,856.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos da América,2024-02,1192.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos da América,2024-03,2067.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos da América,2024-04,3165.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos da América,2024-05,4150.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos da América,2024-06,7384.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos da América,2024-07,7422.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos da América,2024-08,5850.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos da América,2024-09,5615.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos da América,2024-10,2949.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos da América,2024-11,1372.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos da América,2024-12,918.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos da América,2025-01,884.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos da América,2025-02,1057.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Estados Unidos da América,2025-03,2121.0
@@ -2128,6 +1971,18 @@ AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hungria,2026-07,612.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hungria,2026-08,364.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hungria,2026-09,259.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hungria,2026-10,286.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2024-01,11491.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2024-02,14151.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2024-03,21495.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2024-04,36967.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2024-05,49166.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2024-06,58661.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2024-07,74940.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2024-08,83766.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2024-09,61073.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2024-10,38539.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2024-11,16121.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2024-12,11935.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2025-01,13098.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2025-02,15321.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2025-03,21696.0
@@ -2150,6 +2005,18 @@ AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2026-07,80051.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2026-08,87625.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2026-09,60506.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes,2026-10,32452.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2024-01,4955.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2024-02,6764.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2024-03,8701.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2024-04,13466.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2024-05,13339.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2024-06,14143.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2024-07,11743.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2024-08,12518.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2024-09,12703.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2024-10,11282.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2024-11,6477.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2024-12,4780.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2025-01,5766.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2025-02,7309.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2025-03,9300.0
@@ -2172,6 +2039,18 @@ AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2026-08,12021.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2026-09,9685.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes em Portugal,2026-10,8478.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes no Estrangeiro,2024-01,6536.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes no Estrangeiro,2024-02,7387.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes no Estrangeiro,2024-03,12794.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes no Estrangeiro,2024-04,23501.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes no Estrangeiro,2024-05,35827.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes no Estrangeiro,2024-06,44518.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes no Estrangeiro,2024-07,63197.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes no Estrangeiro,2024-08,71248.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes no Estrangeiro,2024-09,48370.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes no Estrangeiro,2024-10,27257.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes no Estrangeiro,2024-11,9644.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes no Estrangeiro,2024-12,7155.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes no Estrangeiro,2025-01,7332.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes no Estrangeiro,2025-02,8012.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Hóspedes - Residentes no Estrangeiro,2025-03,12396.0
@@ -2398,29 +2277,18 @@ AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Reino Unido,2026-07,1704.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Reino Unido,2026-08,1725.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Reino Unido,2026-09,1437.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Reino Unido,2026-10,667.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2024-01,175.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2024-02,146.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2024-03,243.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2024-04,716.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2024-05,1201.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2024-06,1494.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2024-07,2915.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2024-08,1708.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2024-09,1734.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2024-10,1091.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2024-11,223.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2024-12,190.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2025-01,135.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2025-02,119.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2025-03,249.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2025-04,1090.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2025-05,1295.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2025-06,1864.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2025-07,3770.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2025-08,1970.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2025-09,1726.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2025-10,981.0
-AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suiça,2025-11,173.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suíça,2024-01,175.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suíça,2024-02,146.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suíça,2024-03,243.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suíça,2024-04,716.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suíça,2024-05,1201.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suíça,2024-06,1494.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suíça,2024-07,2915.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suíça,2024-08,1708.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suíça,2024-09,1734.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suíça,2024-10,1091.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suíça,2024-11,223.0
+AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suíça,2024-12,190.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suíça,2025-01,135.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suíça,2025-02,119.0
 AL-Hospedes-PR-Total,AL- Hospedes PR - Total ,Suíça,2025-03,246.0
@@ -2635,29 +2503,6 @@ HT-Cap-Taxas-Ocupacao,HT-Cap. e Taxas de ocup.- Total,Taxa líquida ocupação-q
 HT-Cap-Taxas-Ocupacao,HT-Cap. e Taxas de ocup.- Total,Taxa líquida ocupação-quarto,2026-08,86.1453425154041
 HT-Cap-Taxas-Ocupacao,HT-Cap. e Taxas de ocup.- Total,Taxa líquida ocupação-quarto,2026-09,81.5804550212086
 HT-Cap-Taxas-Ocupacao,HT-Cap. e Taxas de ocup.- Total,Taxa líquida ocupação-quarto,2026-10,64.8519943004682
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2024-01,72428.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2024-02,99355.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2024-03,148889.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2024-04,184655.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2024-05,229036.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2024-06,253906.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2024-07,294440.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2024-08,320014.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2024-09,268098.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2024-10,213022.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2024-11,127651.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2024-12,79400.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2025-01,81009.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2025-02,101434.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2025-03,158250.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2025-04,204354.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2025-05,235933.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2025-06,247321.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2025-07,294204.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2025-08,317852.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2025-09,260319.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2025-10,207446.0
-HT-Dormidas-Ilha,HT- Dormidas- Ilha,Açores,2025-11,124252.0
 HT-Dormidas-Ilha,HT- Dormidas- Ilha,Corvo,2024-01,105.0
 HT-Dormidas-Ilha,HT- Dormidas- Ilha,Corvo,2024-02,198.0
 HT-Dormidas-Ilha,HT- Dormidas- Ilha,Corvo,2024-03,220.0
@@ -2692,6 +2537,18 @@ HT-Dormidas-Ilha,HT- Dormidas- Ilha,Corvo,2026-07,548.0
 HT-Dormidas-Ilha,HT- Dormidas- Ilha,Corvo,2026-08,548.0
 HT-Dormidas-Ilha,HT- Dormidas- Ilha,Corvo,2026-09,375.0
 HT-Dormidas-Ilha,HT- Dormidas- Ilha,Corvo,2026-10,528.0
+HT-Dormidas-Ilha,HT- Dormidas- Ilha,Dormidas,2024-01,72428.0
+HT-Dormidas-Ilha,HT- Dormidas- Ilha,Dormidas,2024-02,99355.0
+HT-Dormidas-Ilha,HT- Dormidas- Ilha,Dormidas,2024-03,148889.0
+HT-Dormidas-Ilha,HT- Dormidas- Ilha,Dormidas,2024-04,184655.0
+HT-Dormidas-Ilha,HT- Dormidas- Ilha,Dormidas,2024-05,229036.0
+HT-Dormidas-Ilha,HT- Dormidas- Ilha,Dormidas,2024-06,253906.0
+HT-Dormidas-Ilha,HT- Dormidas- Ilha,Dormidas,2024-07,294440.0
+HT-Dormidas-Ilha,HT- Dormidas- Ilha,Dormidas,2024-08,320014.0
+HT-Dormidas-Ilha,HT- Dormidas- Ilha,Dormidas,2024-09,268098.0
+HT-Dormidas-Ilha,HT- Dormidas- Ilha,Dormidas,2024-10,213022.0
+HT-Dormidas-Ilha,HT- Dormidas- Ilha,Dormidas,2024-11,127651.0
+HT-Dormidas-Ilha,HT- Dormidas- Ilha,Dormidas,2024-12,79400.0
 HT-Dormidas-Ilha,HT- Dormidas- Ilha,Dormidas,2025-01,81176.0
 HT-Dormidas-Ilha,HT- Dormidas- Ilha,Dormidas,2025-02,101350.0
 HT-Dormidas-Ilha,HT- Dormidas- Ilha,Dormidas,2025-03,157896.0
@@ -3020,75 +2877,6 @@ HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Alemanha,2026-07,34006.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Alemanha,2026-08,34120.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Alemanha,2026-09,33534.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Alemanha,2026-10,23313.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2024-01,72428.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2024-02,99355.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2024-03,148889.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2024-04,184655.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2024-05,229036.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2024-06,253906.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2024-07,294440.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2024-08,320014.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2024-09,268098.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2024-10,213022.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2024-11,127651.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2024-12,79400.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2025-01,81009.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2025-02,101434.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2025-03,158250.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2025-04,204354.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2025-05,235933.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2025-06,247321.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2025-07,294204.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2025-08,317852.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2025-09,260319.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2025-10,207446.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores,2025-11,124252.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2024-01,27701.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2024-02,34599.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2024-03,66924.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2024-04,88641.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2024-05,139379.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2024-06,167176.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2024-07,218415.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2024-08,236839.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2024-09,186018.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2024-10,127266.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2024-11,60290.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2024-12,35806.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2025-01,31397.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2025-02,39041.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2025-03,68033.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2025-04,110481.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2025-05,148365.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2025-06,167461.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2025-07,222113.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2025-08,236629.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2025-09,181099.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2025-10,127860.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Estrangeiro,2025-11,59224.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2024-01,44727.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2024-02,64756.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2024-03,81965.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2024-04,96014.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2024-05,89657.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2024-06,86730.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2024-07,76025.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2024-08,83175.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2024-09,82080.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2024-10,85756.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2024-11,67361.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2024-12,43594.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2025-01,49612.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2025-02,62393.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2025-03,90217.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2025-04,93873.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2025-05,87568.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2025-06,79860.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2025-07,72091.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2025-08,81223.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2025-09,79220.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2025-10,79586.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Açores - Portugal,2025-11,65028.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Brasil,2024-01,767.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Brasil,2024-02,864.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Brasil,2024-03,876.0
@@ -3259,6 +3047,18 @@ HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dinamarca,2026-07,7175.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dinamarca,2026-08,5556.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dinamarca,2026-09,5076.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dinamarca,2026-10,2218.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2024-01,72428.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2024-02,99355.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2024-03,148889.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2024-04,184655.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2024-05,229036.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2024-06,253906.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2024-07,294440.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2024-08,320014.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2024-09,268098.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2024-10,213022.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2024-11,127651.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2024-12,79400.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2025-01,81176.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2025-02,101350.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2025-03,157896.0
@@ -3281,6 +3081,18 @@ HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2026-07,299296.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2026-08,320519.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2026-09,259986.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas,2026-10,203685.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-01,44727.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-02,64756.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-03,81965.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-04,96014.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-05,89657.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-06,86730.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-07,76025.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-08,83175.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-09,82080.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-10,85756.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-11,67361.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2024-12,43594.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2025-01,49768.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2025-02,62497.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2025-03,90367.0
@@ -3303,6 +3115,18 @@ HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2026-08,75561.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2026-09,71679.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes em Portugal,2026-10,81251.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-01,27701.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-02,34599.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-03,66924.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-04,88641.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-05,139379.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-06,167176.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-07,218415.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-08,236839.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-09,186018.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-10,127266.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-11,60290.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2024-12,35806.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2025-01,31408.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2025-02,38853.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Dormidas - Residentes no Estrangeiro,2025-03,67529.0
@@ -3416,29 +3240,18 @@ HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Espanha,2026-07,24218.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Espanha,2026-08,37698.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Espanha,2026-09,17104.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Espanha,2026-10,9509.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2024-01,5421.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2024-02,7460.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2024-03,14502.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2024-04,18207.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2024-05,26835.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2024-06,35478.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2024-07,40058.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2024-08,39267.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2024-09,39073.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2024-10,24030.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2024-11,13081.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2024-12,6338.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2025-01,5349.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2025-02,7640.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2025-03,16001.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2025-04,19952.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2025-05,31299.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2025-06,36821.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2025-07,42239.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2025-08,36150.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2025-09,34918.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2025-10,22158.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos,2025-11,11058.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos da América,2024-01,5421.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos da América,2024-02,7460.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos da América,2024-03,14502.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos da América,2024-04,18207.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos da América,2024-05,26835.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos da América,2024-06,35478.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos da América,2024-07,40058.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos da América,2024-08,39267.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos da América,2024-09,39073.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos da América,2024-10,24030.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos da América,2024-11,13081.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos da América,2024-12,6338.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos da América,2025-01,5349.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos da América,2025-02,7674.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Estados Unidos da América,2025-03,16005.0
@@ -3733,29 +3546,18 @@ HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Reino Unido,2026-07,7648.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Reino Unido,2026-08,7481.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Reino Unido,2026-09,7713.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Reino Unido,2026-10,4769.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2024-01,748.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2024-02,1054.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2024-03,1964.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2024-04,3215.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2024-05,5173.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2024-06,8474.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2024-07,11240.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2024-08,7417.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2024-09,7662.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2024-10,5304.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2024-11,1892.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2024-12,1040.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2025-01,455.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2025-02,1028.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2025-03,2726.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2025-04,4454.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2025-05,6227.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2025-06,8180.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2025-07,12975.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2025-08,7481.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2025-09,7242.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2025-10,5134.0
-HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suiça,2025-11,1635.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suíça,2024-01,748.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suíça,2024-02,1054.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suíça,2024-03,1964.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suíça,2024-04,3215.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suíça,2024-05,5173.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suíça,2024-06,8474.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suíça,2024-07,11240.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suíça,2024-08,7417.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suíça,2024-09,7662.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suíça,2024-10,5304.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suíça,2024-11,1892.0
+HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suíça,2024-12,1040.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suíça,2025-01,455.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suíça,2025-02,1022.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Suíça,2025-03,2714.0
@@ -3834,29 +3636,6 @@ HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Áustria,2026-07,5948.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Áustria,2026-08,5530.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Áustria,2026-09,4084.0
 HT-Dormidas-PR-Total,HT- Dormidas PR - Total,Áustria,2026-10,2367.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2024-01,29463.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2024-02,37357.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2024-03,52734.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2024-04,65800.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2024-05,75135.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2024-06,83467.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2024-07,92013.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2024-08,100857.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2024-09,86620.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2024-10,70930.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2024-11,46655.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2024-12,31920.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2025-01,34408.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2025-02,41230.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2025-03,55792.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2025-04,68405.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2025-05,78869.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2025-06,81635.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2025-07,91845.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2025-08,97615.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2025-09,84271.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2025-10,69810.0
-HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Açores,2025-11,45233.0
 HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Corvo,2024-01,55.0
 HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Corvo,2024-02,102.0
 HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Corvo,2024-03,87.0
@@ -3993,6 +3772,18 @@ HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Graciosa,2026-07,777.0
 HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Graciosa,2026-08,843.0
 HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Graciosa,2026-09,662.0
 HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Graciosa,2026-10,441.0
+HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Hóspedes,2024-01,29463.0
+HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Hóspedes,2024-02,37357.0
+HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Hóspedes,2024-03,52734.0
+HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Hóspedes,2024-04,65800.0
+HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Hóspedes,2024-05,75135.0
+HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Hóspedes,2024-06,83467.0
+HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Hóspedes,2024-07,92013.0
+HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Hóspedes,2024-08,100857.0
+HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Hóspedes,2024-09,86620.0
+HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Hóspedes,2024-10,70930.0
+HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Hóspedes,2024-11,46655.0
+HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Hóspedes,2024-12,31920.0
 HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Hóspedes,2025-01,34408.0
 HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Hóspedes,2025-02,41305.0
 HT-Hospedes-Ilha,HT- Hóspedes- Ilha,Hóspedes,2025-03,55762.0
@@ -4219,75 +4010,6 @@ HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Alemanha,2026-07,9097.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Alemanha,2026-08,9204.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Alemanha,2026-09,9015.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Alemanha,2026-10,5821.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2024-01,29463.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2024-02,37357.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2024-03,52734.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2024-04,65800.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2024-05,75135.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2024-06,83467.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2024-07,92013.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2024-08,100857.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2024-09,86620.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2024-10,70930.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2024-11,46655.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2024-12,31920.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2025-01,34408.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2025-02,41230.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2025-03,55792.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2025-04,68405.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2025-05,78869.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2025-06,81635.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2025-07,91845.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2025-08,97615.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2025-09,84271.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2025-10,69810.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores,2025-11,45233.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2024-01,8550.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2024-02,9837.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2024-03,19606.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2024-04,27366.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2024-05,41142.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2024-06,50902.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2024-07,64249.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2024-08,71255.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2024-09,55207.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2024-10,36905.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2024-11,17976.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2024-12,11053.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2025-01,10115.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2025-02,11325.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2025-03,19669.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2025-04,32813.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2025-05,44575.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2025-06,50956.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2025-07,64755.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2025-08,69218.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2025-09,53863.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2025-10,36956.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Estrangeiro,2025-11,16954.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2024-01,20913.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2024-02,27520.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2024-03,33128.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2024-04,38434.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2024-05,33993.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2024-06,32565.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2024-07,27764.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2024-08,29602.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2024-09,31413.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2024-10,34025.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2024-11,28679.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2024-12,20867.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2025-01,24293.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2025-02,29905.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2025-03,36123.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2025-04,35592.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2025-05,34294.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2025-06,30679.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2025-07,27090.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2025-08,28397.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2025-09,30408.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2025-10,32854.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Açores - Portugal,2025-11,28279.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Brasil,2024-01,287.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Brasil,2024-02,263.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Brasil,2024-03,356.0
@@ -4549,29 +4271,18 @@ HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Espanha,2026-07,5593.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Espanha,2026-08,8566.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Espanha,2026-09,4328.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Espanha,2026-10,2606.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2024-01,1846.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2024-02,2263.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2024-03,4852.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2024-04,6235.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2024-05,8801.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2024-06,12174.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2024-07,13542.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2024-08,13143.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2024-09,13352.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2024-10,7936.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2024-11,4191.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2024-12,2149.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2025-01,1738.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2025-02,2254.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2025-03,4871.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2025-04,6622.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2025-05,10051.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2025-06,12329.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2025-07,13916.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2025-08,11734.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2025-09,11737.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2025-10,7177.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos,2025-11,3322.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos da América,2024-01,1846.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos da América,2024-02,2263.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos da América,2024-03,4852.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos da América,2024-04,6235.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos da América,2024-05,8801.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos da América,2024-06,12174.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos da América,2024-07,13542.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos da América,2024-08,13143.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos da América,2024-09,13352.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos da América,2024-10,7936.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos da América,2024-11,4191.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos da América,2024-12,2149.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos da América,2025-01,1738.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos da América,2025-02,2261.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Estados Unidos da América,2025-03,4874.0
@@ -4662,6 +4373,18 @@ HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hungria,2026-07,592.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hungria,2026-08,577.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hungria,2026-09,251.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hungria,2026-10,288.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2024-01,29463.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2024-02,37357.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2024-03,52734.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2024-04,65800.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2024-05,75135.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2024-06,83467.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2024-07,92013.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2024-08,100857.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2024-09,86620.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2024-10,70930.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2024-11,46655.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2024-12,31920.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2025-01,34408.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2025-02,41305.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2025-03,55762.0
@@ -4684,6 +4407,18 @@ HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2026-07,91556.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2026-08,96672.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2026-09,82922.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes,2026-10,66932.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2024-01,20913.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2024-02,27520.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2024-03,33128.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2024-04,38434.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2024-05,33993.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2024-06,32565.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2024-07,27764.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2024-08,29602.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2024-09,31413.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2024-10,34025.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2024-11,28679.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2024-12,20867.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2025-01,24293.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2025-02,30029.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2025-03,36205.0
@@ -4706,6 +4441,18 @@ HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2026-08,25899.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2026-09,26982.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes em Portugal,2026-10,31626.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes no Estrangeiro,2024-01,8550.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes no Estrangeiro,2024-02,9837.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes no Estrangeiro,2024-03,19606.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes no Estrangeiro,2024-04,27366.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes no Estrangeiro,2024-05,41142.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes no Estrangeiro,2024-06,50902.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes no Estrangeiro,2024-07,64249.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes no Estrangeiro,2024-08,71255.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes no Estrangeiro,2024-09,55207.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes no Estrangeiro,2024-10,36905.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes no Estrangeiro,2024-11,17976.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes no Estrangeiro,2024-12,11053.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes no Estrangeiro,2025-01,10115.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes no Estrangeiro,2025-02,11276.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Hóspedes - Residentes no Estrangeiro,2025-03,19557.0
@@ -4932,29 +4679,18 @@ HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Reino Unido,2026-07,2151.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Reino Unido,2026-08,2128.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Reino Unido,2026-09,2296.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Reino Unido,2026-10,1432.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2024-01,232.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2024-02,252.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2024-03,466.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2024-04,1015.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2024-05,1768.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2024-06,2657.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2024-07,3387.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2024-08,2397.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2024-09,2527.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2024-10,1604.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2024-11,552.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2024-12,283.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2025-01,176.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2025-02,249.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2025-03,635.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2025-04,1343.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2025-05,1945.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2025-06,2729.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2025-07,3805.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2025-08,2408.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2025-09,2263.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2025-10,1605.0
-HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suiça,2025-11,451.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suíça,2024-01,232.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suíça,2024-02,252.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suíça,2024-03,466.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suíça,2024-04,1015.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suíça,2024-05,1768.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suíça,2024-06,2657.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suíça,2024-07,3387.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suíça,2024-08,2397.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suíça,2024-09,2527.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suíça,2024-10,1604.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suíça,2024-11,552.0
+HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suíça,2024-12,283.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suíça,2025-01,176.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suíça,2025-02,244.0
 HT-Hospedes-PR-Total,HT - Hospedes PR - Total,Suíça,2025-03,625.0
@@ -5251,75 +4987,6 @@ HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Alemanha,2026-07,8
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Alemanha,2026-08,85261.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Alemanha,2026-09,77718.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Alemanha,2026-10,47150.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2024-01,120002.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2024-02,158957.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2024-03,239708.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2024-04,334372.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2024-05,431240.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2024-06,500324.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2024-07,623107.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2024-08,676692.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2024-09,528076.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2024-10,378364.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2024-11,195643.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2024-12,130805.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2025-01,134467.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2025-02,164935.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2025-03,249206.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2025-04,392013.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2025-05,456394.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2025-06,524521.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2025-07,658431.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2025-08,710544.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2025-09,530361.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2025-10,374120.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores,2025-11,182356.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2024-01,58205.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2024-02,71327.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2024-03,125767.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2024-04,190499.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2024-05,292300.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2024-06,360155.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2024-07,501256.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2024-08,540832.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2024-09,398174.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2024-10,253088.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2024-11,104712.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2024-12,70276.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2025-01,64699.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2025-02,77759.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2025-03,125104.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2025-04,247641.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2025-05,322835.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2025-06,390564.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2025-07,541863.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2025-08,577773.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2025-09,405026.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2025-10,257751.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Estrangeiro,2025-11,97822.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2024-01,61797.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2024-02,87630.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2024-03,113941.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2024-04,143873.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2024-05,138940.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2024-06,140169.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2024-07,121851.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2024-08,135860.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2024-09,129902.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2024-10,125276.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2024-11,90931.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2024-12,60529.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2025-01,69768.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2025-02,87176.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2025-03,124102.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2025-04,144372.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2025-05,133559.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2025-06,133957.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2025-07,116568.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2025-08,132771.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2025-09,125335.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2025-10,116369.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Açores - Portugal,2025-11,84534.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Brasil,2024-01,1236.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Brasil,2024-02,1320.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Brasil,2024-03,1302.0
@@ -5490,6 +5157,18 @@ HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dinamarca,2026-07,
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dinamarca,2026-08,7019.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dinamarca,2026-09,6216.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dinamarca,2026-10,2991.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2024-01,120002.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2024-02,158957.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2024-03,239708.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2024-04,334372.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2024-05,431240.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2024-06,500324.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2024-07,623107.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2024-08,676692.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2024-09,528076.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2024-10,378364.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2024-11,195643.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2024-12,130805.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2025-01,134961.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2025-02,164937.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2025-03,249704.0
@@ -5512,6 +5191,18 @@ HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2026-07,6
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2026-08,710454.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2026-09,522613.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas,2026-10,346537.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2024-01,61797.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2024-02,87630.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2024-03,113941.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2024-04,143873.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2024-05,138940.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2024-06,140169.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2024-07,121851.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2024-08,135860.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2024-09,129902.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2024-10,125276.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2024-11,90931.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2024-12,60529.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2025-01,69940.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2025-02,87177.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2025-03,124244.0
@@ -5534,6 +5225,18 @@ HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residen
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2026-08,127323.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2026-09,110315.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes em Portugal,2026-10,114130.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes no Estrangeiro,2024-01,58205.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes no Estrangeiro,2024-02,71327.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes no Estrangeiro,2024-03,125767.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes no Estrangeiro,2024-04,190499.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes no Estrangeiro,2024-05,292300.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes no Estrangeiro,2024-06,360155.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes no Estrangeiro,2024-07,501256.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes no Estrangeiro,2024-08,540832.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes no Estrangeiro,2024-09,398174.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes no Estrangeiro,2024-10,253088.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes no Estrangeiro,2024-11,104712.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes no Estrangeiro,2024-12,70276.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes no Estrangeiro,2025-01,65021.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes no Estrangeiro,2025-02,77760.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Dormidas - Residentes no Estrangeiro,2025-03,125460.0
@@ -5647,29 +5350,18 @@ HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Espanha,2026-07,61
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Espanha,2026-08,93239.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Espanha,2026-09,47091.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Espanha,2026-10,22301.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2024-01,10068.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2024-02,14258.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2024-03,25355.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2024-04,33754.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2024-05,46811.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2024-06,70529.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2024-07,75894.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2024-08,68621.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2024-09,67065.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2024-10,38280.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2024-11,20531.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2024-12,11434.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2025-01,10365.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2025-02,13229.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2025-03,26699.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2025-04,35867.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2025-05,53619.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2025-06,74958.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2025-07,79169.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2025-08,68429.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2025-09,61655.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2025-10,35759.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos,2025-11,16815.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos da América,2024-01,10068.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos da América,2024-02,14258.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos da América,2024-03,25355.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos da América,2024-04,33754.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos da América,2024-05,46811.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos da América,2024-06,70529.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos da América,2024-07,75894.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos da América,2024-08,68621.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos da América,2024-09,67065.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos da América,2024-10,38280.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos da América,2024-11,20531.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos da América,2024-12,11434.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos da América,2025-01,10430.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos da América,2025-02,13335.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Estados Unidos da América,2025-03,26929.0
@@ -5964,29 +5656,18 @@ HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Reino Unido,2026-0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Reino Unido,2026-08,16106.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Reino Unido,2026-09,14001.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Reino Unido,2026-10,8073.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2024-01,1487.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2024-02,1694.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2024-03,3165.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2024-04,6702.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2024-05,10531.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2024-06,15331.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2024-07,25114.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2024-08,14873.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2024-09,15394.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2024-10,10643.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2024-11,2936.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2024-12,2038.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2025-01,1073.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2025-02,1542.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2025-03,3817.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2025-04,9719.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2025-05,12167.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2025-06,16253.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2025-07,30925.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2025-08,16065.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2025-09,15127.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2025-10,9876.0
-HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suiça,2025-11,2544.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suíça,2024-01,1487.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suíça,2024-02,1694.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suíça,2024-03,3165.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suíça,2024-04,6702.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suíça,2024-05,10531.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suíça,2024-06,15331.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suíça,2024-07,25114.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suíça,2024-08,14873.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suíça,2024-09,15394.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suíça,2024-10,10643.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suíça,2024-11,2936.0
+HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suíça,2024-12,2038.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suíça,2025-01,1079.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suíça,2025-02,1540.0
 HT-TER-AL-Dormidas-PR-Total,"HT, TER e AL- Dormidas PR-Total",Suíça,2025-03,3810.0
