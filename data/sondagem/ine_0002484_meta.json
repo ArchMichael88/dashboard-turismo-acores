@@ -1,0 +1,2 @@
+# 400 https://www.ine.pt/ine/json_indicador/pindica.jsp?op=1&varcd=0002484&lang=PT
+{"erro":"Parametro op invalido (apenas op=2 e suportado)"}

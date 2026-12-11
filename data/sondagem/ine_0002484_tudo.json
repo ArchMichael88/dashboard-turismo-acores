@@ -1,0 +1,8 @@
+# 429 https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0002484&lang=PT
+<html>
+<head><title>429 Too Many Requests</title></head>
+<body>
+<center><h1>429 Too Many Requests</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
