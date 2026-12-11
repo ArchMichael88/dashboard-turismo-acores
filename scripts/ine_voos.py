@@ -14,6 +14,8 @@ Só tráfego "Total" (regular + não regular).
 from __future__ import annotations
 
 import csv
+import datetime as dt
+import os
 import json
 import sys
 from pathlib import Path
@@ -29,7 +31,9 @@ AEROPORTOS = {  # código ICAO -> ilha
 }
 MESES = {m: i + 1 for i, m in enumerate(["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
                                           "agosto", "setembro", "outubro", "novembro", "dezembro"])}
-DESDE = 2015
+DESDE = 2018
+# O INE recusa a série inteira ("excede o limite de linhas"): pede-se mês a mês.
+# Histórico completo à segunda-feira ou quando corre à mão; nos outros dias só os últimos 15 meses (revisões).
 
 
 def periodo(rotulo: str) -> str | None:
@@ -39,21 +43,37 @@ def periodo(rotulo: str) -> str | None:
     return None
 
 
+def meses_a_pedir() -> list[str]:
+    hoje = dt.date.today()
+    completo = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" or hoje.weekday() == 0 or os.environ.get("INE_COMPLETO")
+    a, m = (DESDE, 1) if completo else ((hoje.year * 12 + hoje.month - 1 - 15) // 12, (hoje.year * 12 + hoje.month - 1 - 15) % 12 + 1)
+    out = []
+    while (a, m) <= (hoje.year, hoje.month):
+        out.append(f"{a}{m:02d}")
+        a, m = (a + 1, 1) if m == 12 else (a, m + 1)
+    return out
+
+
 def main() -> int:
     s = requests.Session()
     s.headers["User-Agent"] = "dashboard-turismo-acores/1.0"
     linhas, manifest = [], {}
     for varcd, fonte in INDICADORES.items():
-        r = s.get(API.format(v=varcd), timeout=(20, 300))
-        r.raise_for_status()
-        j = r.json()[0]
-        if "Dados" not in j:
-            print("INE sem dados para", varcd, json.dumps(j)[:300], file=sys.stderr)
-            return 1
-        manifest[fonte] = {"name": j.get("IndicadorDsg", varcd), "url": API.format(v=varcd),
-                           "modified": j.get("DataUltimoAtualizacao")}
         totais: dict[tuple[str, str], float] = {}
-        for rot, regs in j["Dados"].items():
+        dados: dict[str, list] = {}
+        for ym in meses_a_pedir():
+            r = s.get(API.format(v=varcd) + f"&Dim1=S3A{ym}", timeout=(20, 120))
+            r.raise_for_status()
+            j = r.json()[0]
+            if "Dados" not in j:
+                continue  # mês ainda não publicado
+            dados.update(j["Dados"])
+            manifest[fonte] = {"name": j.get("IndicadorDsg", varcd), "url": API.format(v=varcd),
+                               "modified": j.get("DataUltimoAtualizacao")}
+        if not dados:
+            print("INE sem dados para", varcd, file=sys.stderr)
+            return 1
+        for rot, regs in dados.items():
             per = periodo(rot)
             if not per or int(per[:4]) < DESDE:
                 continue
