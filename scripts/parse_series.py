@@ -1,0 +1,140 @@
+"""Extrai séries temporais das folhas em data/sheets/ para data/series.csv (formato longo).
+
+Heurística genérica (a afinar depois de ver os ficheiros reais):
+- procura uma linha de cabeçalho com vários períodos (anos, meses, datas);
+- cada linha abaixo com um rótulo de texto e valores numéricos vira uma série;
+- se os períodos estiverem na primeira coluna (tabela transposta), faz o inverso.
+Saída: fonte, folha, serie, periodo (AAAA-MM ou AAAA), valor.
+"""
+from __future__ import annotations
+
+import csv
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SHEETS = ROOT / "data" / "sheets"
+
+MESES = {
+    "jan": 1, "fev": 2, "feb": 2, "mar": 3, "abr": 4, "apr": 4, "mai": 5, "may": 5,
+    "jun": 6, "jul": 7, "ago": 8, "aug": 8, "set": 9, "sep": 9, "out": 10, "oct": 10,
+    "nov": 11, "dez": 12, "dec": 12,
+}
+
+
+def norm_period(v: str, ano_corrente: int | None = None) -> str | None:
+    s = str(v).strip().lower()
+    if not s or s == "nan":
+        return None
+    m = re.match(r"^(\d{4})-(\d{2})-\d{2}", s)  # data excel convertida
+    if m:
+        return f"{m.group(1)}-{m.group(2)}"
+    m = re.match(r"^(\d{4})(?:\.0)?$", s)
+    if m and 1990 <= int(m.group(1)) <= 2100:
+        return m.group(1)
+    m = re.match(r"^(\d{4})\s*[-/ .]?\s*([a-zç]{3})", s) or None
+    if m and m.group(2)[:3] in MESES:
+        return f"{m.group(1)}-{MESES[m.group(2)[:3]]:02d}"
+    m = re.match(r"^([a-zç]{3})[a-zç]*\.?\s*[-/ ]?\s*(\d{2,4})$", s)
+    if m and m.group(1) in MESES:
+        y = int(m.group(2))
+        y = y + 2000 if y < 100 else y
+        return f"{y}-{MESES[m.group(1)]:02d}"
+    m = re.match(r"^([a-zç]{3})[a-zç]*\.?$", s)
+    if m and m.group(1) in MESES and ano_corrente:
+        return f"{ano_corrente}-{MESES[m.group(1)]:02d}"
+    return None
+
+
+def to_num(v: str) -> float | None:
+    s = str(v).strip().replace(" ", "").replace(" ", "")
+    if s in ("", "nan", "-", "..", "x", "§"):
+        return None
+    try:
+        return float(s)
+    except ValueError:
+        s2 = s.replace(".", "").replace(",", ".")
+        try:
+            return float(s2)
+        except ValueError:
+            return None
+
+
+def parse_rows(rows: list[list[str]]) -> list[tuple[str, str, float]]:
+    out = []
+    # 1) períodos em linha de cabeçalho
+    best = None
+    for i, row in enumerate(rows[:40]):
+        periods = {j: norm_period(c) for j, c in enumerate(row)}
+        periods = {j: p for j, p in periods.items() if p}
+        if len(periods) >= 3 and (best is None or len(periods) > len(best[1])):
+            best = (i, periods)
+    if best:
+        i0, periods = best
+        # se o cabeçalho tem só meses e a linha acima tem anos, combina
+        for r in rows[i0 + 1:]:
+            label = next((c.strip() for c in r[: min(periods)] if c.strip() and to_num(c) is None), None)
+            if not label:
+                continue
+            for j, p in periods.items():
+                if j < len(r):
+                    val = to_num(r[j])
+                    if val is not None:
+                        out.append((label, p, val))
+        if out:
+            return out
+    # 2) períodos na primeira coluna (transposta)
+    hdr_idx = None
+    for i, row in enumerate(rows[:40]):
+        texts = [c for c in row[1:] if c.strip() and to_num(c) is None]
+        if len(texts) >= 2:
+            hdr_idx = i
+            break
+    if hdr_idx is None:
+        return out
+    header = rows[hdr_idx]
+    ano = None
+    for r in rows[hdr_idx + 1:]:
+        if not r:
+            continue
+        first = r[0].strip()
+        if re.match(r"^\d{4}(\.0)?$", first):
+            ano = int(float(first))
+        p = norm_period(first, ano)
+        if not p and len(r) > 1:
+            p = norm_period(r[1], ano)
+        if not p:
+            continue
+        for j in range(1, len(r)):
+            if j < len(header) and header[j].strip():
+                val = to_num(r[j])
+                if val is not None:
+                    out.append((header[j].strip(), p, val))
+    return out
+
+
+def main() -> int:
+    index = json.loads((ROOT / "data" / "sheets_index.json").read_text())
+    total = 0
+    resumo = {}
+    with open(ROOT / "data" / "series.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["fonte", "folha", "serie", "periodo", "valor"])
+        for fonte, sheets in index.items():
+            for sh in sheets:
+                with open(SHEETS / sh["csv"], encoding="utf-8") as f:
+                    rows = [[c for c in r] for r in csv.reader(f)]
+                recs = parse_rows(rows)
+                for label, p, v in recs:
+                    w.writerow([fonte, sh["sheet"], label, p, v])
+                resumo[f"{fonte}/{sh['sheet']}"] = len(recs)
+                total += len(recs)
+    (ROOT / "data" / "series_resumo.json").write_text(json.dumps(resumo, ensure_ascii=False, indent=1))
+    print(f"{total} valores extraídos")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

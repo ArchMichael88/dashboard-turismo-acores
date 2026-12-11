@@ -1,0 +1,57 @@
+name: Atualizar dados SREA
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # todas as segundas às 06:00 UTC
+    - cron: "0 6 1,11,29 * *"  # dias típicos de publicação do SREA
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-dados
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+      SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+      INGEST_TOKEN: ${{ secrets.INGEST_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Descarregar do SREA
+        run: python scripts/fetch_srea.py
+
+      - name: Converter folhas para CSV
+        run: python scripts/dump_sheets.py
+
+      - name: Extrair séries
+        run: python scripts/parse_series.py
+
+      - name: Gravar no Supabase
+        if: env.SUPABASE_URL != '' && env.INGEST_TOKEN != ''
+        run: python scripts/load_supabase.py
+
+      - name: Guardar dados no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Sem alterações."
+          else
+            git commit -m "Dados SREA atualizados $(date -u +%Y-%m-%d)"
+            git push
+          fi
