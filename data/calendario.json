@@ -1,0 +1,2510 @@
+[
+ {
+  "data": "2025-12-22",
+  "titulo": "Valor Mediano da Avaliação Bancário da Habitação",
+  "descricao": "",
+  "relevante": false
+ },
+ {
+  "data": "2025-12-23",
+  "titulo": "Estado das culturas e previsão das colheitas",
+  "descricao": "",
+  "relevante": false
+ },
+ {
+  "data": "2025-12-23",
+  "titulo": "Estatísticas TPA e CA",
+  "descricao": "",
+  "relevante": false
+ },
+ {
+  "data": "2025-12-23",
+  "titulo": "Estatísticas da Energia Elétrica",
+  "descricao": "",
+  "relevante": false
+ },
+ {
+  "data": "2025-12-23",
+  "titulo": "Valor e Número de Transações de Alojamentos Familiares",
+  "descricao": "",
+  "relevante": true
+ },
+ {
+  "data": "2025-12-31",
+  "titulo": "Estatísticas da Atividade Turística",
+  "descricao": "novembro 2025",
+  "relevante": true
+ },
+ {
+  "data": "2026-01-02",
+  "titulo": "Movimento Embarcações de Recreio",
+  "descricao": "novembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-02",
+  "titulo": "Movimento Navios de Cruzeiro",
+  "descricao": "novembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-02",
+  "titulo": "Movimento de Passageiros Marítimos",
+  "descricao": "novembro de 2025",
+  "relevante": true
+ },
+ {
+  "data": "2026-01-02",
+  "titulo": "Movimento de Passageiros Terrestre",
+  "descricao": "novembro de 2025",
+  "relevante": true
+ },
+ {
+  "data": "2026-01-09",
+  "titulo": "Comércio Internacional",
+  "descricao": "novembro 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-09",
+  "titulo": "Edifícios Licenciados",
+  "descricao": "novembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-09",
+  "titulo": "Gado Abatido e Aprovado para Consumo",
+  "descricao": "novembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-09",
+  "titulo": "Leite de Vaca e Produtos Lácteos",
+  "descricao": "novembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-09",
+  "titulo": "Movimento de Passageiros Aéreos",
+  "descricao": "dezembro 2025",
+  "relevante": true
+ },
+ {
+  "data": "2026-01-09",
+  "titulo": "Teleconsultas",
+  "descricao": "4.º Trimestre de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-09",
+  "titulo": "Venda de Veículos Automóveis",
+  "descricao": "novembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-13",
+  "titulo": "Índice de Preços no Consumidor (IPC)",
+  "descricao": "dezembro 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-15",
+  "titulo": "Indicador de Atividade Económica (IAE-Açores)",
+  "descricao": "novembro 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-15",
+  "titulo": "Indicador do Consumo Privado (ICP-Açores)",
+  "descricao": "novembro 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-16",
+  "titulo": "Pesca",
+  "descricao": "dezembro 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-19",
+  "titulo": "Venda de Cimento",
+  "descricao": "dezembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-20",
+  "titulo": "Índice de Vendas do Comércio a Retalho – Produtos Alimentares",
+  "descricao": "dezembro 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-21",
+  "titulo": "Indicador de Taxas de Juro Implícitas no Crédito à Habitação",
+  "descricao": "dezembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-23",
+  "titulo": "Estado das Culturas e previsão das colheitas",
+  "descricao": "dezembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-26",
+  "titulo": "Operações em TPA e CA",
+  "descricao": "dezembro 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-27",
+  "titulo": "Valor Mediano da Avaliação Bancário da Habitação",
+  "descricao": "dezembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-28",
+  "titulo": "Estatísticas da Energia Elétrica",
+  "descricao": "dezembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-30",
+  "titulo": "Estatísticas da Atividade Turística",
+  "descricao": "dezembro 2025",
+  "relevante": true
+ },
+ {
+  "data": "2026-01-30",
+  "titulo": "Movimento Embarcações de Recreio",
+  "descricao": "dezembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-30",
+  "titulo": "Movimento Navios de Cruzeiro",
+  "descricao": "dezembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-01-30",
+  "titulo": "Movimento de Passageiros Marítimos",
+  "descricao": "dezembro de 2025",
+  "relevante": true
+ },
+ {
+  "data": "2026-01-30",
+  "titulo": "Movimento de Passageiros Terrestre",
+  "descricao": "dezembro de 2025",
+  "relevante": true
+ },
+ {
+  "data": "2026-02-04",
+  "titulo": "Inquérito ao Emprego",
+  "descricao": "4.º Trimestre 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-05",
+  "titulo": "Estatísticas do Cinema",
+  "descricao": "4.º Trimestre 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-09",
+  "titulo": "Comércio Internacional",
+  "descricao": "dezembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-09",
+  "titulo": "Edifícios Licenciados",
+  "descricao": "dezembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-09",
+  "titulo": "Movimento de Passageiros Aéreos",
+  "descricao": "janeiro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-02-10",
+  "titulo": "Gado Abatido e Aprovado para Consumo",
+  "descricao": "dezembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-10",
+  "titulo": "Leite de Vaca e Produtos Lácteos",
+  "descricao": "dezembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-10",
+  "titulo": "Venda de Veículos Automóveis",
+  "descricao": "dezembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-11",
+  "titulo": "Índice de Preços no Consumidor (IPC)",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-13",
+  "titulo": "Indicador de Atividade Económica (IAE-Açores)",
+  "descricao": "dezembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-13",
+  "titulo": "Indicador do Consumo Privado (ICP-Açores)",
+  "descricao": "dezembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-13",
+  "titulo": "Remuneração Mensal Média por Trabalhador",
+  "descricao": "4.º Trimestre 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-13",
+  "titulo": "Saída de Conservas para o exterior",
+  "descricao": "4.º Trimestre 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-13",
+  "titulo": "Índice de Custo do Trabalho",
+  "descricao": "4.º Trimestre 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-16",
+  "titulo": "Estatística Mensal da Pesca",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-18",
+  "titulo": "Movimento Navios de Cruzeiro",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-19",
+  "titulo": "Indicador de Taxas de Juro Implícitas no Crédito à Habitação",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-19",
+  "titulo": "Saída da RAA de Carne de Bovino",
+  "descricao": "4.º Trimestre 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-19",
+  "titulo": "Saída de peixe fresco da RAA por via aérea",
+  "descricao": "4.º Trimestre 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-20",
+  "titulo": "Principais Produtos Lácteos - saída",
+  "descricao": "4.º Trimestre 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-20",
+  "titulo": "Venda de Cimento",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-20",
+  "titulo": "Índice de Vendas do Comércio a Retalho - Produtos Alimentares",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-23",
+  "titulo": "Operações em TPA e CA",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-24",
+  "titulo": "Estado das Culturas e previsão das colheitas",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-25",
+  "titulo": "Boletim Trimestral",
+  "descricao": "4.º Trimestre 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-25",
+  "titulo": "Valor Mediano da Avaliação Bancário da Habitação",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-25",
+  "titulo": "Visitação aos centros de interpretação ambiental e Visitas à montanha do pico",
+  "descricao": "4º Trimestre de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-26",
+  "titulo": "Bovinos vivos saídos da Região",
+  "descricao": "4.º Trimestre de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-26",
+  "titulo": "Estatísticas da Energia Elétrica",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-27",
+  "titulo": "Estatísticas da Atividade Turística",
+  "descricao": "janeiro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-02-27",
+  "titulo": "Movimento Embarcações de Recreio",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-02-27",
+  "titulo": "Movimento de Passageiros Marítimos",
+  "descricao": "janeiro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-03-02",
+  "titulo": "Movimento de Passageiros Terrestre",
+  "descricao": "<i>janeiro de 2026</i>",
+  "relevante": true
+ },
+ {
+  "data": "2026-03-04",
+  "titulo": "Introduções no consumo de combustíveis – Infranual",
+  "descricao": "agosto de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-06",
+  "titulo": "PIB por Ilha",
+  "descricao": "2021-2022 (Base 2021)",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-09",
+  "titulo": "Movimento de Passageiros Aéreos",
+  "descricao": "fevereiro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-03-10",
+  "titulo": "Edifícios Licenciados",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-10",
+  "titulo": "Gado Abatido e Aprovado para Consumo",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-10",
+  "titulo": "Leite de Vaca e Produtos Lácteos",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-11",
+  "titulo": "Índice de Preços no Consumidor (IPC)",
+  "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-12",
+  "titulo": "Comércio Internacional",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-13",
+  "titulo": "Indicador de Atividade Económica (IAE-Açores)",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-13",
+  "titulo": "Indicador do Consumo Privado (ICP-Açores)",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-16",
+  "titulo": "Estatística Mensal da Pesca",
+  "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-17",
+  "titulo": "Venda de Veículos Automóveis",
+  "descricao": "janeiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-19",
+  "titulo": "Indicador de Taxas de Juro Implícitas no Crédito à Habitação",
+  "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-20",
+  "titulo": "Venda de Cimento",
+  "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-23",
+  "titulo": "Operações em TPA e CA",
+  "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-23",
+  "titulo": "Valor e Número de Transações de Alojamentos Familiares",
+  "descricao": "4.º Trimestre 2025",
+  "relevante": true
+ },
+ {
+  "data": "2026-03-23",
+  "titulo": "Índice de Vendas do Comércio a Retalho - Produtos Alimentares",
+  "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-24",
+  "titulo": "Estado das Culturas e Previsão das Colheitas",
+  "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-25",
+  "titulo": "Valor Mediano da Avaliação Bancário da Habitação",
+  "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-26",
+  "titulo": "Estatísticas da Energia Elétrica",
+  "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-26",
+  "titulo": "Procedimento dos Défices Excessivos (PDE) - 1.ª notificação",
+  "descricao": "2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-27",
+  "titulo": "Movimento Embarcações de Recreio",
+  "descricao": "fevereiro de 202+6",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-27",
+  "titulo": "Movimento Navios de Cruzeiro",
+  "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-27",
+  "titulo": "Movimento de Passageiros Marítimos",
+  "descricao": "fevereiro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-03-30",
+  "titulo": "Introduções no consumo de combustíveis líquidos e gasosos e tipo de combustível",
+  "descricao": "dezembro de 2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-03-31",
+  "titulo": "Estatísticas da Atividade Turística",
+  "descricao": "fevereiro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-03-31",
+  "titulo": "Movimento de Passageiros Terrestres",
+  "descricao": "fevereiro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-04-09",
+  "titulo": "Comércio Internacional",
+  "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-09",
+  "titulo": "Edifícios Licenciados",
+  "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-09",
+  "titulo": "Movimento de Passageiros Aéreos",
+  "descricao": "março de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-04-10",
+  "titulo": "Gado Abatido e Aprovado para Consumo",
+  "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-10",
+  "titulo": "Leite de Vaca e Produtos Lácteos",
+  "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-10",
+  "titulo": "Venda de Veículos Automóveis",
+  "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-13",
+  "titulo": "Índice de Preços no Consumidor (IPC)",
+  "descricao": "março de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-15",
+  "titulo": "Indicador de Atividade Económica (IAE-Açores)",
+  "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-15",
+  "titulo": "Indicador do Consumo Privado (ICP-Açores)",
+  "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-17",
+  "titulo": "PIB por ilha",
+  "descricao": "2023 (definitivo)",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-20",
+  "titulo": "Venda de Cimento",
+  "descricao": "março de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-20",
+  "titulo": "Índice de Vendas do Comércio a Retalho - Produtos Alimentares",
+  "descricao": "março de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-21",
+  "titulo": "Indicador de Taxas de Juro Implícitas no Crédito à Habitação",
+  "descricao": "março de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-22",
+  "titulo": "Estatísticas das Pescas",
+  "descricao": "março de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-23",
+  "titulo": "Estatísticas TPA e CA",
+  "descricao": "março de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-24",
+  "titulo": "Estado das Culturas e Previsão das Colheitas",
+  "descricao": "março de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-24",
+  "titulo": "Estatísticas da Energia Elétrica",
+  "descricao": "março de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-24",
+  "titulo": "Teleconsultas no Serviço Regional de Saúde",
+  "descricao": "1.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-27",
+  "titulo": "Movimento de Passageiros Marítimos, Embarcações de Recreio e Navios de Cruzeiro",
+  "descricao": "março de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-04-27",
+  "titulo": "Valor Mediano da Avaliação Bancário da Habitação",
+  "descricao": "março de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-04-30",
+  "titulo": "Estatísticas da Atividade Turística",
+  "descricao": "março de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-04-30",
+  "titulo": "Movimento de Passageiros Terrestres",
+  "descricao": "março de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-05-06",
+  "titulo": "Inquérito ao Emprego",
+  "descricao": "1.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-07",
+  "titulo": "Estatísticas do Cinema",
+  "descricao": "1.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-08",
+  "titulo": "Comércio Internacional",
+  "descricao": "março de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-08",
+  "titulo": "Edifícios Licenciados",
+  "descricao": "março de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-11",
+  "titulo": "Movimento de Passageiros Aéreos",
+  "descricao": "abril de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-05-12",
+  "titulo": "Gado Abatido e Aprovado para Consumo",
+  "descricao": "março de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-12",
+  "titulo": "Leite de Vaca e Produtos Lácteos",
+  "descricao": "março de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-12",
+  "titulo": "Venda de Veículos Automóveis",
+  "descricao": "março de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-13",
+  "titulo": "Índice de Custo do Trabalho",
+  "descricao": "1.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-13",
+  "titulo": "Índice de Preços no Consumidor (IPC)",
+  "descricao": "abril de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-14",
+  "titulo": "Saída de Conservas para o exterior",
+  "descricao": "1.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-15",
+  "titulo": "Indicador de Atividade Económica (IAE-Açores)",
+  "descricao": "março de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-15",
+  "titulo": "Indicador do Consumo Privado (ICP-Açores)",
+  "descricao": "março de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-15",
+  "titulo": "Remuneração Mensal Média por Trabalhador",
+  "descricao": "1.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-18",
+  "titulo": "Estatísticas das Pescas",
+  "descricao": "abril de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-18",
+  "titulo": "Saída da RAA de Carne de Bovino",
+  "descricao": "1.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-18",
+  "titulo": "Saída de peixe fresco da RAA por via aérea",
+  "descricao": "1.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-19",
+  "titulo": "Empréstimos Bancários",
+  "descricao": "1.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-19",
+  "titulo": "Visitas Centros Ambientais, Cavidades Vulcânicas e Montanha do Pico",
+  "descricao": "1.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-20",
+  "titulo": "Venda de Cimento",
+  "descricao": "abril de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-20",
+  "titulo": "Índice de Vendas do Comércio a Retalho - Produtos Alimentares",
+  "descricao": "abril de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-21",
+  "titulo": "Indicador de Taxas de Juro Implícitas no Crédito à Habitação",
+  "descricao": "abril de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-26",
+  "titulo": "Estado das Culturas e Previsão das Colheitas",
+  "descricao": "abril de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-26",
+  "titulo": "Estatísticas TPA e CA",
+  "descricao": "abril de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-26",
+  "titulo": "Estatísticas da Energia Elétrica",
+  "descricao": "abril de2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-27",
+  "titulo": "Boletim Trimestral",
+  "descricao": "1.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-27",
+  "titulo": "Bovinos Vivos Saídos da Região",
+  "descricao": "1.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-27",
+  "titulo": "Entrada/Saída de Mercadorias na RAA por via marítima",
+  "descricao": "4.º trimestre de 2025",
+  "relevante": true
+ },
+ {
+  "data": "2026-05-27",
+  "titulo": "Movimento de Passageiros Marítimos, Embarcações de Recreio e Navios de Cruzeiro",
+  "descricao": "abril de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-05-27",
+  "titulo": "Principais Produtos Lácteos - saída",
+  "descricao": "1.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-27",
+  "titulo": "Valor Mediano da Avaliação Bancário da Habitação",
+  "descricao": "abril de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-05-29",
+  "titulo": "Estatísticas da Atividade Turística",
+  "descricao": "abril de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-05-29",
+  "titulo": "Movimento de Passageiros Terrestres",
+  "descricao": "abril de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-06-09",
+  "titulo": "Comércio Internacional",
+  "descricao": "abril de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-09",
+  "titulo": "Edifícios Licenciados",
+  "descricao": "abril de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-09",
+  "titulo": "Movimento de Passageiros Aéreos",
+  "descricao": "maio de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-06-12",
+  "titulo": "Índice de Preços no Consumidor (IPC)",
+  "descricao": "maio de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-15",
+  "titulo": "Indicador de Atividade Económica (IAE-Açores)",
+  "descricao": "abril de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-15",
+  "titulo": "Indicador do Consumo Privado (ICP-Açores)",
+  "descricao": "abril de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-16",
+  "titulo": "Gado Abatido e Aprovado para Consumo",
+  "descricao": "abril de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-16",
+  "titulo": "Leite de Vaca e Produtos Lácteos",
+  "descricao": "abril de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-16",
+  "titulo": "Venda de Veículos Automóveis",
+  "descricao": "abril de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-22",
+  "titulo": "Estimativas de População Residente",
+  "descricao": "2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-22",
+  "titulo": "Indicador de Taxas de Juro Implícitas no Crédito à Habitação",
+  "descricao": "maio de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-22",
+  "titulo": "Venda de Cimento",
+  "descricao": "maio de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-22",
+  "titulo": "Índice de Vendas do Comércio a Retalho - Produtos Alimentares",
+  "descricao": "maio de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-23",
+  "titulo": "Entrada/Saída de Mercadorias na RAA por via marítima",
+  "descricao": "1.º trimestre de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-06-23",
+  "titulo": "Estatísticas das Pescas",
+  "descricao": "maio de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-24",
+  "titulo": "Inquérito Nacional de Saúde",
+  "descricao": "2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-25",
+  "titulo": "Estatísticas TPA e CA",
+  "descricao": "maio de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-26",
+  "titulo": "Estado das Culturas e Previsão das Colheitas",
+  "descricao": "maio de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-26",
+  "titulo": "Estatísticas da Energia Elétrica",
+  "descricao": "maio de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-26",
+  "titulo": "Movimento de Passageiros Marítimos, Embarcações de Recreio e Navios de Cruzeiro",
+  "descricao": "maio de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-06-26",
+  "titulo": "Valor Mediano da Avaliação Bancário da Habitação",
+  "descricao": "maio de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-06-26",
+  "titulo": "Valor e Número de Transações de Alojamentos Familiares",
+  "descricao": "1.º trimestre de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-06-30",
+  "titulo": "Estatísticas da Atividade Turística",
+  "descricao": "maio de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-06-30",
+  "titulo": "Movimento de Passageiros Terrestres",
+  "descricao": "maio de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-07-07",
+  "titulo": "Introduções no Consumo de Combustíveis",
+  "descricao": "1.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-09",
+  "titulo": "Estatísticas do Turismo",
+  "descricao": "2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-09",
+  "titulo": "Movimento de Passageiros Aéreos",
+  "descricao": "junho de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-07-10",
+  "titulo": "Comércio Internacional",
+  "descricao": "maio de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-10",
+  "titulo": "Edifícios Licenciados",
+  "descricao": "maio de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-10",
+  "titulo": "Gado Abatido e Aprovado para Consumo",
+  "descricao": "maio de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-10",
+  "titulo": "Leite de Vaca e Produtos Lácteos",
+  "descricao": "maio de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-10",
+  "titulo": "Teleconsultas no Serviço Regional de Saúde",
+  "descricao": "2.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-10",
+  "titulo": "Venda de Veículos Automóveis",
+  "descricao": "maio de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-10",
+  "titulo": "Índice de Preços no Consumidor (IPC)",
+  "descricao": "junho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-15",
+  "titulo": "Indicador de Atividade Económica (IAE-Açores)",
+  "descricao": "maio de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-15",
+  "titulo": "Indicador do Consumo Privado (ICP-Açores)",
+  "descricao": "maio de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-16",
+  "titulo": "Estatísticas das Pescas",
+  "descricao": "junho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-20",
+  "titulo": "Indicador de Taxas de Juro Implícitas no Crédito à Habitação",
+  "descricao": "junho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-20",
+  "titulo": "Venda de Cimento",
+  "descricao": "Junho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-20",
+  "titulo": "Índice de Vendas do Comércio a Retalho - Produtos Alimentares",
+  "descricao": "junho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-23",
+  "titulo": "Estatísticas TPA e CA",
+  "descricao": "junho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-24",
+  "titulo": "Estado das Culturas e Previsão das Colheitas",
+  "descricao": "junho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-24",
+  "titulo": "Estatísticas da Energia Elétrica",
+  "descricao": "junho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-24",
+  "titulo": "Valor Mediano da Avaliação Bancário da Habitação",
+  "descricao": "junho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-27",
+  "titulo": "Inquérito Nacional de Saúde - Módulo das Crianças",
+  "descricao": "2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-27",
+  "titulo": "Movimento de Passageiros Marítimos, Embarcações de Recreio e Navios de Cruzeiro",
+  "descricao": "junho de 2027",
+  "relevante": true
+ },
+ {
+  "data": "2026-07-29",
+  "titulo": "Estimativas de População Residente",
+  "descricao": "Evolução 2021-2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-07-31",
+  "titulo": "Estatísticas da Atividade Turística",
+  "descricao": "junho de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-07-31",
+  "titulo": "Movimento de Passageiros Terrestres",
+  "descricao": "junho de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-08-05",
+  "titulo": "Inquérito ao Emprego",
+  "descricao": "2.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-07",
+  "titulo": "Comércio Internacional",
+  "descricao": "junho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-07",
+  "titulo": "Edifícios Licenciados",
+  "descricao": "junho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-07",
+  "titulo": "Estatísticas do Cinema",
+  "descricao": "2.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-10",
+  "titulo": "Movimento de Passageiros Aéreos",
+  "descricao": "julho de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-08-12",
+  "titulo": "Gado Abatido e Aprovado para Consumo",
+  "descricao": "junho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-12",
+  "titulo": "Leite de Vaca e Produtos Lácteos",
+  "descricao": "junho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-12",
+  "titulo": "Venda de Veículos Automóveis",
+  "descricao": "junho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-12",
+  "titulo": "Índice de Preços no Consumidor (IPC)",
+  "descricao": "julho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-13",
+  "titulo": "Entrada/Saída de Mercadorias na RAA por via marítima",
+  "descricao": "2.º trimestre de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-08-13",
+  "titulo": "Índice de Custo do Trabalho",
+  "descricao": "2.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-14",
+  "titulo": "Indicador de Atividade Económica (IAE-Açores)",
+  "descricao": "junho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-14",
+  "titulo": "Indicador do Consumo Privado (ICP-Açores)",
+  "descricao": "junho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-14",
+  "titulo": "Principais Produtos Lácteos - saída",
+  "descricao": "2.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-14",
+  "titulo": "Saída de Conservas para o exterior",
+  "descricao": "2.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-17",
+  "titulo": "Remuneração Mensal Média por Trabalhador",
+  "descricao": "2.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-18",
+  "titulo": "Bovinos Vivos Saídos da Região",
+  "descricao": "2.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-18",
+  "titulo": "Saída da RAA de Carne de Bovino",
+  "descricao": "2.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-18",
+  "titulo": "Saída de peixe fresco da RAA por via aérea",
+  "descricao": "2.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-19",
+  "titulo": "Empréstimos Bancários",
+  "descricao": "2.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-19",
+  "titulo": "Visitas Centros Ambientais, Cavidades Vulcânicas e Montanha do Pico",
+  "descricao": "2.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-20",
+  "titulo": "Indicador de Taxas de Juro Implícitas no Crédito à Habitação",
+  "descricao": "julho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-20",
+  "titulo": "Índice de Vendas do Comércio a Retalho - Produtos Alimentares",
+  "descricao": "julho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-24",
+  "titulo": "Estatísticas das Pescas",
+  "descricao": "julho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-25",
+  "titulo": "Venda de Cimento",
+  "descricao": "julho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-26",
+  "titulo": "Estado das Culturas e Previsão das Colheitas",
+  "descricao": "julho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-26",
+  "titulo": "Estatísticas TPA e CA",
+  "descricao": "julho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-26",
+  "titulo": "Valor Mediano da Avaliação Bancário da Habitação",
+  "descricao": "julho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-27",
+  "titulo": "Boletim Trimestral",
+  "descricao": "2.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-27",
+  "titulo": "Estatísticas da Energia Elétrica",
+  "descricao": "julho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-08-27",
+  "titulo": "Movimento de Passageiros Marítimos, Embarcações de Recreio e Navios de Cruzeiro",
+  "descricao": "julho de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-08-31",
+  "titulo": "Estatísticas da Atividade Turística",
+  "descricao": "julho de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-08-31",
+  "titulo": "Movimento de Passageiros Terrestres",
+  "descricao": "julho de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-09-09",
+  "titulo": "Comércio Internacional",
+  "descricao": "julho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-09-09",
+  "titulo": "Edifícios Licenciados",
+  "descricao": "julho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-09-09",
+  "titulo": "Movimento de Passageiros Aéreos",
+  "descricao": "agosto de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-09-10",
+  "titulo": "Índice de Preços no Consumidor (IPC)",
+  "descricao": "agosto de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-09-11",
+  "titulo": "Gado Abatido e Aprovado para Consumo",
+  "descricao": "julho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-09-11",
+  "titulo": "Leite de Vaca e Produtos Lácteos",
+  "descricao": "julho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-09-15",
+  "titulo": "Indicador de Atividade Económica (IAE-Açores)",
+  "descricao": "julho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-09-15",
+  "titulo": "Indicador do Consumo Privado (ICP-Açores)",
+  "descricao": "julho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-09-17",
+  "titulo": "Estatísticas das Pescas",
+  "descricao": "agosto de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-09-18",
+  "titulo": "Indicador de Taxas de Juro Implícitas no Crédito à Habitação",
+  "descricao": "agosto de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-09-18",
+  "titulo": "Venda de Veículos Automóveis",
+  "descricao": "julho de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-09-21",
+  "titulo": "Venda de Cimento",
+  "descricao": "agosto de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-09-21",
+  "titulo": "Índice de Vendas do Comércio a Retalho - Produtos Alimentares",
+  "descricao": "agosto de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-09-22",
+  "titulo": "Valor e Número de Transações de Alojamentos Familiares",
+  "descricao": "2.º trimestre de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-09-23",
+  "titulo": "Procedimento dos Défices Excessivos (PDE) - 2.ª notificação",
+  "descricao": "2025 (provisório)",
+  "relevante": false
+ },
+ {
+  "data": "2026-09-24",
+  "titulo": "Estado das Culturas e Previsão das Colheitas",
+  "descricao": "agosto de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-09-24",
+  "titulo": "Valor Mediano da Avaliação Bancário da Habitação",
+  "descricao": "agosto de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-09-25",
+  "titulo": "Estatísticas TPA e CA",
+  "descricao": "agosto de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-09-25",
+  "titulo": "Estatísticas da Energia Elétrica",
+  "descricao": "agosto de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-09-28",
+  "titulo": "Movimento de Passageiros Marítimos, Embarcações de Recreio e Navios de Cruzeiro",
+  "descricao": "agosto de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-09-30",
+  "titulo": "Estatísticas da Atividade Turística",
+  "descricao": "agosto de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-09-30",
+  "titulo": "Movimento de Passageiros Terrestres",
+  "descricao": "agosto de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-10-09",
+  "titulo": "Comércio Internacional",
+  "descricao": "agosto de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-09",
+  "titulo": "Edifícios Licenciados",
+  "descricao": "Agosto de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-09",
+  "titulo": "Movimento de Passageiros Aéreos",
+  "descricao": "setembro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-10-09",
+  "titulo": "Teleconsultas no Serviço Regional de Saúde",
+  "descricao": "3.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-12",
+  "titulo": "Gado Abatido e Aprovado para Consumo",
+  "descricao": "agosto de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-12",
+  "titulo": "Leite de Vaca e Produtos Lácteos",
+  "descricao": "agosto de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-12",
+  "titulo": "Venda de Veículos Automóveis",
+  "descricao": "agosto de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-13",
+  "titulo": "Índice de Preços no Consumidor (IPC)",
+  "descricao": "setembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-14",
+  "titulo": "Introduções no Consumo de Combustíveis",
+  "descricao": "2.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-15",
+  "titulo": "Estatísticas das Pescas",
+  "descricao": "setembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-15",
+  "titulo": "Indicador de Atividade Económica (IAE-Açores)",
+  "descricao": "agosto de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-15",
+  "titulo": "Indicador do Consumo Privado (ICP-Açores)",
+  "descricao": "agosto de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-16",
+  "titulo": "PIB por ilha",
+  "descricao": "2024 (provisório)",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-20",
+  "titulo": "Venda de Cimento",
+  "descricao": "setembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-20",
+  "titulo": "Índice de Vendas do Comércio a Retalho - Produtos Alimentares",
+  "descricao": "setembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-21",
+  "titulo": "Indicador de Taxas de Juro Implícitas no Crédito à Habitação",
+  "descricao": "setembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-23",
+  "titulo": "Estatísticas TPA e CA",
+  "descricao": "setembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-23",
+  "titulo": "Estatísticas da Energia Elétrica",
+  "descricao": "setembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-26",
+  "titulo": "Estado das Culturas e Previsão das Colheitas",
+  "descricao": "setembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-27",
+  "titulo": "Movimento de Passageiros Marítimos, Embarcações de Recreio e Navios de Cruzeiro",
+  "descricao": "setembro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-10-27",
+  "titulo": "Valor Mediano da Avaliação Bancário da Habitação",
+  "descricao": "setembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-10-30",
+  "titulo": "Estatísticas da Atividade Turística",
+  "descricao": "setembro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-10-30",
+  "titulo": "Movimento de Passageiros Terrestres",
+  "descricao": "setembro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-10-30",
+  "titulo": "Objetivos de Desenvolvimento Sustentável",
+  "descricao": "2020-2025",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-04",
+  "titulo": "Inquérito ao Emprego",
+  "descricao": "3.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-06",
+  "titulo": "Estatísticas do Cinema",
+  "descricao": "3.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-09",
+  "titulo": "Comércio Internacional",
+  "descricao": "setembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-09",
+  "titulo": "Edifícios Licenciados",
+  "descricao": "setembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-09",
+  "titulo": "Movimento de Passageiros Aéreos",
+  "descricao": "outubro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-11-10",
+  "titulo": "Gado Abatido e Aprovado para Consumo",
+  "descricao": "setembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-10",
+  "titulo": "Leite de Vaca e Produtos Lácteos",
+  "descricao": "setembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-10",
+  "titulo": "Venda de Veículos Automóveis",
+  "descricao": "setembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-11",
+  "titulo": "Índice de Preços no Consumidor (IPC)",
+  "descricao": "outubro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-13",
+  "titulo": "Entrada/Saída de Mercadorias na RAA por via marítima",
+  "descricao": "3.º trimestre de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-11-13",
+  "titulo": "Indicador de Atividade Económica (IAE-Açores)",
+  "descricao": "setembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-13",
+  "titulo": "Indicador do Consumo Privado (ICP-Açores)",
+  "descricao": "setembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-13",
+  "titulo": "Remuneração Mensal Média por Trabalhador",
+  "descricao": "3.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-13",
+  "titulo": "Saída de Conservas para o exterior",
+  "descricao": "3.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-13",
+  "titulo": "Índice de Custo do Trabalho",
+  "descricao": "3.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-17",
+  "titulo": "Estatísticas das Pescas",
+  "descricao": "outubro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-18",
+  "titulo": "Bovinos Vivos Saídos da Região",
+  "descricao": "3.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-18",
+  "titulo": "Saída da RAA de Carne de Bovino",
+  "descricao": "3.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-18",
+  "titulo": "Saída de peixe fresco da RAA por via aérea",
+  "descricao": "3.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-19",
+  "titulo": "Empréstimos Bancários",
+  "descricao": "3.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-19",
+  "titulo": "Indicador de Taxas de Juro Implícitas no Crédito à Habitação",
+  "descricao": "outubro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-19",
+  "titulo": "Visitas Centros Ambientais, Cavidades Vulcânicas e Montanha do Pico",
+  "descricao": "3.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-20",
+  "titulo": "Principais Produtos Lácteos - saída",
+  "descricao": "3.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-20",
+  "titulo": "Venda de Cimento",
+  "descricao": "outubro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-20",
+  "titulo": "Índice de Vendas do Comércio a Retalho - Produtos Alimentares",
+  "descricao": "outubro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-23",
+  "titulo": "Semana Europeia da Prevenção de Resíduos 2026",
+  "descricao": "",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-24",
+  "titulo": "Estado das Culturas e Previsão das Colheitas",
+  "descricao": "outubro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-24",
+  "titulo": "Estatísticas da Energia Elétrica",
+  "descricao": "outubro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-25",
+  "titulo": "Valor Mediano da Avaliação Bancário da Habitação",
+  "descricao": "outubro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-26",
+  "titulo": "Estatísticas TPA e CA",
+  "descricao": "outubro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-27",
+  "titulo": "Boletim Trimestral",
+  "descricao": "3.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-11-27",
+  "titulo": "Movimento de Passageiros Marítimos, Embarcações de Recreio e Navios de Cruzeiro",
+  "descricao": "outubro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-11-30",
+  "titulo": "Estatísticas da Atividade Turística",
+  "descricao": "outubro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-11-30",
+  "titulo": "Movimento de Passageiros Terrestres",
+  "descricao": "outubro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-12-09",
+  "titulo": "Movimento de Passageiros Aéreos",
+  "descricao": "novembro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-12-10",
+  "titulo": "Comércio Internacional",
+  "descricao": "outubro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-10",
+  "titulo": "Edifícios Licenciados",
+  "descricao": "outubro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-10",
+  "titulo": "Rendimento e Condições de Vida",
+  "descricao": "2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-11",
+  "titulo": "Estimativa da Conta Satélite do Turismo da RAA",
+  "descricao": "2021-2023",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-11",
+  "titulo": "Gado Abatido e Aprovado para Consumo",
+  "descricao": "outubro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-11",
+  "titulo": "Leite de Vaca e Produtos Lácteos",
+  "descricao": "outubro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-11",
+  "titulo": "Venda de Veículos Automóveis",
+  "descricao": "outubro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-14",
+  "titulo": "Introduções no Consumo de Combustíveis",
+  "descricao": "3.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-14",
+  "titulo": "Índice de Preços no Consumidor (IPC)",
+  "descricao": "novembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-15",
+  "titulo": "Indicador de Atividade Económica (IAE-Açores)",
+  "descricao": "outubro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-15",
+  "titulo": "Indicador do Consumo Privado (ICP-Açores)",
+  "descricao": "outubro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-17",
+  "titulo": "Contas Regionais - principais indicadores",
+  "descricao": "2025 (provisório)",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-17",
+  "titulo": "Estatísticas das Pescas",
+  "descricao": "novembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-18",
+  "titulo": "Venda de Cimento",
+  "descricao": "novembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-21",
+  "titulo": "Indicador de Taxas de Juro Implícitas no Crédito à Habitação",
+  "descricao": "novembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-21",
+  "titulo": "Índice de Vendas do Comércio a Retalho - Produtos Alimentares",
+  "descricao": "novembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-22",
+  "titulo": "Estatísticas TPA e CA",
+  "descricao": "novembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-23",
+  "titulo": "Estado das Culturas e Previsão das Colheitas",
+  "descricao": "novembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-23",
+  "titulo": "Estatísticas da Energia Elétrica",
+  "descricao": "novembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-23",
+  "titulo": "Valor e Número de Transações de Alojamentos Familiares",
+  "descricao": "3.º trimestre de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-12-28",
+  "titulo": "Movimento de Passageiros Marítimos, Embarcações de Recreio e Navios de Cruzeiro",
+  "descricao": "novembro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-12-29",
+  "titulo": "Valor Mediano da Avaliação Bancário da Habitação",
+  "descricao": "novembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2026-12-30",
+  "titulo": "Estatísticas da Atividade Turística",
+  "descricao": "novembro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2026-12-30",
+  "titulo": "Movimento de Passageiros Terrestres",
+  "descricao": "novembro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2027-01-08",
+  "titulo": "Comércio Internacional",
+  "descricao": "novembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-01-08",
+  "titulo": "Edifícios Licenciados",
+  "descricao": "novembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-01-11",
+  "titulo": "Movimento de Passageiros Aéreos",
+  "descricao": "dezembro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2027-01-11",
+  "titulo": "Teleconsultas no Serviço Regional de Saúde",
+  "descricao": "4.º trimestre de2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-01-12",
+  "titulo": "Gado Abatido e Aprovado para Consumo",
+  "descricao": "novembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-01-12",
+  "titulo": "Leite de Vaca e Produtos Lácteos",
+  "descricao": "novembro de 2026  Join with Google Meet: https://meet.google.com/cia-zrzc-wqu  Learn more about Meet at: https://support.google.com/a/users/answer/9282720",
+  "relevante": false
+ },
+ {
+  "data": "2027-01-12",
+  "titulo": "Venda de Veículos Automóveis",
+  "descricao": "novembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-01-13",
+  "titulo": "Índice de Preços no Consumidor (IPC)",
+  "descricao": "dezembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-01-15",
+  "titulo": "Indicador de Atividade Económica (IAE-Açores)",
+  "descricao": "novembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-01-15",
+  "titulo": "Indicador do Consumo Privado (ICP-Açores)",
+  "descricao": "novembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-01-18",
+  "titulo": "Estatísticas das Pescas",
+  "descricao": "dezembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-01-20",
+  "titulo": "Venda de Cimento",
+  "descricao": "dezembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-01-20",
+  "titulo": "Índice de Vendas do Comércio a Retalho - Produtos Alimentares",
+  "descricao": "dezembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-01-21",
+  "titulo": "Indicador de Taxas de Juro Implícitas no Crédito à Habitação",
+  "descricao": "dezembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-01-22",
+  "titulo": "Estatísticas da Energia Elétrica",
+  "descricao": "dezembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-01-25",
+  "titulo": "Estado das Culturas e Previsão das Colheitas",
+  "descricao": "dezembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-01-27",
+  "titulo": "Movimento de Passageiros Marítimos, Embarcações de Recreio e Navios de Cruzeiro",
+  "descricao": "dezembro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2027-01-27",
+  "titulo": "Valor Mediano da Avaliação Bancário da Habitação",
+  "descricao": "dezembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-01-28",
+  "titulo": "Estatísticas TPA e CA",
+  "descricao": "dezembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-01-29",
+  "titulo": "Estatísticas da Atividade Turística",
+  "descricao": "dezembro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2027-01-29",
+  "titulo": "Movimento de Passageiros Terrestres",
+  "descricao": "dezembro de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2027-02-03",
+  "titulo": "Inquérito ao Emprego",
+  "descricao": "4.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-08",
+  "titulo": "Comércio Internacional",
+  "descricao": "dezembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-08",
+  "titulo": "Estatísticas do Cinema",
+  "descricao": "4.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-09",
+  "titulo": "Edifícios Licenciados",
+  "descricao": "dezembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-10",
+  "titulo": "Gado Abatido e Aprovado para Consumo",
+  "descricao": "dezembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-10",
+  "titulo": "Leite de Vaca e Produtos Lácteos",
+  "descricao": "dezembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-10",
+  "titulo": "Movimento de Passageiros Aéreos",
+  "descricao": "janeiro de 2027",
+  "relevante": true
+ },
+ {
+  "data": "2027-02-10",
+  "titulo": "Venda de Veículos Automóveis",
+  "descricao": "dezembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-10",
+  "titulo": "Índice de Preços no Consumidor (IPC)",
+  "descricao": "janeiro de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-12",
+  "titulo": "Entrada/Saída de Mercadorias na RAA por via marítima",
+  "descricao": "4.º trimestre de 2026",
+  "relevante": true
+ },
+ {
+  "data": "2027-02-12",
+  "titulo": "Principais Produtos Lácteos - saída",
+  "descricao": "4.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-12",
+  "titulo": "Saída de Conservas para o exterior",
+  "descricao": "4.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-12",
+  "titulo": "Índice de Custo do Trabalho",
+  "descricao": "4.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-15",
+  "titulo": "Indicador de Atividade Económica (IAE-Açores)",
+  "descricao": "dezembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-15",
+  "titulo": "Indicador do Consumo Privado (ICP-Açores)",
+  "descricao": "dezembro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-15",
+  "titulo": "Introduções no Consumo de Combustíveis",
+  "descricao": "4.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-17",
+  "titulo": "Bovinos Vivos Saídos da Região",
+  "descricao": "4.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-17",
+  "titulo": "Estatísticas das Pescas",
+  "descricao": "janeiro de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-17",
+  "titulo": "Saída da RAA de Carne de Bovino",
+  "descricao": "4.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-17",
+  "titulo": "Saída de peixe fresco da RAA por via aérea",
+  "descricao": "4.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-18",
+  "titulo": "Indicador de Taxas de Juro Implícitas no Crédito à Habitação",
+  "descricao": "janeiro de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-19",
+  "titulo": "Boletim Trimestral",
+  "descricao": "4.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-19",
+  "titulo": "Empréstimos Bancários",
+  "descricao": "4.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-19",
+  "titulo": "Remuneração Mensal Média por Trabalhador",
+  "descricao": "4.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-19",
+  "titulo": "Venda de Cimento",
+  "descricao": "janeiro de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-19",
+  "titulo": "Visitas Centros Ambientais, Cavidades Vulcânicas e Montanha do Pico",
+  "descricao": "4.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-19",
+  "titulo": "Índice de Vendas do Comércio a Retalho - Produtos Alimentares",
+  "descricao": "janeiro de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-22",
+  "titulo": "Boletim Trimestral",
+  "descricao": "4.º trimestre de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-22",
+  "titulo": "Estatísticas da Energia Elétrica",
+  "descricao": "janeiro de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-24",
+  "titulo": "Estado das Culturas e Previsão das Colheitas",
+  "descricao": "janeiro de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-24",
+  "titulo": "Valor Mediano da Avaliação Bancário da Habitação",
+  "descricao": "janeiro de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-25",
+  "titulo": "Estatísticas TPA e CA",
+  "descricao": "janeiro de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-02-26",
+  "titulo": "Movimento de Passageiros Marítimos, Embarcações de Recreio e Navios de Cruzeiro",
+  "descricao": "janeiro de 2027",
+  "relevante": true
+ },
+ {
+  "data": "2027-02-26",
+  "titulo": "Movimento de Passageiros Terrestres",
+  "descricao": "janeiro de 2027",
+  "relevante": true
+ },
+ {
+  "data": "2027-03-01",
+  "titulo": "Estatísticas da Atividade Turística",
+  "descricao": "janeiro de 2027",
+  "relevante": true
+ },
+ {
+  "data": "2027-03-09",
+  "titulo": "Edifícios Licenciados",
+  "descricao": "janeiro de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-03-09",
+  "titulo": "Movimento de Passageiros Aéreos",
+  "descricao": "fevereiro de 2027",
+  "relevante": true
+ },
+ {
+  "data": "2027-03-10",
+  "titulo": "Gado Abatido e Aprovado para Consumo",
+  "descricao": "janeiro de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-03-10",
+  "titulo": "Leite de Vaca e Produtos Lácteos",
+  "descricao": "janeiro de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-03-10",
+  "titulo": "Venda de Veículos Automóveis",
+  "descricao": "janeiro de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-03-10",
+  "titulo": "Índice de Preços no Consumidor (IPC)",
+  "descricao": "fevereiro de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-03-12",
+  "titulo": "Comércio Internacional",
+  "descricao": "janeiro de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-03-26",
+  "titulo": "Procedimento dos Défices Excessivos (PDE) - 1.ª notificação",
+  "descricao": "2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-03-29",
+  "titulo": "Venda de Cimento",
+  "descricao": "fevereiro de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-04-09",
+  "titulo": "Teleconsultas no Serviço Regional de Saúde",
+  "descricao": "1.º trimestre de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-04-16",
+  "titulo": "PIB por ilha",
+  "descricao": "2024 (definitivo)",
+  "relevante": false
+ },
+ {
+  "data": "2027-05-05",
+  "titulo": "Inquérito ao Emprego",
+  "descricao": "1.º trimestre de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-05-06",
+  "titulo": "Estatísticas do Cinema",
+  "descricao": "1.º trimestre de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-05-13",
+  "titulo": "Entrada/Saída de Mercadorias na RAA por via marítima",
+  "descricao": "1º. trimestre de 2027",
+  "relevante": true
+ },
+ {
+  "data": "2027-05-14",
+  "titulo": "Principais Produtos Lácteos - saída",
+  "descricao": "1.º trimestre de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-05-14",
+  "titulo": "Saída de Conservas para o exterior",
+  "descricao": "1.º trimestre de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-05-14",
+  "titulo": "Índice de Custo do Trabalho",
+  "descricao": "1.º trimestre de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-05-18",
+  "titulo": "Bovinos Vivos Saídos da Região",
+  "descricao": "1.º trimestre de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-05-18",
+  "titulo": "Saída da RAA de Carne de Bovino",
+  "descricao": "1.º trimestre de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-05-18",
+  "titulo": "Saída de peixe fresco da RAA por via aérea",
+  "descricao": "1.º trimestre de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-05-19",
+  "titulo": "Empréstimos Bancários",
+  "descricao": "1.º trimestre de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-05-19",
+  "titulo": "Remuneração Mensal Média por Trabalhador",
+  "descricao": "1.º trimestre de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-05-19",
+  "titulo": "Visitas Centros Ambientais, Cavidades Vulcânicas e Montanha do Pico",
+  "descricao": "1.º trimestre de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-05-21",
+  "titulo": "Boletim Trimestral",
+  "descricao": "1.º trimestre de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-06-21",
+  "titulo": "Estatísticas da População Residente",
+  "descricao": "2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-12-10",
+  "titulo": "Estimativa da Conta Satélite do Turismo da RAA",
+  "descricao": "",
+  "relevante": false
+ },
+ {
+  "data": "2027-12-10",
+  "titulo": "Rendimento e Condições de Vida",
+  "descricao": "2027",
+  "relevante": false
+ }
+]

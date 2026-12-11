@@ -119,80 +119,20 @@
    ]
   }
  ],
- "Q1": [
-  {
-   "sheet": "Folha1",
-   "csv": "Q1__Folha1.csv",
-   "shape": [
-    17,
-    16
-   ]
-  }
- ],
- "Q2": [
-  {
-   "sheet": "Folha1",
-   "csv": "Q2__Folha1.csv",
-   "shape": [
-    23,
-    16
-   ]
-  }
- ],
- "Q3": [
-  {
-   "sheet": "Q3",
-   "csv": "Q3__Q3.csv",
-   "shape": [
-    9,
-    15
-   ]
-  }
- ],
- "Q4": [
-  {
-   "sheet": "Q4",
-   "csv": "Q4__Q4.csv",
-   "shape": [
-    521,
-    14
-   ]
-  }
- ],
- "Q5": [
-  {
-   "sheet": "Q5",
-   "csv": "Q5__Q5.csv",
-   "shape": [
-    53,
-    14
-   ]
-  }
- ],
- "TER-Serie": [
+ "TER": [
   {
    "sheet": "TER",
-   "csv": "TER-Serie__TER.csv",
+   "csv": "TER__TER.csv",
    "shape": [
     33,
     15
    ]
   }
  ],
- "TER": [
-  {
-   "sheet": "TER",
-   "csv": "TER__TER.csv",
-   "shape": [
-    32,
-    15
-   ]
-  }
- ],
- "TR-Entradas-e-saidas-de-mercadorias-por-via-maritima-infranual": [
+ "TR-Mercadorias-Maritimas": [
   {
    "sheet": "ENTRADA (Série Longa)",
-   "csv": "TR-Entradas-e-saidas-de-mercadorias-por-via-maritima-infranual__ENTRADA_S_rie_Longa.csv",
+   "csv": "TR-Mercadorias-Maritimas__ENTRADA_S_rie_Longa.csv",
    "shape": [
     24,
     69
@@ -200,7 +140,7 @@
   },
   {
    "sheet": "SAÍDA (Série Longa)",
-   "csv": "TR-Entradas-e-saidas-de-mercadorias-por-via-maritima-infranual__SA_DA_S_rie_Longa.csv",
+   "csv": "TR-Mercadorias-Maritimas__SA_DA_S_rie_Longa.csv",
    "shape": [
     24,
     69
@@ -208,43 +148,27 @@
   },
   {
    "sheet": "Sinais Convencionais",
-   "csv": "TR-Entradas-e-saidas-de-mercadorias-por-via-maritima-infranual__Sinais_Convencionais.csv",
+   "csv": "TR-Mercadorias-Maritimas__Sinais_Convencionais.csv",
    "shape": [
     28,
     2
    ]
   }
  ],
- "TR-Entradas-e-saidas-de-mercadorias-por-via-maritima": [
+ "TR-Passageiros-Horta-Madalena-Q3": [
   {
-   "sheet": "ENTRADA",
-   "csv": "TR-Entradas-e-saidas-de-mercadorias-por-via-maritima__ENTRADA.csv",
+   "sheet": "Q3",
+   "csv": "TR-Passageiros-Horta-Madalena-Q3__Q3.csv",
    "shape": [
-    45,
-    8
-   ]
-  },
-  {
-   "sheet": "SAÍDA",
-   "csv": "TR-Entradas-e-saidas-de-mercadorias-por-via-maritima__SA_DA.csv",
-   "shape": [
-    45,
-    8
-   ]
-  },
-  {
-   "sheet": "Sinais Convencionais",
-   "csv": "TR-Entradas-e-saidas-de-mercadorias-por-via-maritima__Sinais_Convencionais.csv",
-   "shape": [
-    27,
-    2
+    9,
+    15
    ]
   }
  ],
- "TR-transportes-Horta-madalena": [
+ "TR-Passageiros-Horta-Madalena": [
   {
    "sheet": "Q3",
-   "csv": "TR-transportes-Horta-madalena__Q3.csv",
+   "csv": "TR-Passageiros-Horta-Madalena__Q3.csv",
    "shape": [
     9,
     15
