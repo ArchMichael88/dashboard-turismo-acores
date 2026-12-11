@@ -1,0 +1,1199 @@
+[
+ {
+  "varcd": "0000860",
+  "titulo": null,
+  "ultimo": null,
+  "n": 0,
+  "exemplo": [],
+  "acores": []
+ },
+ {
+  "varcd": "0000861",
+  "titulo": "Passageiros embarcados (N.º) nos aeroportos por Localização geográfica, Tipo de tráfego e Natureza do tráfego; Mensal - INE, Inquérito aos aeroportos e aeródromos",
+  "ultimo": "Setembro de 2026",
+  "n": 192,
+  "exemplo": [
+   {
+    "geocod": "LPCR",
+    "geodsg": "Corvo",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "527",
+    "valor": "527"
+   },
+   {
+    "geocod": "LPFL",
+    "geodsg": "Flores",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "8 735",
+    "valor": "8735"
+   }
+  ],
+  "acores": [
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "40 069",
+    "valor": "40069"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "5",
+    "valor": "5"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "40 074",
+    "valor": "40074"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "60 621",
+    "valor": "60621"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "80",
+    "valor": "80"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "60 701",
+    "valor": "60701"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "139 321",
+    "valor": "139321"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "926",
+    "valor": "926"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "140 247",
+    "valor": "140247"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "ind_string": "38 631",
+    "valor": "38631"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "ind_string": "841",
+    "valor": "841"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "ind_string": "39 472",
+    "valor": "39472"
+   }
+  ]
+ },
+ {
+  "varcd": "0000862",
+  "titulo": "Passageiros desembarcados (N.º) nos aeroportos por Localização geográfica, Tipo de tráfego e Natureza do tráfego; Mensal - INE, Inquérito aos aeroportos e aeródromos",
+  "ultimo": "Setembro de 2026",
+  "n": 192,
+  "exemplo": [
+   {
+    "geocod": "LPGR",
+    "geodsg": "Graciosa",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "3 742",
+    "valor": "3742"
+   },
+   {
+    "geocod": "LPHR",
+    "geodsg": "Horta",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "11 520",
+    "valor": "11520"
+   }
+  ],
+  "acores": [
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "41 841",
+    "valor": "41841"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "5",
+    "valor": "5"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "41 846",
+    "valor": "41846"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "55 465",
+    "valor": "55465"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "69",
+    "valor": "69"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "55 534",
+    "valor": "55534"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "ind_string": "34 633",
+    "valor": "34633"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "ind_string": "820",
+    "valor": "820"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "ind_string": "35 453",
+    "valor": "35453"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "131 939",
+    "valor": "131939"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "894",
+    "valor": "894"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "132 833",
+    "valor": "132833"
+   }
+  ]
+ },
+ {
+  "varcd": "0000863",
+  "titulo": "Passageiros em trânsito direto (N.º) nos aeroportos por Localização geográfica, Tipo de tráfego e Natureza do tráfego; Mensal - INE, Inquérito aos aeroportos e aeródromos",
+  "ultimo": "Setembro de 2026",
+  "n": 192,
+  "exemplo": [
+   {
+    "geocod": "LPCR",
+    "geodsg": "Corvo",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "LPFL",
+    "geodsg": "Flores",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   }
+  ],
+  "acores": [
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "2",
+    "valor": "2"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "2",
+    "valor": "2"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "81",
+    "valor": "81"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "81",
+    "valor": "81"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "ind_string": "572",
+    "valor": "572"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "ind_string": "30",
+    "valor": "30"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "ind_string": "602",
+    "valor": "602"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "653",
+    "valor": "653"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "32",
+    "valor": "32"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "685",
+    "valor": "685"
+   }
+  ]
+ },
+ {
+  "varcd": "0000864",
+  "titulo": "Aeronaves descoladas (N.º) nos aeroportos por Localização geográfica, Tipo de tráfego e Natureza do tráfego; Mensal - INE, Inquérito aos aeroportos e aeródromos",
+  "ultimo": "Setembro de 2026",
+  "n": 192,
+  "exemplo": [
+   {
+    "geocod": "LPPT",
+    "geodsg": "Lisboa",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "360",
+    "valor": "360"
+   },
+   {
+    "geocod": "LPSJ",
+    "geodsg": "São Jorge",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "103",
+    "valor": "103"
+   }
+  ],
+  "acores": [
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "725",
+    "valor": "725"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "1",
+    "valor": "1"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "726",
+    "valor": "726"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "375",
+    "valor": "375"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "5",
+    "valor": "5"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "380",
+    "valor": "380"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "ind_string": "240",
+    "valor": "240"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "ind_string": "23",
+    "valor": "23"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "ind_string": "263",
+    "valor": "263"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "1 340",
+    "valor": "1340"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "29",
+    "valor": "29"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "1 369",
+    "valor": "1369"
+   }
+  ]
+ },
+ {
+  "varcd": "0000865",
+  "titulo": "Aeronaves aterradas (N.º) nos aeroportos por Localização geográfica, Tipo de tráfego e Natureza do tráfego; Mensal - INE, Inquérito aos aeroportos e aeródromos",
+  "ultimo": "Setembro de 2026",
+  "n": 192,
+  "exemplo": [
+   {
+    "geocod": "LPCR",
+    "geodsg": "Corvo",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "42",
+    "valor": "42"
+   },
+   {
+    "geocod": "LPFL",
+    "geodsg": "Flores",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "154",
+    "valor": "154"
+   }
+  ],
+  "acores": [
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "723",
+    "valor": "723"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "2",
+    "valor": "2"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "725",
+    "valor": "725"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "373",
+    "valor": "373"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "3",
+    "valor": "3"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "376",
+    "valor": "376"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "ind_string": "239",
+    "valor": "239"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "ind_string": "23",
+    "valor": "23"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "ind_string": "262",
+    "valor": "262"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "1 335",
+    "valor": "1335"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "28",
+    "valor": "28"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "1 363",
+    "valor": "1363"
+   }
+  ]
+ },
+ {
+  "varcd": "0000866",
+  "titulo": "Correio embarcado (t) nos aeroportos por Localização geográfica, Tipo de tráfego e Natureza do tráfego; Mensal - INE, Inquérito aos aeroportos e aeródromos",
+  "ultimo": "Setembro de 2026",
+  "n": 192,
+  "exemplo": [
+   {
+    "geocod": "LPMA",
+    "geodsg": "Madeira",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "4",
+    "valor": "4"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "17",
+    "valor": "17"
+   }
+  ],
+  "acores": [
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "17",
+    "valor": "17"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "17",
+    "valor": "17"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "8",
+    "valor": "8"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "8",
+    "valor": "8"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "25",
+    "valor": "25"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "25",
+    "valor": "25"
+   }
+  ]
+ },
+ {
+  "varcd": "0000867",
+  "titulo": "Correio desembarcado (t) nos aeroportos por Localização geográfica, Tipo de tráfego e Natureza do tráfego; Mensal - INE, Inquérito aos aeroportos e aeródromos",
+  "ultimo": "Setembro de 2026",
+  "n": 192,
+  "exemplo": [
+   {
+    "geocod": "LPCR",
+    "geodsg": "Corvo",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "1",
+    "valor": "1"
+   },
+   {
+    "geocod": "LPFL",
+    "geodsg": "Flores",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "3",
+    "valor": "3"
+   }
+  ],
+  "acores": [
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "5",
+    "valor": "5"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "1",
+    "dim_4_t": "Interior",
+    "ind_string": "5",
+    "valor": "5"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "53",
+    "valor": "53"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "2",
+    "dim_4_t": "Territorial",
+    "ind_string": "53",
+    "valor": "53"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "3",
+    "dim_4_t": "Internacional",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "1",
+    "dim_3_t": "Regular",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "58",
+    "valor": "58"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "2",
+    "dim_3_t": "Não regular",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "LPPD",
+    "geodsg": "Ponta Delgada",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "dim_4": "T",
+    "dim_4_t": "Total",
+    "ind_string": "58",
+    "valor": "58"
+   }
+  ]
+ },
+ {
+  "varcd": "0010098",
+  "titulo": "Subutilização do trabalho (N.º); Mensal - INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego",
+  "ultimo": "Outubro de 2026",
+  "n": 1,
+  "exemplo": [
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "ind_string": "559,2",
+    "valor": "559.2"
+   }
+  ],
+  "acores": []
+ },
+ {
+  "varcd": "0010099",
+  "titulo": "Subutilização do trabalho (Ajustada de sazonalidade - N.º); Mensal - INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego",
+  "ultimo": "Outubro de 2026",
+  "n": 1,
+  "exemplo": [
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "ind_string": "552,3",
+    "valor": "552.3"
+   }
+  ],
+  "acores": []
+ },
+ {
+  "varcd": "0010100",
+  "titulo": "Taxa de subutilização do trabalho (%); Mensal - INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego",
+  "ultimo": "Outubro de 2026",
+  "n": 1,
+  "exemplo": [
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "ind_string": "9,6",
+    "valor": "9.6"
+   }
+  ],
+  "acores": []
+ },
+ {
+  "varcd": "0010101",
+  "titulo": "Taxa de subutilização do trabalho (Ajustada de sazonalidade - %); Mensal - INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego",
+  "ultimo": "Outubro de 2026",
+  "n": 1,
+  "exemplo": [
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "ind_string": "9,6",
+    "valor": "9.6"
+   }
+  ],
+  "acores": []
+ },
+ {
+  "varcd": "0010102",
+  "titulo": "Aeronaves aterradas (N.º) nos aeroportos por Continente de origem; Mensal - INE, Inquérito aos aeroportos e aeródromos",
+  "ultimo": "Setembro de 2026",
+  "n": 11,
+  "exemplo": [
+   {
+    "geocod": "1",
+    "geodsg": "Europa",
+    "ind_string": "22 006",
+    "valor": "22006"
+   },
+   {
+    "geocod": "1OP",
+    "geodsg": "Outros países - Europa",
+    "ind_string": "4 578",
+    "valor": "4578"
+   }
+  ],
+  "acores": []
+ },
+ {
+  "varcd": "0010103",
+  "titulo": "Passageiros desembarcados (N.º) nos Aeroportos por Continente de origem; Mensal - INE, Inquérito aos aeroportos e aeródromos",
+  "ultimo": "Setembro de 2026",
+  "n": 11,
+  "exemplo": [
+   {
+    "geocod": "3",
+    "geodsg": "América",
+    "ind_string": "367 605",
+    "valor": "367605"
+   },
+   {
+    "geocod": "31",
+    "geodsg": "América do Norte",
+    "ind_string": "209 724",
+    "valor": "209724"
+   }
+  ],
+  "acores": []
+ },
+ {
+  "varcd": "0010104",
+  "titulo": "Passageiros embarcados (N.º) nos aeroportos por Continente de destino; Mensal - INE, Inquérito aos aeroportos e aeródromos",
+  "ultimo": "Setembro de 2026",
+  "n": 11,
+  "exemplo": [
+   {
+    "geocod": "1",
+    "geodsg": "Europa",
+    "ind_string": "3 146 247",
+    "valor": "3146247"
+   },
+   {
+    "geocod": "1OP",
+    "geodsg": "Outros países - Europa",
+    "ind_string": "743 577",
+    "valor": "743577"
+   }
+  ],
+  "acores": []
+ }
+]
