@@ -9,5 +9,4 @@ Recolha automática dos dados estatísticos do SREA (hotelaria, alojamento local
 - `supabase/001_schema.sql`: esquema da base de dados.
 
 Configuração no GitHub (Settings > Secrets and variables > Actions):
-- variáveis `SUPABASE_URL` e `SUPABASE_ANON_KEY`
-- secret `INGEST_TOKEN`
+- secret `INGEST_TOKEN` (o URL e a chave pública do Supabase estão no próprio workflow)

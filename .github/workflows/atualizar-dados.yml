@@ -18,8 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      SUPABASE_URL: ${{ vars.SUPABASE_URL }}
-      SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+      SUPABASE_URL: https://blmxwnmxcvisrlkzjhlm.supabase.co
+      SUPABASE_ANON_KEY: sb_publishable_IZNysbYZQ-aNLpdKjsMIJA_yqy1qKTo  # chave pública (só leitura + funções com token)
       INGEST_TOKEN: ${{ secrets.INGEST_TOKEN }}
     steps:
       - uses: actions/checkout@v4
@@ -41,7 +41,7 @@ jobs:
         run: python scripts/parse_series.py
 
       - name: Gravar no Supabase
-        if: env.SUPABASE_URL != '' && env.INGEST_TOKEN != ''
+        if: env.INGEST_TOKEN != ''
         run: python scripts/load_supabase.py
 
       - name: Guardar dados no repositório
