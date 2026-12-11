@@ -16,7 +16,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python scripts/sondar_reports.py
+      - run: python scripts/sondar_ine.py
       - name: Guardar resultado
         run: |
           git config user.name "github-actions[bot]"
