@@ -33,6 +33,15 @@ def get(name: str, url: str) -> str:
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     # INE (API pública): passageiros desembarcados/embarcados por aeroporto, mensal
+    cat = get("ine_catalogo.xml", "https://www.ine.pt/ine/xml_indic.jsp?opc=3&lang=PT")
+    hits = []
+    for bloco in re.findall(r"<indicator[\s\S]*?</indicator>", cat):
+        if re.search(r"aeroporto", bloco, re.I):
+            cod = re.search(r"<varcd>(.*?)</varcd>", bloco)
+            tit = re.search(r"<title>(.*?)</title>", bloco)
+            hits.append(f"{cod.group(1) if cod else '?'}\t{tit.group(1) if tit else bloco[:200]}")
+    (OUT / "ine_aeroportos.txt").write_text("\n".join(hits))
+    print(len(hits), "indicadores INE com aeroporto")
     for v in ("0002485", "0002484"):
         get(f"ine_{v}_meta.json", f"https://www.ine.pt/ine/json_indicador/pindica.jsp?op=1&varcd={v}&lang=PT")
         get(f"ine_{v}_dados.json", f"https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd={v}&Dim1=S3A202609&lang=PT")
