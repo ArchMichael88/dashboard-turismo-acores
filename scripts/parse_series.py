@@ -184,22 +184,30 @@ def parse_rows(rows: list[list[str]]) -> list[tuple[str, str, float]]:
 
 def main() -> int:
     index = json.loads((ROOT / "data" / "sheets_index.json").read_text())
-    total = 0
-    resumo = {}
+    resumo: dict[str, int] = {}
+    # (fonte, serie, periodo) -> (folha, valor); versões processadas da mais antiga para a mais recente,
+    # por isso os valores revistos pelo SREA substituem os provisórios.
+    valores: dict[tuple, tuple] = {}
+    for fonte, sheets in index.items():
+        nomes_folha = {}
+        for sh in sorted(sheets, key=lambda x: x.get("versao", "")):
+            with open(SHEETS / sh["csv"], encoding="utf-8") as f:
+                rows = [list(r) for r in csv.reader(f)]
+            # a folha pode mudar ligeiramente de nome entre versões: usa a posição como identidade
+            pos = [x["sheet"] for x in sheets if x.get("versao") == sh.get("versao")].index(sh["sheet"])
+            nomes_folha[pos] = sh["sheet"]
+            recs = parse_rows(rows)
+            for label, p, v in recs:
+                valores[(fonte, pos, label, p)] = v
+            resumo[f"{fonte}/{sh.get('versao', '')}/{sh['sheet']}"] = len(recs)
+        index[fonte] = nomes_folha
     with open(ROOT / "data" / "series.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         w.writerow(["fonte", "folha", "serie", "periodo", "valor"])
-        for fonte, sheets in index.items():
-            for sh in sheets:
-                with open(SHEETS / sh["csv"], encoding="utf-8") as f:
-                    rows = [[c for c in r] for r in csv.reader(f)]
-                recs = parse_rows(rows)
-                for label, p, v in recs:
-                    w.writerow([fonte, sh["sheet"], label, p, v])
-                resumo[f"{fonte}/{sh['sheet']}"] = len(recs)
-                total += len(recs)
+        for (fonte, pos, label, p), v in sorted(valores.items(), key=lambda kv: (kv[0][0], kv[0][1], kv[0][2], kv[0][3])):
+            w.writerow([fonte, index[fonte][pos], label, p, v])
     (ROOT / "data" / "series_resumo.json").write_text(json.dumps(resumo, ensure_ascii=False, indent=1))
-    print(f"{total} valores extraídos")
+    print(f"{len(valores)} valores extraídos")
     return 0
 
 

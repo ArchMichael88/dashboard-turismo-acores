@@ -18,7 +18,7 @@ import requests
 BASE = "https://srea.azores.gov.pt/wp-content/uploads/"
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
-MONTHS_BACK = 14
+MONTHS_BACK = 26
 
 # Ficheiros a seguir. Chave = nome lógico; valor = regex sobre o nome do ficheiro.
 TARGETS = {
@@ -118,29 +118,36 @@ def main() -> int:
     catalog.sort(key=lambda f: (f["modified"], f["name"]), reverse=True)
     (ROOT / "data" / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=1))
 
-    # Escolhe a versão mais recente de cada alvo
-    chosen: dict[str, dict] = {}
+    # Para cada alvo: a versão mais recente + a mais recente de cada ano anterior.
+    # Cada ficheiro traz só 2 anos; a versão de dezembro do ano anterior traz o ano Y-2,
+    # o que garante 3 anos de histórico mesmo numa base de dados vazia.
+    chosen: dict[str, list[dict]] = {}
     for f in catalog:  # já ordenado do mais recente para o mais antigo
         for key, pat in TARGETS.items():
-            if key not in chosen and re.search(pat, f["name"], re.I):
-                chosen[key] = f
+            if re.search(pat, f["name"], re.I):
+                anos = {v["modified"][:4] for v in chosen.get(key, [])}
+                if not chosen.get(key) or f["modified"][:4] not in anos:
+                    chosen.setdefault(key, []).append(f)
 
-    RAW.mkdir(parents=True, exist_ok=True)
-    for old in RAW.iterdir():
-        old.unlink()
+    import shutil
+    if RAW.exists():
+        shutil.rmtree(RAW)
+    RAW.mkdir(parents=True)
     manifest = {}
-    for key, f in sorted(chosen.items()):
-        ext = f["name"].rsplit(".", 1)[1].lower()
-        dest = RAW / f"{key}.{ext}"
-        r = session.get(f["url"], timeout=120)
-        r.raise_for_status()
-        dest.write_bytes(r.content)
-        if key in CONTENT_CHECK and not content_has(dest, CONTENT_CHECK[key]):
-            dest.unlink()
-            print(f"ignorado {key}: {f['name']} não é o quadro esperado")
-            continue
-        manifest[key] = {**f, "file": dest.name}
-        print(f"descarregado {key} <- {f['folder']}{f['name']} ({f['modified']})")
+    for key, versions in sorted(chosen.items()):
+        for i, f in enumerate(reversed(versions)):  # do mais antigo para o mais recente
+            ext = f["name"].rsplit(".", 1)[1].lower()
+            (RAW / key).mkdir(exist_ok=True)
+            dest = RAW / key / f"{i:02d}_{f['modified'][:10]}.{ext}"
+            r = session.get(f["url"], timeout=120)
+            r.raise_for_status()
+            dest.write_bytes(r.content)
+            if key in CONTENT_CHECK and not content_has(dest, CONTENT_CHECK[key]):
+                dest.unlink()
+                print(f"ignorado {key}: {f['name']} não é o quadro esperado")
+                continue
+            manifest[key] = {**f, "file": f"{key}/{dest.name}"}  # fica a mais recente
+            print(f"descarregado {key} <- {f['folder']}{f['name']} ({f['modified']})")
 
     (ROOT / "data" / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=1))
     missing = [k for k in TARGETS if k not in chosen]
