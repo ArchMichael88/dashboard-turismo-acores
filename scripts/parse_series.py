@@ -125,8 +125,14 @@ def parse_trimestral(rows: list[list[str]]) -> list[tuple[str, str, float]] | No
     return out
 
 
-def norm_label(s: str) -> str:
+def norm_label(s: str, fonte: str = "") -> str:
     """Harmoniza rótulos que o SREA escreve de forma diferente entre versões."""
+    total = "Dormidas" if "Dormidas" in fonte else "Hóspedes" if "Hospedes" in fonte else None
+    if total:
+        s = re.sub(r"^Açores$", total, s.strip())
+        s = re.sub(r"^Açores - Portugal$", f"{total} - Residentes em Portugal", s)
+        s = re.sub(r"^Açores - Estrangeiro$", f"{total} - Residentes no Estrangeiro", s)
+    s = {"Estados Unidos": "Estados Unidos da América", "Suiça": "Suíça"}.get(s.strip(), s)
     s = re.sub(r"\s*\((unidades|número|n\.º de noites|camas|%|N\.º)\)", "", s.strip(), flags=re.I)
     s = re.sub(r"\bNº\s", "N.º ", s)
     s = s.replace("Custos com Pessoal", "Gastos com Pessoal")
@@ -206,7 +212,7 @@ def main() -> int:
             nomes_folha[pos] = sh["sheet"]
             recs = parse_rows(rows)
             for label, p, v in recs:
-                valores[(fonte, pos, norm_label(label), p)] = v
+                valores[(fonte, pos, norm_label(label, fonte), p)] = v
             resumo[f"{fonte}/{sh.get('versao', '')}/{sh['sheet']}"] = len(recs)
         index[fonte] = nomes_folha
     with open(ROOT / "data" / "series.csv", "w", newline="", encoding="utf-8") as fh:
