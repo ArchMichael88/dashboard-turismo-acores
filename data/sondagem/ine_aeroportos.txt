@@ -1,0 +1,10 @@
+CAT	<![CDATA[0000868]]>	<![CDATA[ Mensal]]>	<![CDATA[Carga embarcada (t) nos aeroportos]]>
+CAT	<![CDATA[0000869]]>	<![CDATA[ Mensal]]>	<![CDATA[Carga desembarcada (t) nos aeroportos]]>
+CAT	<![CDATA[0000862]]>	<![CDATA[ Mensal]]>	<![CDATA[Passageiros desembarcados (N.º) nos Aeroportos]]>
+SCAN	0010098	? | Outubro de 2026
+SCAN	0010099	? | Outubro de 2026
+SCAN	0010100	? | Outubro de 2026
+SCAN	0010101	? | Outubro de 2026
+SCAN	0010102	? | Setembro de 2026
+SCAN	0010103	? | Setembro de 2026
+SCAN	0010104	? | Setembro de 2026
