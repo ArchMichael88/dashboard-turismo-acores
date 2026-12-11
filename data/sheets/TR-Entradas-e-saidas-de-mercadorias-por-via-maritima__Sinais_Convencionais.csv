@@ -1,0 +1,27 @@
+Sinais convencionais por ausência de valor,
+…,Dado confidencial
+-,Dado nulo ou não aplicável
+x,Dado não disponível
+o,Dado inferior a metade do módulo da unidade utilizada
+∞,Infinito
+Sinais convencionais adicionais ao valor,
+//,Dado preliminar
+&,Dado provisório
+»,Dado previsto
+*,Dado rectificado
+§,Desvio do padrão de qualidade/Coeficiente de variação elevado
+“,Estimativa
+“E,Dado estimado pelo Eurostat
+┴,Quebra de série/comparabilidade
+i,Mais informação em anexo
+Sinais convencionais diversos,
+µ,Média
+=,Igual
+>,Maior que
+≥,Maior ou igual
+<,Menor que
+≤,Menor ou igual
+%,Percentagem
+‰,Permilagem
+∑,Soma de
+≠,Diferente

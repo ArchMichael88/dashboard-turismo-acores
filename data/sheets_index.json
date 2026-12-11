@@ -1,0 +1,320 @@
+{
+ "AL-Cap-Taxas-Ocupacao": [
+  {
+   "sheet": "AL- Cap.e Taxas de ocup.- Total",
+   "csv": "AL-Cap-Taxas-Ocupacao__AL-_Cap.e_Taxas_de_ocup.-_Total.csv",
+   "shape": [
+    11,
+    14
+   ]
+  }
+ ],
+ "AL-Dormidas-Ilha": [
+  {
+   "sheet": "AL- Dormidas- Ilha",
+   "csv": "AL-Dormidas-Ilha__AL-_Dormidas-_Ilha.csv",
+   "shape": [
+    25,
+    15
+   ]
+  }
+ ],
+ "AL-Dormidas-PR-Total": [
+  {
+   "sheet": "AL- Dormidas PR - Total",
+   "csv": "AL-Dormidas-PR-Total__AL-_Dormidas_PR_-_Total.csv",
+   "shape": [
+    51,
+    15
+   ]
+  }
+ ],
+ "AL-Hospedes-Ilha": [
+  {
+   "sheet": "AL- Hospedes- Ilha ",
+   "csv": "AL-Hospedes-Ilha__AL-_Hospedes-_Ilha.csv",
+   "shape": [
+    25,
+    15
+   ]
+  }
+ ],
+ "AL-Hospedes-PR-Total": [
+  {
+   "sheet": "AL- Hospedes PR - Total ",
+   "csv": "AL-Hospedes-PR-Total__AL-_Hospedes_PR_-_Total.csv",
+   "shape": [
+    51,
+    15
+   ]
+  }
+ ],
+ "HT-Cap-Taxas-Ocupacao": [
+  {
+   "sheet": "HT-Cap. e Taxas de ocup.- Total",
+   "csv": "HT-Cap-Taxas-Ocupacao__HT-Cap._e_Taxas_de_ocup.-_Total.csv",
+   "shape": [
+    13,
+    14
+   ]
+  }
+ ],
+ "HT-Dormidas-Ilha": [
+  {
+   "sheet": "HT- Dormidas- Ilha",
+   "csv": "HT-Dormidas-Ilha__HT-_Dormidas-_Ilha.csv",
+   "shape": [
+    25,
+    15
+   ]
+  }
+ ],
+ "HT-Dormidas-PR-Total": [
+  {
+   "sheet": "HT- Dormidas PR - Total",
+   "csv": "HT-Dormidas-PR-Total__HT-_Dormidas_PR_-_Total.csv",
+   "shape": [
+    51,
+    15
+   ]
+  }
+ ],
+ "HT-Hospedes-Ilha": [
+  {
+   "sheet": "HT- Hóspedes- Ilha",
+   "csv": "HT-Hospedes-Ilha__HT-_H_spedes-_Ilha.csv",
+   "shape": [
+    25,
+    15
+   ]
+  }
+ ],
+ "HT-Hospedes-PR-Total": [
+  {
+   "sheet": "HT - Hospedes PR - Total",
+   "csv": "HT-Hospedes-PR-Total__HT_-_Hospedes_PR_-_Total.csv",
+   "shape": [
+    51,
+    15
+   ]
+  }
+ ],
+ "HT-Proveitos-Custos": [
+  {
+   "sheet": "HT- Prov. e Custos - Total",
+   "csv": "HT-Proveitos-Custos__HT-_Prov._e_Custos_-_Total.csv",
+   "shape": [
+    17,
+    15
+   ]
+  }
+ ],
+ "HT-TER-AL-Dormidas-PR-Total": [
+  {
+   "sheet": "HT, TER e AL- Dormidas PR-Total",
+   "csv": "HT-TER-AL-Dormidas-PR-Total__HT_TER_e_AL-_Dormidas_PR-Total.csv",
+   "shape": [
+    51,
+    15
+   ]
+  }
+ ],
+ "TR-Entradas-e-saidas-de-mercadorias-por-via-maritima-infranual": [
+  {
+   "sheet": "ENTRADA (Série Longa)",
+   "csv": "TR-Entradas-e-saidas-de-mercadorias-por-via-maritima-infranual__ENTRADA_S_rie_Longa.csv",
+   "shape": [
+    24,
+    69
+   ]
+  },
+  {
+   "sheet": "SAÍDA (Série Longa)",
+   "csv": "TR-Entradas-e-saidas-de-mercadorias-por-via-maritima-infranual__SA_DA_S_rie_Longa.csv",
+   "shape": [
+    24,
+    69
+   ]
+  },
+  {
+   "sheet": "Sinais Convencionais",
+   "csv": "TR-Entradas-e-saidas-de-mercadorias-por-via-maritima-infranual__Sinais_Convencionais.csv",
+   "shape": [
+    28,
+    2
+   ]
+  }
+ ],
+ "TR-Entradas-e-saidas-de-mercadorias-por-via-maritima": [
+  {
+   "sheet": "ENTRADA",
+   "csv": "TR-Entradas-e-saidas-de-mercadorias-por-via-maritima__ENTRADA.csv",
+   "shape": [
+    45,
+    8
+   ]
+  },
+  {
+   "sheet": "SAÍDA",
+   "csv": "TR-Entradas-e-saidas-de-mercadorias-por-via-maritima__SA_DA.csv",
+   "shape": [
+    45,
+    8
+   ]
+  },
+  {
+   "sheet": "Sinais Convencionais",
+   "csv": "TR-Entradas-e-saidas-de-mercadorias-por-via-maritima__Sinais_Convencionais.csv",
+   "shape": [
+    27,
+    2
+   ]
+  }
+ ],
+ "TR-Movimento-da-Populacao-2013-e-2014-Anual-XLS": [
+  {
+   "sheet": "Mov_Popu",
+   "csv": "TR-Movimento-da-Populacao-2013-e-2014-Anual-XLS__Mov_Popu.csv",
+   "shape": [
+    36,
+    17
+   ]
+  }
+ ],
+ "TR-Movimento-da-Populacao-2014-e-2015-Mensal-XLS": [
+  {
+   "sheet": "Sheet1",
+   "csv": "TR-Movimento-da-Populacao-2014-e-2015-Mensal-XLS__Sheet1.csv",
+   "shape": [
+    39,
+    15
+   ]
+  },
+  {
+   "sheet": "Sheet3",
+   "csv": "TR-Movimento-da-Populacao-2014-e-2015-Mensal-XLS__Sheet3.csv",
+   "shape": [
+    0,
+    0
+   ]
+  }
+ ],
+ "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2016": [
+  {
+   "sheet": "Mov_Popu_Ilha",
+   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2016__Mov_Popu_Ilha.csv",
+   "shape": [
+    36,
+    17
+   ]
+  }
+ ],
+ "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2017-2018-Anual": [
+  {
+   "sheet": "Mov_Popu_Ilha",
+   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2017-2018-Anual__Mov_Popu_Ilha.csv",
+   "shape": [
+    36,
+    17
+   ]
+  }
+ ],
+ "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2018": [
+  {
+   "sheet": "Mov_Popu_Ilha",
+   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2018__Mov_Popu_Ilha.csv",
+   "shape": [
+    36,
+    17
+   ]
+  },
+  {
+   "sheet": "Sheet1",
+   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2018__Sheet1.csv",
+   "shape": [
+    1,
+    5
+   ]
+  }
+ ],
+ "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2019": [
+  {
+   "sheet": "Mov_Popu_Ilha",
+   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-Ilha-2019__Mov_Popu_Ilha.csv",
+   "shape": [
+    36,
+    17
+   ]
+  }
+ ],
+ "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-mes-2016": [
+  {
+   "sheet": "Mov_Pop_Mensal",
+   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-mes-2016__Mov_Pop_Mensal.csv",
+   "shape": [
+    41,
+    15
+   ]
+  }
+ ],
+ "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-mes-2017": [
+  {
+   "sheet": "Mov_Pop_Mensal",
+   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-mes-2017__Mov_Pop_Mensal.csv",
+   "shape": [
+    41,
+    15
+   ]
+  }
+ ],
+ "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-mes-2018": [
+  {
+   "sheet": "Mov_Pop_Mensal",
+   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-mes-2018__Mov_Pop_Mensal.csv",
+   "shape": [
+    41,
+    15
+   ]
+  }
+ ],
+ "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-mes-2019": [
+  {
+   "sheet": "Mov_Pop_Mensal",
+   "csv": "TR-Movimento-da-populacao-na-Regiao-Autonoma-dos-Acores-por-mes-2019__Mov_Pop_Mensal.csv",
+   "shape": [
+    41,
+    15
+   ]
+  }
+ ],
+ "TR-Peixe-Fresco-Via-Aerea-PORTAL": [
+  {
+   "sheet": "Peixe Fresco (via aérea)",
+   "csv": "TR-Peixe-Fresco-Via-Aerea-PORTAL__Peixe_Fresco_via_a_rea.csv",
+   "shape": [
+    24,
+    15
+   ]
+  }
+ ],
+ "TR-Saida-de-peixe-fresco-da-RAA-via-aerea": [
+  {
+   "sheet": "Saída de peixe fresco da RAA",
+   "csv": "TR-Saida-de-peixe-fresco-da-RAA-via-aerea__Sa_da_de_peixe_fresco_da_RAA.csv",
+   "shape": [
+    24,
+    15
+   ]
+  }
+ ],
+ "TR-transportes-Horta-madalena": [
+  {
+   "sheet": "Q3",
+   "csv": "TR-transportes-Horta-madalena__Q3.csv",
+   "shape": [
+    9,
+    15
+   ]
+  }
+ ]
+}
