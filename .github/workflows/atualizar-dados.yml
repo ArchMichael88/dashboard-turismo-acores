@@ -1,4 +1,4 @@
-name: Atualizar dados SREA
+name: Atualizar dados SREA e INE
 
 on:
   schedule:
@@ -50,6 +50,16 @@ jobs:
       - name: Gravar no Supabase
         if: steps.cal.outputs.recolher == 'true' && env.INGEST_TOKEN != ''
         run: python scripts/load_supabase.py
+
+      # Passageiros aéreos: API do INE (mesmos dados que o SREA divulga). É leve, corre todos os dias.
+      - name: Passageiros aéreos (INE)
+        id: ine
+        continue-on-error: true
+        run: python scripts/ine_voos.py
+
+      - name: Gravar voos no Supabase
+        if: steps.ine.outcome == 'success' && env.INGEST_TOKEN != ''
+        run: python scripts/load_supabase.py data/voos.csv data/voos_manifest.json
 
       - name: Guardar dados no repositório
         run: |

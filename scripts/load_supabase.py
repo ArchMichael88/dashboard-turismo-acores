@@ -29,12 +29,15 @@ def rpc(fn: str, payload: dict) -> None:
 
 
 def main() -> int:
-    with open(ROOT / "data" / "series.csv", encoding="utf-8") as f:
+    # Uso: load_supabase.py [series.csv manifest.json]  (por omissão, os ficheiros do SREA)
+    csv_path = Path(sys.argv[1]) if len(sys.argv) > 2 else ROOT / "data" / "series.csv"
+    man_path = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / "data" / "manifest.json"
+    with open(csv_path, encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
     for r in rows:
         r["valor"] = float(r["valor"])
     fontes = sorted({r["fonte"] for r in rows})
-    manifest = json.loads((ROOT / "data" / "manifest.json").read_text())
+    manifest = json.loads(man_path.read_text())
 
     rpc("ingest_begin", {"p_token": TOKEN, "p_fontes": fontes, "p_manifest": manifest})
     for i in range(0, len(rows), BATCH):
