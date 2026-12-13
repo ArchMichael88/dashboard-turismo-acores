@@ -1,9 +1,7 @@
 name: Testar site público (browser real)
 
 on:
-  push:
-    branches: ["claude/**"]
-    paths: [".github/workflows/teste-site.yml", "scripts/teste_site.mjs", "diag/pedido.txt"]
+  # Só à mão (Actions > "Testar site público" > Run workflow); o resultado fica em diag/ no ramo escolhido.
   workflow_dispatch:
 
 permissions:
