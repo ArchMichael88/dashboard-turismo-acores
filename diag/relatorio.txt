@@ -1,0 +1,6 @@
+[desktop] separador turismo: painéis visíveis=turismo,transportes,analise erros=[] esqueletos=0 largura=1280
+[desktop] separador transportes: painéis visíveis=turismo,transportes,analise erros=[] esqueletos=0 largura=1280
+[desktop] separador analise: painéis visíveis=turismo,transportes,analise erros=[] esqueletos=0 largura=1280
+[telemovel] separador turismo: painéis visíveis=turismo,transportes,analise erros=[] esqueletos=0 largura=390
+[telemovel] separador transportes: painéis visíveis=turismo,transportes,analise erros=[] esqueletos=0 largura=390
+[telemovel] separador analise: painéis visíveis=turismo,transportes,analise erros=[] esqueletos=0 largura=390
