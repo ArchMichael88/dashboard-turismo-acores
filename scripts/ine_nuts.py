@@ -14,7 +14,7 @@ from pathlib import Path
 
 import requests
 
-from ine_voos import API, meses_a_pedir, periodo
+from ine_voos import API, meses_a_pedir, pedir, periodo
 
 ROOT = Path(__file__).resolve().parent.parent
 INDICADORES = {"0012088": "INE-NUTS-Dormidas", "0012089": "INE-NUTS-Hospedes"}
@@ -31,9 +31,7 @@ def main() -> int:
         for ym in meses_a_pedir():
             if int(ym[:4]) < DESDE:
                 continue
-            r = s.get(API.format(v=varcd) + f"&Dim1=S3A{ym}", timeout=(20, 120))
-            r.raise_for_status()
-            j = r.json()[0]
+            j = pedir(s, API.format(v=varcd) + f"&Dim1=S3A{ym}")
             if "Dados" not in j:
                 continue
             manifest[fonte] = {"name": j.get("IndicadorDsg", varcd), "url": API.format(v=varcd),

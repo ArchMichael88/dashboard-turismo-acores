@@ -18,7 +18,7 @@ concurrency:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     env:
       SUPABASE_URL: https://blmxwnmxcvisrlkzjhlm.supabase.co
       SUPABASE_ANON_KEY: sb_publishable_IZNysbYZQ-aNLpdKjsMIJA_yqy1qKTo  # chave pública (só leitura + funções com token)
