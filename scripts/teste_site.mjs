@@ -6,7 +6,7 @@ const URL = process.env.SITE_URL || 'https://archmichael88.github.io/dashboard-t
 const SB = 'https://blmxwnmxcvisrlkzjhlm.supabase.co/rest/v1/';
 const KEY = 'sb_publishable_IZNysbYZQ-aNLpdKjsMIJA_yqy1qKTo';
 fs.mkdirSync('diag/shots', { recursive: true }); fs.mkdirSync('diag/data', { recursive: true });
-for (const v of ['v_kpis', 'v_turismo_mensal', 'v_ilhas', 'v_mercados', 'v_mercados_mensal', 'v_voos', 'v_atualizacao', 'v_kpi_series', 'v_contexto']) {
+for (const v of ['v_kpis', 'v_turismo_mensal', 'v_ilhas', 'v_mercados', 'v_mercados_mensal', 'v_voos', 'v_atualizacao', 'v_kpi_series', 'v_contexto', 'v_habitacao', 'v_populacao', 'v_producao', 'v_sociedade', 'v_visitacao']) {
   const r = await fetch(SB + v + '?select=*', { headers: { apikey: KEY, Authorization: 'Bearer ' + KEY } });
   fs.writeFileSync(`diag/data/${v}.json`, await r.text());
 }
@@ -19,7 +19,7 @@ for (const [nome, vp] of [['desktop', { width: 1280, height: 900 }], ['telemovel
   p.on('requestfailed', (r) => rel.push(`[${nome}] falhou: ${r.url()} ${r.failure()?.errorText}`));
   await p.goto(URL + '?t=' + Date.now(), { waitUntil: 'networkidle' });
   await p.waitForTimeout(2500);
-  for (const tab of ['turismo', 'transportes', 'analise', 'kpi', 'economia']) {
+  for (const tab of ['turismo', 'transportes', 'analise', 'kpi', 'economia', 'habitacao', 'ilha', 'producao', 'sociedade', 'natureza']) {
     await p.click(`.ta-tab[data-tab="${tab}"]`);
     await p.waitForTimeout(800);
     const vis = await p.$$eval('[data-panel]', (ps) => ps.filter((x) => x.offsetParent !== null).map((x) => x.dataset.panel));
