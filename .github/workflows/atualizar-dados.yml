@@ -37,6 +37,12 @@ jobs:
         id: cal
         run: python scripts/calendario.py
 
+      # Próximas divulgações do SREA para o separador KPI (fonte CAL-SREA). Leve, todos os dias.
+      - name: Gravar calendário no Supabase
+        if: env.INGEST_TOKEN != '' && hashFiles('data/calendario.csv') != ''
+        continue-on-error: true
+        run: python scripts/load_supabase.py data/calendario.csv data/calendario_manifest.json
+
       - name: Descarregar do SREA
         if: steps.cal.outputs.recolher == 'true'
         run: python scripts/fetch_srea.py

@@ -41,7 +41,7 @@
   (function () {
     const URL = 'https://blmxwnmxcvisrlkzjhlm.supabase.co/rest/v1/';
     const KEY = 'sb_publishable_IZNysbYZQ-aNLpdKjsMIJA_yqy1qKTo';
-    const VISTAS = { kpis: 'v_kpis', turismo_mensal: 'v_turismo_mensal', ilhas: 'v_ilhas', mercados: 'v_mercados', mercados_mensal: 'v_mercados_mensal', voos: 'v_voos', atualizacao: 'v_atualizacao' };
+    const VISTAS = { kpis: 'v_kpis', turismo_mensal: 'v_turismo_mensal', ilhas: 'v_ilhas', mercados: 'v_mercados', mercados_mensal: 'v_mercados_mensal', voos: 'v_voos', atualizacao: 'v_atualizacao', kpi: 'v_kpi_series' };
     const estado = {}; const draws = [];
     Object.keys(VISTAS).forEach((k) => { estado[k] = { status: 'loading', data: [] }; });
     async function ler(vista) {
@@ -115,6 +115,7 @@
   .ta-err { color: var(--color-bad); font-size: var(--cds-font-size-caption); }
   .ta-text p { margin: 0 0 var(--cds-gap-sm); line-height: 1.55; }
   .ta-list { margin: 0; padding-left: 1.1em; line-height: 1.7; }
+  .ta-h2 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-heading); margin: var(--cds-gap-sm) 0 calc(-1 * var(--cds-gap-sm)); }
   .ta-foot summary { cursor: pointer; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
   .ta-foot p { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
   /* Temas: Auto segue o tema do Claude; Claro e Escuro forçam a paleta */
@@ -177,6 +178,7 @@
     <button class="ta-tab" role="tab" data-tab="turismo" aria-selected="true">Turismo</button>
     <button class="ta-tab" role="tab" data-tab="transportes" aria-selected="false">Transportes</button>
     <button class="ta-tab" role="tab" data-tab="analise" aria-selected="false">Análise</button>
+    <button class="ta-tab" role="tab" data-tab="kpi" aria-selected="false">KPI</button>
   </nav>
 
   <!-- ============ TURISMO ============ -->
@@ -402,6 +404,108 @@
     </div>
   </section>
 
+  <!-- ============ KPI ============ -->
+  <section class="ta-section" id="kpi" data-panel="kpi" hidden>
+    <p class="ta-source">Indicadores-chave calculados a partir dos mesmos dados (SREA e INE). Último mês do turismo: <span data-draw="kpi-mes">—</span>. Variações face ao mesmo mês do ano anterior; taxas em pontos percentuais (p.p.).</p>
+    <p class="ta-err" data-draw="kpi-aviso" hidden></p>
+
+    <h2 class="ta-h2">Capacidade e ocupação</h2>
+    <div class="ta-grid">
+      <div class="ta-card"><p class="ta-kpi-label">Ocupação-quarto na hotelaria</p><p class="ta-kpi-value dash-skeleton" data-draw="kc-oq">—</p><p class="ta-kpi-line" data-draw="kc-oq-l">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Ocupação-cama na hotelaria</p><p class="ta-kpi-value dash-skeleton" data-draw="kc-oc">—</p><p class="ta-kpi-line" data-draw="kc-oc-l">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Camas disponíveis (todos os alojamentos)</p><p class="ta-kpi-value dash-skeleton" data-draw="kc-camas">—</p><p class="ta-kpi-line" data-draw="kc-camas-l">—</p><p class="ta-kpi-line" data-draw="kc-camas-d">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Estabelecimentos com hóspedes</p><p class="ta-kpi-value dash-skeleton" data-draw="kc-est">—</p><p class="ta-kpi-line" data-draw="kc-est-l">—</p><p class="ta-kpi-line" data-draw="kc-est-d">—</p></div>
+    </div>
+    <div class="ta-card">
+      <h3>Capacidade e ocupação: últimos 3 anos</h3>
+      <p class="ta-sub">Uma linha por ano, de janeiro a dezembro.</p>
+      <div class="ta-controls"><label>Indicador <select id="kc-sel"></select></label></div>
+      <ul class="ta-legend" data-draw="kc-legend"></ul>
+      <div class="ta-chart" data-draw="kc-anos"></div>
+    </div>
+
+    <h2 class="ta-h2">Receita e produtividade da hotelaria</h2>
+    <div class="ta-grid">
+      <div class="ta-card"><p class="ta-kpi-label">RevPAR (receita por quarto disponível)</p><p class="ta-kpi-value dash-skeleton" data-draw="kr-revpar">—</p><p class="ta-kpi-line" data-draw="kr-revpar-l">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">ADR (preço médio por quarto ocupado)</p><p class="ta-kpi-value dash-skeleton" data-draw="kr-adr">—</p><p class="ta-kpi-line" data-draw="kr-adr-l">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Proveitos de aposento, acumulado do ano</p><p class="ta-kpi-value dash-skeleton" data-draw="kr-apos">—</p><p class="ta-kpi-line" data-draw="kr-apos-l">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Proveitos por pessoa ao serviço (mês)</p><p class="ta-kpi-value dash-skeleton" data-draw="kr-prod">—</p><p class="ta-kpi-line" data-draw="kr-prod-l">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Gastos com pessoal em % dos proveitos (acumulado do ano)</p><p class="ta-kpi-value dash-skeleton" data-draw="kr-gp">—</p><p class="ta-kpi-line" data-draw="kr-gp-l">—</p></div>
+    </div>
+    <div class="ta-card">
+      <h3>Receita da hotelaria: últimos 3 anos</h3>
+      <p class="ta-sub">Uma linha por ano, de janeiro a dezembro.</p>
+      <div class="ta-controls"><label>Indicador <select id="kr-sel"></select></label></div>
+      <ul class="ta-legend" data-draw="kr-legend"></ul>
+      <div class="ta-chart" data-draw="kr-anos"></div>
+    </div>
+
+    <h2 class="ta-h2">Mercados e sazonalidade</h2>
+    <div class="ta-card">
+      <h3>Hóspedes por mercado, acumulado do ano</h3>
+      <p class="ta-sub" data-draw="km-sub">Hotelaria + alojamento local (o SREA não publica países no turismo rural). Estada média = dormidas ÷ hóspedes.</p>
+      <div class="ta-tablewrap">
+        <table class="ta-table">
+          <thead><tr><th>Mercado</th><th>Hóspedes</th><th>Quota</th><th>Var. ano</th><th>Estada média</th><th>Var. estada</th></tr></thead>
+          <tbody data-draw="km-tab"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="ta-grid" data-draw="ks-cards"></div>
+    <div class="ta-card">
+      <h3>Peso de cada mês nas dormidas do ano</h3>
+      <p class="ta-sub">Todos os alojamentos. Só anos completos; uma linha por ano. Quanto mais “pontiaguda” a curva, mais sazonal o destino.</p>
+      <ul class="ta-legend" data-draw="ks-legend"></ul>
+      <div class="ta-chart" data-draw="ks-anos"></div>
+    </div>
+
+    <h2 class="ta-h2">Voos e turismo por ilha</h2>
+    <div class="ta-card">
+      <h3>Hóspedes por cada 100 passageiros desembarcados</h3>
+      <p class="ta-sub" data-draw="kv-sub">—</p>
+      <div class="ta-tablewrap">
+        <table class="ta-table">
+          <thead><tr><th>Ilha</th><th>Hóspedes</th><th>Desembarcados</th><th>Hóspedes por 100 desemb.</th><th>Ano anterior</th></tr></thead>
+          <tbody data-draw="kv-tab"></tbody>
+        </table>
+      </div>
+      <p class="ta-note">Indicador de captação, não uma taxa exata: os desembarcados incluem residentes e quem regressa a casa, e há hóspedes que chegam por mar ou que passam por várias ilhas. Hóspedes da hotelaria e do alojamento local; passageiros de todos os voos (INE).</p>
+    </div>
+    <div class="ta-card">
+      <h3>Aterragens e passageiros por aterragem</h3>
+      <p class="ta-sub" data-draw="ka-sub">—</p>
+      <div class="ta-tablewrap">
+        <table class="ta-table">
+          <thead><tr><th>Ilha (aeroporto)</th><th>Aterragens no ano</th><th>Var. ano</th><th>Desembarcados por aterragem</th><th>Ano anterior</th></tr></thead>
+          <tbody data-draw="ka-tab"></tbody>
+        </table>
+      </div>
+      <p class="ta-note">Aeronaves aterradas (voos regulares e não regulares), INE, indicador 0000865. Desembarcados por aterragem dá uma ideia da dimensão média dos voos.</p>
+    </div>
+
+    <h2 class="ta-h2">Açores, Madeira e país</h2>
+    <div class="ta-card">
+      <h3>Dormidas: Açores comparado com a Madeira e Portugal</h3>
+      <p class="ta-sub" data-draw="kn-sub">Alojamento turístico (hotelaria, alojamento local e turismo rural), INE.</p>
+      <div class="ta-tablewrap">
+        <table class="ta-table">
+          <thead><tr><th>Região</th><th>Mês</th><th>Var. mês</th><th>Acumulado do ano</th><th>Var. ano</th></tr></thead>
+          <tbody data-draw="kn-tab"></tbody>
+        </table>
+      </div>
+      <div class="ta-controls" style="margin-top:var(--cds-gap-md)"><label>Ano <select id="kn-ano" data-draw="kn-anos"></select></label></div>
+      <ul class="ta-legend" data-draw="kn-legend"></ul>
+      <div class="ta-chart" data-draw="kn-yoy"></div>
+      <p class="ta-note">Linhas: variação homóloga mensal das dormidas de cada região. Os números do INE podem diferir ligeiramente dos do SREA por revisões e datas de publicação.</p>
+    </div>
+
+    <h2 class="ta-h2">Próximas divulgações do SREA</h2>
+    <div class="ta-card">
+      <p class="ta-sub">Do calendário público do SREA: só turismo e transportes. O painel recolhe os dados novos no próprio dia, por volta do meio-dia (hora dos Açores).</p>
+      <ul class="ta-list" data-draw="kcal"></ul>
+    </div>
+  </section>
+
   <section class="ta-card ta-text" id="atualizacoes" aria-labelledby="atualizacoes-t">
     <h3 id="atualizacoes-t">Como são atualizados os dados</h3>
     <ul class="ta-list">
@@ -459,7 +563,7 @@
   };
   window.taDraws = {};
   let taRz; let taW = window.innerWidth;
-  window.addEventListener('resize', () => { if (Math.abs(window.innerWidth - taW) < 40) return; taW = window.innerWidth; clearTimeout(taRz); taRz = setTimeout(() => ta.redraw(['anos', 'homologa', 'mercados-var', 'mercado-evol', 'ilhas', 'voos-anos', 'voos-homologa']), 200); });
+  window.addEventListener('resize', () => { if (Math.abs(window.innerWidth - taW) < 40) return; taW = window.innerWidth; clearTimeout(taRz); taRz = setTimeout(() => ta.redraw(['anos', 'homologa', 'mercados-var', 'mercado-evol', 'ilhas', 'voos-anos', 'voos-homologa', 'kc-anos', 'kr-anos', 'ks-anos', 'kn-yoy']), 200); });
   window.taDef = (key, fn) => { window.taDraws[key] = fn; dash.draw(key, fn); };
 
   // Tema claro / escuro / auto (guardado no browser quando é possível)
@@ -486,11 +590,11 @@
       tabs.forEach((t) => t.setAttribute('aria-selected', String(t.dataset.tab === name)));
       panels.forEach((p) => { p.hidden = p.dataset.panel !== name; });
       dash.setLink(name);
-      ta.redraw(name === 'transportes' ? ['voos-anos', 'voos-homologa'] : name === 'turismo' ? ['anos', 'homologa', 'mercados-var', 'mercado-evol', 'ilhas'] : []);
+      ta.redraw(name === 'transportes' ? ['voos-anos', 'voos-homologa'] : name === 'turismo' ? ['anos', 'homologa', 'mercados-var', 'mercado-evol', 'ilhas'] : name === 'kpi' ? ['kc-anos', 'kr-anos', 'ks-anos', 'kn-yoy'] : []);
     }
     tabs.forEach((t) => t.addEventListener('click', () => open(t.dataset.tab)));
     const h = (location.hash || '').slice(1);
-    if (['turismo', 'transportes', 'analise'].includes(h)) open(h);
+    if (['turismo', 'transportes', 'analise', 'kpi'].includes(h)) open(h);
   })();
 </script>
 
@@ -508,7 +612,7 @@
     tmp.remove();
     const m = { t: 10, r: 16, b: 26, l: Math.max(tw + 12, 34) };
     const x = d3.scalePoint().domain(d3.range(12)).range([m.l, W - m.r]).padding(0.3);
-    const lo = yMin >= 0 && yMin < yMax * 0.5 ? 0 : yMin * 0.95;
+    const lo = yMin < 0 ? yMin * 1.05 : yMin < yMax * 0.5 ? 0 : yMin * 0.95;
     const y = d3.scaleLinear().domain([lo, yMax * 1.05]).nice().range([H - m.b, m.t]);
     const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', aria);
     svg.append('g').attr('class', 'ta-gridline').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat('')).select('.domain').remove();
@@ -1042,6 +1146,265 @@
     const sel = rows.length > 6 ? [...rows.slice(0, 3), ...rows.slice(-3)] : rows;
     ul.replaceChildren(...sel.map((r) => { const li = document.createElement('li'); li.append(`${r.mercado}: `, taMark(ta.signed(r.variacao_acumulado, '%'), 'mercados', 'variacao_acumulado', `mercado=${ta.pct(r.mercado)}`, ta.cls(r.variacao_acumulado)), ' (', taMark(ta.int(r.acumulado), 'mercados', 'acumulado', `mercado=${ta.pct(r.mercado)}`), ' dormidas)'); return li; }));
   });
+</script>
+
+<!-- KPI -->
+<script>
+  (function () {
+    const MES = /^\d{4}-\d{2}$/;
+    const K = () => dash.data('kpi');
+    // série mensal [{p, v}] de uma ou várias (fonte, serie) somadas; só meses em que todas existem
+    function serie(pares) {
+      const d = K(); if (d.status !== 'ok') return [];
+      const m = new Map(); const n = new Map();
+      d.data.forEach((r) => {
+        if (!MES.test(r.periodo)) return;
+        if (pares.some(([f, s]) => r.fonte === f && r.serie === s)) { m.set(r.periodo, (m.get(r.periodo) || 0) + r.valor); n.set(r.periodo, (n.get(r.periodo) || 0) + 1); }
+      });
+      return Array.from(m.keys()).filter((p) => n.get(p) === pares.length).sort().map((p) => ({ p, v: m.get(p) }));
+    }
+    const at = (s, p) => { const r = s.find((x) => x.p === p); return r ? r.v : null; };
+    const acum = (s, p) => d3.sum(s.filter((r) => r.p.slice(0, 4) === p.slice(0, 4) && r.p <= p), (r) => r.v);
+    const pct = (a, b) => (a == null || !b ? null : (a / b - 1) * 100);
+    window.taK = { serie, at, acum, pct };
+    const ult = () => { const s = serie([['HT-Cap-Taxas-Ocupacao', 'Taxa líquida ocupação-quarto']]); return s.length ? s[s.length - 1].p : null; };
+    const fEur = (v) => ta.dec2(v) + ' €', fPct = (v) => ta.dec1(v) + '%';
+    function linhaVar(el, v, u, p) {
+      if (v == null) return ta.dash(el);
+      const s = document.createElement('span'); s.className = ta.cls(v); s.textContent = ta.signed(v, u);
+      el.replaceChildren(s, document.createTextNode(` face a ${ta.mesesC[+p.slice(5, 7) - 1]} ${+p.slice(0, 4) - 1}`));
+    }
+    function cartao(key, pares, fmt, pp, opt = {}) {
+      // opt.proprio: a série tem atraso próprio (ex.: pessoal ao serviço); usa o último mês dela
+      const mesDe = (s) => (opt.proprio ? (s.length ? s[s.length - 1].p : null) : ult());
+      taDef(key, (el) => {
+        ta.unskel(el, K().status);
+        const s = opt.calc ? opt.calc() : serie(pares); const p = mesDe(s); if (!p) return ta.dash(el);
+        const v = opt.acum ? acum(s, p) : at(s, p);
+        el.textContent = v == null ? '—' : fmt(v);
+      });
+      taDef(key + '-l', (el) => {
+        const s = opt.calc ? opt.calc() : serie(pares); const p = mesDe(s); if (!p) return ta.dash(el);
+        if (opt.acum) return linhaVar(el, pct(acum(s, p), acum(s, ta.prevYear(p))), '%', p);
+        const a = at(s, p), b = at(s, ta.prevYear(p));
+        linhaVar(el, a == null || b == null ? null : pp ? a - b : pct(a, b), pp ? 'p.p.' : '%', p);
+        if (opt.proprio && p !== ult()) el.append(` · dados de ${ta.mesNome(p)}`);
+      });
+    }
+    // rácio de duas séries (mês a mês)
+    const racio = (num, den, k = 1) => () => { const a = serie(num), b = new Map(serie(den).map((r) => [r.p, r.v])); return a.filter((r) => b.get(r.p)).map((r) => ({ p: r.p, v: (r.v / b.get(r.p)) * k })); };
+
+    const CAMAS = [['HT-Cap-Taxas-Ocupacao', 'N.º Camas'], ['AL-Cap-Taxas-Ocupacao', 'Capacidade de estab. com movimento de hóspedes'], ['TER', 'Capacidade']];
+    const ESTAB = [['HT-Cap-Taxas-Ocupacao', 'N.º Estabelecimentos'], ['AL-Cap-Taxas-Ocupacao', 'N.º de estabelecimentos com movimento de hóspedes'], ['TER', 'Estabelecimentos']];
+    taDef('kpi-mes', (el) => { const p = ult(); el.textContent = p ? ta.mesNome(p) : '—'; });
+    taDef('kpi-aviso', (el) => {
+      const st = K().status; el.hidden = st !== 'error';
+      el.textContent = st === 'error' ? 'Os dados deste separador ainda não estão disponíveis na base de dados. Os restantes separadores não são afetados.' : '';
+    });
+    cartao('kc-oq', [['HT-Cap-Taxas-Ocupacao', 'Taxa líquida ocupação-quarto']], fPct, true);
+    cartao('kc-oc', [['HT-Cap-Taxas-Ocupacao', 'Taxa líquida ocupação-cama']], fPct, true);
+    cartao('kc-camas', CAMAS, ta.int, false);
+    cartao('kc-est', ESTAB, ta.int, false);
+    const detalhe = (pares, nomes) => (el) => {
+      const p = ult(); if (!p) return ta.dash(el);
+      el.textContent = pares.map((x, i) => `${nomes[i]} ${ta.int(at(serie([x]), p) || 0)}`).join(' · ');
+    };
+    taDef('kc-camas-d', detalhe(CAMAS, ['Hotelaria', 'AL', 'TER']));
+    taDef('kc-est-d', detalhe(ESTAB, ['Hotelaria', 'AL', 'TER']));
+
+    cartao('kr-revpar', [['HT-Proveitos-Custos', 'RevPar (€)']], fEur, false);
+    cartao('kr-adr', [['HT-Proveitos-Custos', 'ADR (€)']], fEur, false);
+    cartao('kr-apos', [['HT-Proveitos-Custos', 'Proveitos Aposento (€)']], (v) => ta.short(v) + ' €', false, { acum: true });
+    const PROD = racio([['HT-Proveitos-Custos', 'Proveitos Totais (€)']], [['HT-Proveitos-Custos', 'Pessoal ao Serviço']]);
+    // gastos com pessoal ÷ proveitos, acumulado do ano até cada mês (mês a mês é muito sazonal)
+    const GP = () => { const g = serie([['HT-Proveitos-Custos', 'Gastos com Pessoal (€)']]), t = serie([['HT-Proveitos-Custos', 'Proveitos Totais (€)']]);
+      return g.filter((r) => at(t, r.p)).map((r) => ({ p: r.p, v: (acum(g, r.p) / acum(t, r.p)) * 100 })); };
+    cartao('kr-prod', null, (v) => ta.int(v) + ' €', false, { calc: PROD, proprio: true });
+    cartao('kr-gp', null, fPct, true, { calc: GP, proprio: true });
+
+    // Gráficos de 3 anos com seletor
+    function grafico(selId, chartKey, legKey, opcoes) {
+      const sel = document.getElementById(selId);
+      sel.replaceChildren(...opcoes.map((o, i) => { const e = document.createElement('option'); e.value = i; e.textContent = o.nome; return e; }));
+      const cur = () => { const o = opcoes[+sel.value || 0]; return { o, s: o.calc ? o.calc() : serie(o.pares) }; };
+      sel.addEventListener('change', () => ta.redraw([chartKey, legKey]));
+      taDef(chartKey, (el) => {
+        const st = K().status;
+        if (st === 'error') return ta.err(el, 'Dados indisponíveis.');
+        if (st !== 'ok') { el.textContent = '—'; return; }
+        const { o, s } = cur(); taYears(el, taByYear(s, 3), o.fmt, `${o.nome}, por mês nos últimos 3 anos`);
+      });
+      taDef(legKey, (ul) => { if (K().status !== 'ok') return ul.replaceChildren(); ta.legend(ul, taByYear(cur().s, 3).map((x) => [x.nome, x.cor])); });
+    }
+    grafico('kc-sel', 'kc-anos', 'kc-legend', [
+      { nome: 'Ocupação-quarto, hotelaria (%)', pares: [['HT-Cap-Taxas-Ocupacao', 'Taxa líquida ocupação-quarto']], fmt: fPct },
+      { nome: 'Ocupação-cama, hotelaria (%)', pares: [['HT-Cap-Taxas-Ocupacao', 'Taxa líquida ocupação-cama']], fmt: fPct },
+      { nome: 'Ocupação-cama, alojamento local (%)', pares: [['AL-Cap-Taxas-Ocupacao', 'Taxa bruta ocupação-cama']], fmt: fPct },
+      { nome: 'Ocupação-cama, turismo rural (%)', pares: [['TER', 'Taxa Ocupação-Cama']], fmt: fPct },
+      { nome: 'Camas disponíveis, todos os alojamentos', pares: CAMAS, fmt: ta.short },
+      { nome: 'Camas, hotelaria', pares: [CAMAS[0]], fmt: ta.short },
+      { nome: 'Camas, alojamento local', pares: [CAMAS[1]], fmt: ta.short },
+      { nome: 'Estabelecimentos com hóspedes, todos', pares: ESTAB, fmt: ta.int },
+    ]);
+    grafico('kr-sel', 'kr-anos', 'kr-legend', [
+      { nome: 'RevPAR (€)', pares: [['HT-Proveitos-Custos', 'RevPar (€)']], fmt: (v) => ta.dec1(v) + ' €' },
+      { nome: 'ADR (€)', pares: [['HT-Proveitos-Custos', 'ADR (€)']], fmt: (v) => ta.dec1(v) + ' €' },
+      { nome: 'Proveitos totais (€)', pares: [['HT-Proveitos-Custos', 'Proveitos Totais (€)']], fmt: (v) => ta.short(v) + ' €' },
+      { nome: 'Proveitos de aposento (€)', pares: [['HT-Proveitos-Custos', 'Proveitos Aposento (€)']], fmt: (v) => ta.short(v) + ' €' },
+      { nome: 'Pessoal ao serviço', pares: [['HT-Proveitos-Custos', 'Pessoal ao Serviço']], fmt: ta.int },
+      { nome: 'Proveitos por pessoa ao serviço (€)', calc: PROD, fmt: (v) => ta.int(v) + ' €' },
+      { nome: 'Gastos com pessoal em % dos proveitos (acumulado do ano)', calc: GP, fmt: fPct },
+    ]);
+
+    // Hóspedes por mercado (HT + AL)
+    const nomeMerc = (s) => s.replace(/^(Hóspedes|Dormidas) - Residentes em Portugal$/, 'Portugal');
+    function porMercado(tipo, p) {
+      const d = K(); const fontes = [`HT-${tipo}-PR-Total`, `AL-${tipo}-PR-Total`];
+      const out = new Map(); const ano = p.slice(0, 4);
+      d.data.forEach((r) => {
+        if (!fontes.includes(r.fonte) || !MES.test(r.periodo) || r.periodo.slice(0, 4) !== ano || r.periodo > p) return;
+        if (/^(Hóspedes|Dormidas)( - Residentes no Estrangeiro)?$/.test(r.serie)) return;
+        const k = nomeMerc(r.serie); out.set(k, (out.get(k) || 0) + r.valor);
+      });
+      return out;
+    }
+    taDef('km-tab', (tb) => {
+      const st = K().status; if (st === 'error') return ta.err(tb, 'Dados indisponíveis.');
+      const p = ult(); if (st !== 'ok' || !p) return tb.replaceChildren();
+      const h = porMercado('Hospedes', p), h0 = porMercado('Hospedes', ta.prevYear(p)), dm = porMercado('Dormidas', p), d0 = porMercado('Dormidas', ta.prevYear(p));
+      const tot = d3.sum(Array.from(h.values()));
+      const rows = Array.from(h.keys()).sort((a, b) => h.get(b) - h.get(a));
+      tb.replaceChildren(...rows.map((m) => {
+        const e = dm.get(m) / h.get(m), e0 = d0.get(m) && h0.get(m) ? d0.get(m) / h0.get(m) : null, v = pct(h.get(m), h0.get(m)), ve = pct(e, e0);
+        const tr = document.createElement('tr');
+        [m, ta.int(h.get(m)), ta.dec1((h.get(m) / tot) * 100) + '%', ta.signed(v, '%'), isFinite(e) ? ta.dec2(e) : '—', ta.signed(ve, '%')].forEach((c, i) => {
+          const td = document.createElement('td'); td.textContent = c; if (i === 3) td.className = ta.cls(v); if (i === 5) td.className = ta.cls(ve); tr.appendChild(td);
+        });
+        return tr;
+      }));
+    });
+    taDef('km-sub', (el) => { const p = ult(); el.textContent = `Hotelaria + alojamento local, de janeiro a ${p ? ta.mesNome(p) : '—'} (o SREA não publica países no turismo rural). Estada média = dormidas ÷ hóspedes; variações face ao mesmo período do ano anterior.`; });
+
+    // Sazonalidade (dormidas, todos os alojamentos, da vista turismo_mensal)
+    function anosCompletos() {
+      const d = dash.data('turismo_mensal'); if (d.status !== 'ok') return [];
+      const s = d.data.filter((r) => r.tipologia === 'Total' && r.indicador === 'Dormidas');
+      const anos = d3.groups(s, (r) => r.periodo.slice(0, 4)).filter(([, rs]) => rs.length === 12).sort((a, b) => (a[0] < b[0] ? -1 : 1));
+      return anos.map(([a, rs]) => { const t = d3.sum(rs, (r) => r.valor); return { ano: a, pesos: rs.map((r) => ({ p: r.periodo, v: (r.valor / t) * 100 })).sort((x, y) => (x.p < y.p ? -1 : 1)) }; });
+    }
+    taDef('ks-cards', (el) => {
+      const A = anosCompletos(); if (!A.length) { el.replaceChildren(); return; }
+      const u = A[A.length - 1], a0 = A.length > 1 ? A[A.length - 2] : null;
+      const alta = (x) => d3.sum(x.pesos.filter((r) => ['06', '07', '08', '09'].includes(r.p.slice(5, 7))), (r) => r.v);
+      const racioMx = (x) => d3.max(x.pesos, (r) => r.v) / d3.min(x.pesos, (r) => r.v);
+      const top = u.pesos.reduce((a, b) => (b.v > a.v ? b : a)), low = u.pesos.reduce((a, b) => (b.v < a.v ? b : a));
+      const mk = (lab, val, linha, v, unit) => {
+        const c = document.createElement('div'); c.className = 'ta-card';
+        const l = document.createElement('p'); l.className = 'ta-kpi-label'; l.textContent = lab;
+        const b = document.createElement('p'); b.className = 'ta-kpi-value'; b.textContent = val;
+        const s = document.createElement('p'); s.className = 'ta-kpi-line';
+        if (v != null) { const sp = document.createElement('span'); sp.textContent = ta.signed(v, unit); s.append(sp, ` ${linha}`); } else s.textContent = linha;
+        c.append(l, b, s); return c;
+      };
+      el.replaceChildren(
+        mk(`Dormidas em época alta (jun–set), ${u.ano}`, ta.dec1(alta(u)) + '%', a0 ? `face a ${a0.ano}` : '', a0 ? alta(u) - alta(a0) : null, 'p.p.'),
+        mk(`Mês mais forte ÷ mais fraco, ${u.ano}`, ta.dec1(racioMx(u)) + '×', a0 ? `${ta.dec1(racioMx(a0))}× em ${a0.ano}` : '', null),
+        mk(`Mês mais forte, ${u.ano}`, ta.meses[+top.p.slice(5, 7) - 1], `${ta.dec1(top.v)}% das dormidas do ano`, null),
+        mk(`Mês mais fraco, ${u.ano}`, ta.meses[+low.p.slice(5, 7) - 1], `${ta.dec1(low.v)}% das dormidas do ano`, null),
+      );
+    });
+    taDef('ks-anos', (el) => {
+      const d = dash.data('turismo_mensal'); if (d.status === 'error') return ta.err(el, 'Dados indisponíveis.'); if (d.status !== 'ok') { el.textContent = '—'; return; }
+      const A = anosCompletos().slice(-3); const cores = ta.yearColors(A.length);
+      taYears(el, A.map((x, i) => ({ nome: x.ano, cor: cores[i], pontos: x.pesos.map((r) => ({ m: +r.p.slice(5, 7) - 1, y: r.v })) })), fPct, 'Peso de cada mês nas dormidas do ano, últimos anos completos');
+    });
+    taDef('ks-legend', (ul) => { const A = anosCompletos().slice(-3); const c = ta.yearColors(A.length); ta.legend(ul, A.map((x, i) => [x.ano, c[i]])); });
+
+    // Voos x turismo por ilha
+    const ILHAS = ['São Miguel', 'Terceira', 'Faial', 'Pico', 'São Jorge', 'Santa Maria', 'Flores', 'Graciosa', 'Corvo'];
+    const desemb = (ilha) => (window.taVoos ? taVoos('Desembarcados', 'Total', ilha) || [] : []);
+    const comum = () => { const p = ult(), v = window.taVoosUlt ? taVoosUlt() : null; return p && v ? (p < v ? p : v) : null; };
+    taDef('kv-sub', (el) => { const p = comum(); el.textContent = p ? `Acumulado de janeiro a ${ta.mesNome(p)} (último mês com turismo e voos), comparado com o mesmo período do ano anterior.` : '—'; });
+    taDef('kv-tab', (tb) => {
+      const st = K().status; if (st === 'error') return ta.err(tb, 'Dados indisponíveis.');
+      const p = comum(); if (st !== 'ok' || !p) return tb.replaceChildren();
+      const linha = (nome, hs, ds) => {
+        const h = acum(hs, p), dd = acum(ds, p), h0 = acum(hs, ta.prevYear(p)), d0 = acum(ds, ta.prevYear(p));
+        return { nome, h, dd, r: dd ? (h / dd) * 100 : null, r0: d0 ? (h0 / d0) * 100 : null };
+      };
+      const rows = ILHAS.map((i) => linha(i, serie([['HT-Hospedes-Ilha', i], ['AL-Hospedes-Ilha', i]]), desemb(i))).filter((r) => r.dd);
+      rows.sort((a, b) => b.h - a.h);
+      rows.push(linha('Açores', serie([['HT-Hospedes-Ilha', 'Hóspedes'], ['AL-Hospedes-Ilha', 'Hóspedes']]), desemb('Açores')));
+      tb.replaceChildren(...rows.map((r) => {
+        const tr = document.createElement('tr');
+        [r.nome, ta.int(r.h), ta.int(r.dd), r.r == null ? '—' : ta.int(r.r), r.r0 == null ? '—' : ta.int(r.r0)].forEach((c) => { const td = document.createElement('td'); td.textContent = c; if (r.nome === 'Açores') td.style.fontWeight = 'var(--cds-font-weight-medium)'; tr.appendChild(td); });
+        return tr;
+      }));
+    });
+
+    // Aterragens (INE)
+    const ater = (ilha) => serie([['TR-INE-Aterragens', ilha]]);
+    taDef('ka-sub', (el) => { const s = ater('Açores'); const p = s.length ? s[s.length - 1].p : null; el.textContent = p ? `Acumulado de janeiro a ${ta.mesNome(p)}, face ao mesmo período do ano anterior.` : 'As aterragens entram na base de dados na próxima recolha automática.'; });
+    taDef('ka-tab', (tb) => {
+      const st = K().status; if (st === 'error') return ta.err(tb, 'Dados indisponíveis.');
+      const sA = ater('Açores'); if (st !== 'ok' || !sA.length) return tb.replaceChildren();
+      const p = sA[sA.length - 1].p;
+      const rows = [...ILHAS, 'Açores'].map((i) => {
+        const a = ater(i), d = desemb(i); const n = acum(a, p), n0 = acum(a, ta.prevYear(p)), dd = acum(d, p), d0 = acum(d, ta.prevYear(p));
+        return { i, n, v: pct(n, n0), pa: n ? dd / n : null, pa0: n0 ? d0 / n0 : null };
+      }).filter((r) => r.n);
+      const tot = rows.pop(); rows.sort((a, b) => b.n - a.n); rows.push(tot);
+      tb.replaceChildren(...rows.map((r) => {
+        const tr = document.createElement('tr');
+        [r.i, ta.int(r.n), ta.signed(r.v, '%'), r.pa == null ? '—' : ta.int(r.pa), r.pa0 == null ? '—' : ta.int(r.pa0)].forEach((c, k) => { const td = document.createElement('td'); td.textContent = c; if (k === 2) td.className = ta.cls(r.v); if (r.i === 'Açores') td.style.fontWeight = 'var(--cds-font-weight-medium)'; tr.appendChild(td); });
+        return tr;
+      }));
+    });
+
+    // Açores x Madeira x Portugal (INE)
+    const REG = ['Açores', 'Madeira', 'Portugal'];
+    const nuts = (r) => serie([['INE-NUTS-Dormidas', r]]);
+    const temNuts = () => nuts('Açores').length > 0;
+    taDef('kn-tab', (tb) => {
+      const st = K().status; if (st === 'error') return ta.err(tb, 'Dados indisponíveis.');
+      if (st !== 'ok') return tb.replaceChildren();
+      if (!temNuts()) { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 5; td.textContent = 'Os dados do INE por região entram na base de dados na próxima recolha automática.'; tr.appendChild(td); return tb.replaceChildren(tr); }
+      const sA = nuts('Açores'); const p = sA[sA.length - 1].p;
+      tb.replaceChildren(...REG.map((g) => {
+        const s = nuts(g); const v = at(s, p), v0 = at(s, ta.prevYear(p)), a = acum(s, p), a0 = acum(s, ta.prevYear(p));
+        const tr = document.createElement('tr');
+        [g, v == null ? '—' : ta.int(v), ta.signed(pct(v, v0), '%'), ta.int(a), ta.signed(pct(a, a0), '%')].forEach((c, k) => { const td = document.createElement('td'); td.textContent = c; if (k === 2) td.className = ta.cls(pct(v, v0)); if (k === 4) td.className = ta.cls(pct(a, a0)); tr.appendChild(td); });
+        return tr;
+      }));
+    });
+    taDef('kn-sub', (el) => { const s = nuts('Açores'); el.textContent = `Alojamento turístico (hotelaria, alojamento local e turismo rural), INE${s.length ? ', ' + ta.mesNome(s[s.length - 1].p) : ''}.`; });
+    document.getElementById('kn-ano').addEventListener('change', () => ta.redraw(['kn-yoy']));
+    taDef('kn-anos', (sel) => { if (!temNuts()) return sel.replaceChildren(); taAnosOpcoes(sel, taAnosYoY(nuts('Açores'))); });
+    const CORES_REG = () => [dash.colors[0], dash.colors[1], 'var(--cds-chart-reference)'];
+    taDef('kn-legend', (ul) => { if (!temNuts()) return ul.replaceChildren(); ta.legend(ul, REG.map((g, i) => [g, CORES_REG()[i]])); });
+    taDef('kn-yoy', (el) => {
+      if (K().status !== 'ok' || !temNuts()) { el.replaceChildren(); el.style.minHeight = '0'; return; }
+      el.style.minHeight = '';
+      const anos = taAnosYoY(nuts('Açores')); const v = document.getElementById('kn-ano').value; const ano = anos.includes(v) ? v : anos[0];
+      const cores = CORES_REG();
+      const series = REG.map((g, i) => ({ nome: g, cor: cores[i], pontos: taYoYPontos(nuts(g), ano, false).filter((x) => x.v != null).map((x) => ({ m: x.m, y: x.v })) })).reverse();
+      taYears(el, series, (x) => ta.signed(x, '%'), `Variação homóloga mensal das dormidas em ${ano}: Açores, Madeira e Portugal`);
+    });
+
+    // Calendário
+    taDef('kcal', (ul) => {
+      const d = K(); if (d.status === 'error') return ta.err(ul, 'Dados indisponíveis.');
+      if (d.status !== 'ok') return ul.replaceChildren();
+      const hoje = new Date().toISOString().slice(0, 10);
+      const ev = d.data.filter((r) => r.fonte === 'CAL-SREA' && r.valor === 1 && r.periodo >= hoje && !/Alojamentos Familiares/i.test(r.serie)).sort((a, b) => (a.periodo < b.periodo ? -1 : 1)).slice(0, 8);
+      if (!ev.length) { const li = document.createElement('li'); li.textContent = 'O calendário entra na base de dados na próxima recolha automática.'; return ul.replaceChildren(li); }
+      ul.replaceChildren(...ev.map((r) => {
+        const li = document.createElement('li'); const b = document.createElement('b');
+        b.textContent = new Date(r.periodo + 'T12:00:00Z').toLocaleDateString('pt-PT', { weekday: 'short', day: 'numeric', month: 'long' });
+        li.append(b, ` · ${r.serie}`); return li;
+      }));
+    });
+  })();
 </script>
 
 </body>

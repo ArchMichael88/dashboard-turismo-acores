@@ -4,9 +4,10 @@ São os mesmos dados que o SREA divulga (Inquérito aos aeroportos e aeródromos
 com base na ANA, ACL e SATA Gestão de Aeródromos), lidos diretamente da API do INE:
   0000861  Passageiros embarcados  (aeroporto × tipo de tráfego × natureza do tráfego, mensal)
   0000862  Passageiros desembarcados (idem)
+  0000865  Aeronaves aterradas (idem) -> separador KPI
 
 Escreve data/voos.csv (fonte, folha, serie, periodo, valor) e data/voos_manifest.json:
-  fonte  = TR-INE-Embarcados | TR-INE-Desembarcados
+  fonte  = TR-INE-Embarcados | TR-INE-Desembarcados | TR-INE-Aterragens
   folha  = natureza do tráfego: Total | Interior (inter-ilhas) | Territorial | Internacional
   serie  = ilha do aeroporto (Total Açores = soma dos 9 aeroportos)
 Só tráfego "Total" (regular + não regular).
@@ -24,7 +25,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 API = "https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd={v}&lang=PT"
-INDICADORES = {"0000861": "TR-INE-Embarcados", "0000862": "TR-INE-Desembarcados"}
+INDICADORES = {"0000861": "TR-INE-Embarcados", "0000862": "TR-INE-Desembarcados", "0000865": "TR-INE-Aterragens"}
 AEROPORTOS = {  # código ICAO -> ilha
     "LPPD": "São Miguel", "LPLA": "Terceira", "LPHR": "Faial", "LPPI": "Pico", "LPSJ": "São Jorge",
     "LPGR": "Graciosa", "LPPO": "Santa Maria", "LPFL": "Flores", "LPCR": "Corvo",
