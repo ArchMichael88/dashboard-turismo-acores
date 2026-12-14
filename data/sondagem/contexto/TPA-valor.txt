@@ -1,0 +1,179 @@
+# https://srea.azores.gov.pt/wp-content/uploads/2026/11/Operacoes-em-TPA-e-CA-valor-serie-2021.xlsx (2026-11-25 09:49)
+=== folha 'PIVOT - Valor' (93, 2)
+            0           1
+0         NaN         NaN
+1         NaN         NaN
+2         NaN         NaN
+3         NaN   Valor (€)
+4        2020  2413873971
+5     Janeiro   197354256
+6   Fevereiro   193971132
+7       Março   177668007
+8       Abril   139236404
+9        Maio   173540940
+10      Junho   190361101
+11      Julho   230521854
+12     Agosto   227571147
+13   Setembro   212075130
+14    Outubro   214230754
+15   Novembro   220919050
+16   Dezembro   236424196
+17       2021  2805500694
+18    Janeiro   182406210
+19  Fevereiro   181427695
+20      Março   213429748
+21      Abril   202432978
+22       Maio   229614104
+23      Junho   239245938
+24      Julho   268588939
+25     Agosto   275106308
+26   Setembro   248252154
+27    Outubro   242552973
+28   Novembro   251412162
+29   Dezembro   271031485
+30       2022  3345603062
+31    Janeiro   215134614
+32  Fevereiro   216673207
+33      Março   245837195
+34      Abril   244986349
+35       Maio   279442046
+36      Junho   285253438
+37      Julho   329287212
+38     Agosto   334292751
+39   Setembro   297805247
+40    Outubro   288896268
+41   Novembro   294578861
+42   Dezembro   313415874
+43       2023  3686034799
+44    Janeiro   268746659
+... últimas linhas:
+           0          1
+87      Maio  345257641
+88     Junho  361684918
+89     Julho  409847933
+90    Agosto  396339870
+91  Setembro  349837013
+92   Outubro  337843909
+=== folha 'DADOS - Valor' (21360, 7)
+       0                   1        2                     3                     4                 5              6
+0    Ano               Canal      Mês              Concelho      Tipo de Operação  Origem do cartão  Valor (euros)
+1   2020  Caixas Automáticos  Janeiro         Vila do Porto             Consultas        Outro país              0
+2   2020  Caixas Automáticos  Janeiro         Vila do Porto             Consultas          Portugal              0
+3   2020  Caixas Automáticos  Janeiro         Vila do Porto         Levantamentos        Outro país          25380
+4   2020  Caixas Automáticos  Janeiro         Vila do Porto         Levantamentos          Portugal         849420
+5   2020  Caixas Automáticos  Janeiro         Vila do Porto      Outras Operações          Portugal         973656
+6   2020  Caixas Automáticos  Janeiro         Vila do Porto  Pag Serviços/Compras          Portugal         136269
+7   2020  Caixas Automáticos  Janeiro         Vila do Porto    Serviços Especiais          Portugal          60846
+8   2020  Caixas Automáticos  Janeiro                 Lagoa             Consultas        Outro país              0
+9   2020  Caixas Automáticos  Janeiro                 Lagoa             Consultas          Portugal              0
+10  2020  Caixas Automáticos  Janeiro                 Lagoa         Levantamentos        Outro país          41710
+11  2020  Caixas Automáticos  Janeiro                 Lagoa         Levantamentos          Portugal        1852640
+12  2020  Caixas Automáticos  Janeiro                 Lagoa      Outras Operações          Portugal        1415324
+13  2020  Caixas Automáticos  Janeiro                 Lagoa  Pag Serviços/Compras          Portugal         413894
+14  2020  Caixas Automáticos  Janeiro                 Lagoa    Serviços Especiais          Portugal         108636
+15  2020  Caixas Automáticos  Janeiro              Nordeste             Consultas        Outro país              0
+16  2020  Caixas Automáticos  Janeiro              Nordeste             Consultas          Portugal              0
+17  2020  Caixas Automáticos  Janeiro              Nordeste         Levantamentos        Outro país          21350
+18  2020  Caixas Automáticos  Janeiro              Nordeste         Levantamentos          Portugal         677410
+19  2020  Caixas Automáticos  Janeiro              Nordeste      Outras Operações          Portugal         420745
+20  2020  Caixas Automáticos  Janeiro              Nordeste  Pag Serviços/Compras          Portugal          89013
+21  2020  Caixas Automáticos  Janeiro              Nordeste    Serviços Especiais          Portugal          13812
+22  2020  Caixas Automáticos  Janeiro         Ponta Delgada             Consultas        Outro país              0
+23  2020  Caixas Automáticos  Janeiro         Ponta Delgada             Consultas          Portugal              0
+24  2020  Caixas Automáticos  Janeiro         Ponta Delgada         Levantamentos        Outro país         460655
+25  2020  Caixas Automáticos  Janeiro         Ponta Delgada         Levantamentos          Portugal       15175865
+26  2020  Caixas Automáticos  Janeiro         Ponta Delgada      Outras Operações          Portugal       18448180
+27  2020  Caixas Automáticos  Janeiro         Ponta Delgada  Pag Serviços/Compras          Portugal        3316510
+28  2020  Caixas Automáticos  Janeiro         Ponta Delgada    Serviços Especiais          Portugal         847968
+29  2020  Caixas Automáticos  Janeiro              Povoação             Consultas        Outro país              0
+30  2020  Caixas Automáticos  Janeiro              Povoação             Consultas          Portugal              0
+31  2020  Caixas Automáticos  Janeiro              Povoação         Levantamentos        Outro país          63325
+32  2020  Caixas Automáticos  Janeiro              Povoação         Levantamentos          Portugal         991310
+33  2020  Caixas Automáticos  Janeiro              Povoação      Outras Operações          Portugal        1010860
+34  2020  Caixas Automáticos  Janeiro              Povoação  Pag Serviços/Compras          Portugal         179019
+35  2020  Caixas Automáticos  Janeiro              Povoação    Serviços Especiais          Portugal          27350
+36  2020  Caixas Automáticos  Janeiro        Ribeira Grande             Consultas        Outro país              0
+37  2020  Caixas Automáticos  Janeiro        Ribeira Grande             Consultas          Portugal              0
+38  2020  Caixas Automáticos  Janeiro        Ribeira Grande         Levantamentos        Outro país         102750
+39  2020  Caixas Automáticos  Janeiro        Ribeira Grande         Levantamentos          Portugal        4882565
+40  2020  Caixas Automáticos  Janeiro        Ribeira Grande      Outras Operações          Portugal        4017401
+41  2020  Caixas Automáticos  Janeiro        Ribeira Grande  Pag Serviços/Compras          Portugal         770511
+42  2020  Caixas Automáticos  Janeiro        Ribeira Grande    Serviços Especiais          Portugal         256564
+43  2020  Caixas Automáticos  Janeiro  Vila Franca do Campo             Consultas        Outro país              0
+44  2020  Caixas Automáticos  Janeiro  Vila Franca do Campo             Consultas          Portugal              0
+... últimas linhas:
+          0                                  1        2                      3                     4           5       6
+21354  2026  Terminais de Pagamento Automático  Outubro  Santa Cruz das Flores      Outras Operações    Portugal     394
+21355  2026  Terminais de Pagamento Automático  Outubro  Santa Cruz das Flores  Pag Serviços/Compras    Portugal    9030
+21356  2026  Terminais de Pagamento Automático  Outubro                  Corvo               Compras  Outro país   58619
+21357  2026  Terminais de Pagamento Automático  Outubro                  Corvo               Compras    Portugal  166105
+21358  2026  Terminais de Pagamento Automático  Outubro                  Corvo      Outras Operações    Portugal      75
+21359  2026  Terminais de Pagamento Automático  Outubro                  Corvo  Pag Serviços/Compras    Portugal     100
+=== folha 'Metainformação - Valor' (37, 2)
+                                     0                                      1
+0                           Designação  Operações em Terminais de Pagament...
+1                                  NaN                                    NaN
+2                        Periodicidade                                 Mensal
+3                                  NaN                                    NaN
+4                                Fonte  SIBS - Forward Payment Solutions, SA.
+5          Primeiro período disponível                        janeiro de 2020
+6                                  NaN                                    NaN
+7            Último período disponível                        outubro de 2026
+8                                  NaN                                    NaN
+9                            Dimensões                                    NaN
+10                          Dimensão 1  Período de referência dos dados (Ano)
+11                          Dimensão 2  Período de referência dos dados (Mês)
+12                          Dimensão 3                      Região (concelho)
+13                          Dimensão 4                         Canal (CA,TPA)
+14                          Dimensão 5  Tipo de Operação (Compras, Levanta...
+15                          Dimensão 6  Origem do cartão (Portugal, Outro ...
+16                                 NaN                                    NaN
+17                           Conceitos                                    NaN
+18                 Caixas Automáticos   Equipamento automático que permite...
+19                             Compras  Tipo de operação que permite ao ut...
+20                       Levantamentos  Tipo de operação que permite, ao t...
+21               Período de referência  Período de tempo a que a informaçã...
+22  Terminais de Pagamento Automático   Terminal existente num estabelecim...
+23                                 NaN                                    NaN
+24                           Definição                                    NaN
+25                                 NaN                                    NaN
+26                             Fórmula                                    NaN
+27                                 NaN                                    NaN
+28         Unidade de Medida (símbolo)                                  Euros
+29                                 NaN                                    NaN
+30                      Potência de 10                                    NaN
+31                                 NaN                                    NaN
+32                              Nota 1  De acordo com os critérios interno...
+33                                 NaN                                    NaN
+34                              Nota 2  De acordo com critérios internos a...
+35                                 NaN                                    NaN
+36          Data da última atualização                    2026-11-26 00:00:00
+=== folha 'Sinais Convencionais - valor' (27, 2)
+                                        0                                      1
+0   Sinais convencionais por ausência ...                                    NaN
+1                                       …                      Dado confidencial
+2                                       -             Dado nulo ou não aplicável
+3                                       x                    Dado não disponível
+4                                       o  Dado inferior a metade do módulo d...
+5                                       ∞                               Infinito
+6   Sinais convencionais adicionais ao...                                    NaN
+7                                      //                        Dado preliminar
+8                                       &                        Dado provisório
+9                                       »                          Dado previsto
+10                                      *                       Dado rectificado
+11                                      §  Desvio do padrão de qualidade/Coef...
+12                                      “                             Estimativa
+13                                     “E            Dado estimado pelo Eurostat
+14                                      ┴        Quebra de série/comparabilidade
+15                                      i               Mais informação em anexo
+16          Sinais convencionais diversos                                    NaN
+17                                      µ                                  Média
+18                                      =                                  Igual
+19                                      >                              Maior que
+20                                      ≥                         Maior ou igual
+21                                      <                              Menor que
+22                                      ≤                         Menor ou igual
+23                                      %                            Percentagem
+24                                      ‰                             Permilagem
+25                                      ∑                                Soma de
+26                                      ≠                              Diferente

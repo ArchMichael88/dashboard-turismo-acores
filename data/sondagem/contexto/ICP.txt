@@ -1,0 +1,113 @@
+# https://srea.azores.gov.pt/wp-content/uploads/2026/11/0_ICP_2026_09_-Acores_SerieLonga.xls (2026-11-10 16:28)
+=== folha 'ICP-Açores' (184, 3)
+       0                                      1               2
+0    NaN                                    NaN             NaN
+1    NaN                                    NaN             NaN
+2    NaN                                    NaN             NaN
+3    NaN  Indicador do Consumo Privado para ...             NaN
+4    NaN                                    NaN             NaN
+5    NaN                                    NaN             NaN
+6    Ano                                    Mês  ICP-Açores (%)
+7   2012                                      1               -
+8    NaN                                      2               -
+9    NaN                                      3               -
+10   NaN                                      4       -6.296658
+11   NaN                                      5        -6.33064
+12   NaN                                      6       -6.214763
+13   NaN                                      7       -6.154325
+14   NaN                                      8       -6.020436
+15   NaN                                      9       -5.965288
+16   NaN                                     10       -5.855734
+17   NaN                                     11       -5.783898
+18   NaN                                     12       -5.467507
+19  2013                                      1       -4.867094
+20   NaN                                      2       -4.311736
+21   NaN                                      3       -3.690106
+22   NaN                                      4       -3.084566
+23   NaN                                      5       -2.718309
+24   NaN                                      6       -2.274155
+25   NaN                                      7       -1.843742
+26   NaN                                      8       -1.342713
+27   NaN                                      9       -0.756476
+28   NaN                                     10        -0.30546
+29   NaN                                     11        0.157766
+30   NaN                                     12        0.501062
+31  2014                                      1        0.599899
+32   NaN                                      2        0.609596
+33   NaN                                      3        0.875116
+34   NaN                                      4        1.469857
+35   NaN                                      5        2.034112
+36   NaN                                      6        2.416634
+37   NaN                                      7        2.702806
+38   NaN                                      8        2.768149
+39   NaN                                      9        2.467373
+40   NaN                                     10        2.063112
+41   NaN                                     11        1.963428
+42   NaN                                     12        2.188915
+43  2015                                      1        2.700751
+44   NaN                                      2        3.229598
+... últimas linhas:
+       0  1         2
+178  NaN  4  2.400988
+179  NaN  5  2.025395
+180  NaN  6  1.721421
+181  NaN  7  1.721564
+182  NaN  8   2.18572
+183  NaN  9  2.431292
+=== folha 'MetaInformação' (26, 2)
+                              0                                      1
+0                    Designação  Indicador do Consumo Privado para ...
+1                           NaN                                    NaN
+2                 Periodicidade                                 Mensal
+3                           NaN                                    NaN
+4                         Fonte  Serviço Regional de Estatística do...
+5                           NaN                                    NaN
+6   Primeiro período disponível                          abril de 2012
+7                           NaN                                    NaN
+8     Último período disponível                       setembro de 2026
+9                           NaN                                    NaN
+10                    Dimensões                                    NaN
+11                   Dimensão 1  Período de referência dos dados (Ano)
+12                   Dimensão 2  Período de referência dos dados (Mês)
+13                          NaN                                    NaN
+14                    Conceitos                                    NaN
+15                   ICP-Açores  O Indicador do Consumo Privado par...
+16                          NaN                                    NaN
+17                    Definição                                    NaN
+18                          NaN                                    NaN
+19                      Fórmula                                    NaN
+20                          NaN                                    NaN
+21  Unidade de Medida (símbolo)                                      %
+22                          NaN                                    NaN
+23               Potência de 10                                    NaN
+24                          NaN                                    NaN
+25   Data da última atualização                    2026-11-13 00:00:00
+=== folha 'Sinais Convencionais' (27, 2)
+                                        0                                      1
+0   Sinais convencionais por ausência ...                                    NaN
+1                                       …                      Dado confidencial
+2                                       -             Dado nulo ou não aplicável
+3                                       x                    Dado não disponível
+4                                       o  Dado inferior a metade do módulo d...
+5                                       ∞                               Infinito
+6   Sinais convencionais adicionais ao...                                    NaN
+7                                      //                        Dado preliminar
+8                                       &                        Dado provisório
+9                                       »                          Dado previsto
+10                                      *                       Dado rectificado
+11                                      §  Desvio do padrão de qualidade/Coef...
+12                                      “                             Estimativa
+13                                     “E            Dado estimado pelo Eurostat
+14                                      ┴        Quebra de série/comparabilidade
+15                                      i               Mais informação em anexo
+16          Sinais convencionais diversos                                    NaN
+17                                      µ                                  Média
+18                                      =                                  Igual
+19                                      >                              Maior que
+20                                      ≥                         Maior ou igual
+21                                      <                              Menor que
+22                                      ≤                         Menor ou igual
+23                                      %                            Percentagem
+24                                      ‰                             Permilagem
+25                                      ∑                                Soma de
+26                                      ≠                              Diferente

@@ -1,0 +1,113 @@
+# https://srea.azores.gov.pt/wp-content/uploads/2026/11/3_Serie-longa-IAE_setembro2026_NOVO_Revisto.xlsx (2026-11-11 12:57)
+=== folha 'IAE' (377, 3)
+       0                                      1                       2
+0    NaN                                    NaN                     NaN
+1    NaN                                    NaN                     NaN
+2    NaN                                    NaN                     NaN
+3    NaN                                    NaN                     NaN
+4    NaN  Indicador de Atividade Económica (...                     NaN
+5    NaN                                    NaN                     NaN
+6    NaN                                    NaN  Unidade: vcs/vh/mm3m/%
+7   Anos                                  Meses              IAE-Açores
+8   1996                                    jan                       -
+9    NaN                                    fev                       -
+10   NaN                                    mar                3.539873
+11   NaN                                    abr                2.915633
+12   NaN                                    mai                2.109929
+13   NaN                                    jun                 1.98231
+14   NaN                                    jul                2.598718
+15   NaN                                    ago                3.006165
+16   NaN                                    set                 3.01021
+17   NaN                                    out                3.168501
+18   NaN                                    nov                2.605655
+19   NaN                                    dez                2.334702
+20  1997                                    jan                1.889634
+21   NaN                                    fev                2.030471
+22   NaN                                    mar                2.508511
+23   NaN                                    abr                2.941045
+24   NaN                                    mai                3.401859
+25   NaN                                    jun                3.044008
+26   NaN                                    jul                2.732035
+27   NaN                                    ago                 2.34196
+28   NaN                                    set                2.560346
+29   NaN                                    out                2.748406
+30   NaN                                    nov                3.344246
+31   NaN                                    dez                3.495379
+32  1998                                    jan                3.821048
+33   NaN                                    fev                3.742971
+34   NaN                                    mar                3.433143
+35   NaN                                    abr                3.666632
+36   NaN                                    mai                4.114157
+37   NaN                                    jun                4.905908
+38   NaN                                    jul                 4.16157
+39   NaN                                    ago                3.471812
+40   NaN                                    set                2.824006
+41   NaN                                    out                3.140022
+42   NaN                                    nov                3.562243
+43   NaN                                    dez                 3.96485
+44  1999                                    jan                 4.26726
+... últimas linhas:
+       0    1         2
+371  NaN  abr  0.645208
+372  NaN  mai  0.510562
+373  NaN  jun  0.266673
+374  NaN  jul  0.454387
+375  NaN  ago       0.8
+376  NaN  set         1
+=== folha 'MetaInformação' (26, 2)
+                              0                                      1
+0                    Designação  Indicador de Atividade Económica (...
+1                           NaN                                    NaN
+2                 Periodicidade                                 Mensal
+3                           NaN                                    NaN
+4                         Fonte  Serviço Regional de Estatística do...
+5                           NaN                                    NaN
+6   Primeiro período disponível                          março de 1996
+7                           NaN                                    NaN
+8     Último período disponível                       setembro de 2026
+9                           NaN                                    NaN
+10                    Dimensões                                    NaN
+11                   Dimensão 1  Período de referência dos dados (Ano)
+12                   Dimensão 2  Período de referência dos dados (Mês)
+13                          NaN                                    NaN
+14                    Conceitos                                    NaN
+15                   ICP-Açores  O Indicador de Atividade Económica...
+16                          NaN                                    NaN
+17                    Definição                                    NaN
+18                          NaN                                    NaN
+19                      Fórmula                                    NaN
+20                          NaN                                    NaN
+21  Unidade de Medida (símbolo)                                      %
+22                          NaN                                    NaN
+23               Potência de 10                                    NaN
+24                          NaN                                    NaN
+25   Data da última atualização                    2026-11-13 00:00:00
+=== folha 'Sinais Convencionais' (27, 2)
+                                        0                                      1
+0   Sinais convencionais por ausência ...                                    NaN
+1                                       …                      Dado confidencial
+2                                       -             Dado nulo ou não aplicável
+3                                       x                    Dado não disponível
+4                                       o  Dado inferior a metade do módulo d...
+5                                       ∞                               Infinito
+6   Sinais convencionais adicionais ao...                                    NaN
+7                                      //                        Dado preliminar
+8                                       &                        Dado provisório
+9                                       »                          Dado previsto
+10                                      *                       Dado rectificado
+11                                      §  Desvio do padrão de qualidade/Coef...
+12                                      “                             Estimativa
+13                                     “E            Dado estimado pelo Eurostat
+14                                      ┴        Quebra de série/comparabilidade
+15                                      i               Mais informação em anexo
+16          Sinais convencionais diversos                                    NaN
+17                                      µ                                  Média
+18                                      =                                  Igual
+19                                      >                              Maior que
+20                                      ≥                         Maior ou igual
+21                                      <                              Menor que
+22                                      ≤                         Menor ou igual
+23                                      %                            Percentagem
+24                                      ‰                             Permilagem
+25                                      ∑                                Soma de
+26                                      ≠                              Diferente

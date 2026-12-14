@@ -1,0 +1,517 @@
+# https://srea.azores.gov.pt/wp-content/uploads/2026/12/Indice-de-Precos-no-Consumidor-IPC-Base-2025-%e2%80%93-Quadros-da-Publicacao.xlsx (2026-12-11 14:21)
+=== folha 'Índice' (20, 1)
+                                        0
+0                                     NaN
+1                                     NaN
+2                                     NaN
+3                                     NaN
+4             Região Autónoma dos Açores 
+5   Índice de Preços no Consumidor (IP...
+6                           Base 100=2025
+7                                     NaN
+8                        novembro de 2026
+9   Q1- Índice de preços no consumidor...
+10  Q2- Índice de preços no consumidor...
+11  Q3- Índice de preços no consumidor...
+12  Q4- Índice de preços no consumidor...
+13  Q5- Índice de preços no consumidor...
+14                                    NaN
+15  Q6- Índice de preços no consumidor...
+16  Q7- Índice de preços no consumidor...
+17  Q8- Índice de preços no consumidor...
+18  Q9- Índice de preços no consumidor...
+19  Q10- Estrutura de ponderação do IP...
+=== folha 'Q1' (89, 15)
+                                       0     1        2                           3        4        5        6        7        8        9        10       11       12       13                  14
+0          Índice de Preços no Consumidor   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+1                                     NaN   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+2                           Base 100=2025   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+3                                     NaN   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+4                                     NaN   NaN      NaN  REGIÃO AUTÓNOMA DOS AÇORES      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+5                                     NaN   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+6                                     NaN   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+7                     Classes ECOICOP (1)  Anos    Meses                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN  (voltar ao índice)
+8                                     NaN   NaN      jan                         fev      mar      abr      mai      jun      jul      ago      set      out      nov      dez                 NaN
+9                                     NaN   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+10  Produtos alimentares e bebidas não...  2025   98.945                      98.681   99.633   99.435   99.332  100.303   99.585  100.673  100.628  100.779  101.901  100.106                 NaN
+11                                    NaN  2026  101.873                     104.208  103.054  102.778  103.022  102.425  101.981  102.134  101.329  101.366  101.802      NaN                 NaN
+12                                    NaN   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+13        Bebidas alcoólicas e tabaco      2025  102.357                     100.311   99.245   98.992   99.005    98.95  100.017   99.838  100.507  100.223  100.281  100.274                 NaN
+14                                    NaN  2026  101.081                      99.269  100.196   99.981  100.447  100.876  100.839  101.641  101.168  100.955   101.21      NaN                 NaN
+15                                    NaN   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+16                Vestuário e calçado      2025   89.864                      85.709  103.564  103.738  106.186  105.395   93.854   85.616  105.305  106.758  107.171  106.841                 NaN
+17                                    NaN  2026   91.642                      84.577  103.456  105.113  105.837  104.733   89.816   84.928  101.559  102.197  104.962      NaN                 NaN
+18                                    NaN   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+19  Habitação, água, eletricidade, gás...  2025  100.107                     100.803  100.997  100.832   99.666   99.048   98.927   99.591    99.44   99.948  100.416  100.226                 NaN
+20                                    NaN  2026  100.794                     101.052  101.269  102.402  104.942   103.31  102.481  101.837  102.422  104.032  106.914      NaN                 NaN
+21                                    NaN   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+22  Acess. para o lar, equip. doméstic...  2025  100.956                     100.541  100.095  100.047   100.14  100.212  100.066   99.944   99.433   99.594    99.55   99.423                 NaN
+23                                    NaN  2026  100.038                     100.221  100.198  100.549  100.422   100.98  100.481  100.625   100.64  100.842  100.319      NaN                 NaN
+24                                    NaN   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+25                                  Saúde  2025   97.724                      97.942  100.398  100.173  100.201  100.196  100.389  100.431  100.619  100.617   100.64  100.671                 NaN
+26                                    NaN  2026  101.043                     101.161  101.466  102.102  102.101  102.326  102.322  102.822   102.71   102.69  102.688      NaN                 NaN
+27                                    NaN   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+28                            Transportes  2025   98.673                      98.737   98.917  100.921    99.44   99.665  100.134  101.201   99.924   100.73   99.821  101.839                 NaN
+29                                    NaN  2026  101.077                     100.849  101.533  103.192  105.966  106.252  105.937  106.344  106.018  106.595  105.587      NaN                 NaN
+30                                    NaN   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+31               Informação e comunicação  2025   101.23                     101.021  101.328  100.137  100.509  100.424  100.583  100.775   99.686    98.12   97.938    98.25                 NaN
+32                                    NaN  2026   98.847                      99.001   98.955   98.564   98.285   97.669   96.989   96.776   96.906    97.82   97.745      NaN                 NaN
+33                                    NaN   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+34   Lazer, recreação, desporto e cultura  2025  100.418                     100.858   98.299   99.297   99.654  100.521  100.214  100.753  101.179   99.193   99.738   99.875                 NaN
+35                                    NaN  2026   99.171                     101.086   99.029  100.381  101.536  101.811  102.807  103.679  101.632  103.256  100.748      NaN                 NaN
+36                                    NaN   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+37                   Serviços de educação  2025   98.984                      99.135   99.135   99.135   99.135   99.135   99.135   99.135   99.135  102.646  102.646  102.646                 NaN
+38                                    NaN  2026  102.646                     102.646  102.646  102.646  102.646  102.646  102.646  102.646  103.053  104.921  104.921      NaN                 NaN
+39                                    NaN   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+40  Restaurantes e serviços de alojamento  2025   93.238                      93.135   94.457   98.373  101.485  104.194  104.729  106.193  105.839   101.81   98.313   98.235                 NaN
+41                                    NaN  2026   98.731                      99.393  101.279  104.857  109.398   115.01  115.797  117.764    112.9  107.631  103.383      NaN                 NaN
+42                                    NaN   NaN      NaN                         NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN                 NaN
+43      Serviços financeiros e de seguros  2025   99.332                      99.587   99.866   99.811   99.544  100.337  100.143  100.234  100.509   100.48   99.766  100.392                 NaN
+44                                    NaN  2026  100.358                     100.796   100.93  101.486   101.36  101.543   101.75  102.113  102.171  102.373  101.415      NaN                 NaN
+... últimas linhas:
+                                       0     1        2        3        4        5        6        7        8        9        10       11       12       13   14
+83                               Serviços  2025   97.358   97.312    97.94  100.207   99.877  100.903  101.386  102.341  101.417  101.079   99.268  100.911  NaN
+84                                    NaN  2026  100.412  100.617  101.388  102.889  103.825  106.129  106.559  107.556  105.284  104.395  102.539      NaN  NaN
+85                                          NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN  NaN
+86                                    NaN   NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN  NaN
+87  Fonte: INE, Índice de Preços no Co...   NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN  NaN
+88  (1)  Classificação Europeia do Con...   NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN  NaN
+=== folha 'Q2' (199, 26)
+                                       0        1        2        3        4        5        6        7        8        9        10       11       12       13       14       15
+0          Índice de Preços no Consumidor      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN
+1                                     NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN
+2                           Base 100=2025      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN
+3                                     NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN
+4              REGIÃO AUTÓNOMA DOS AÇORES      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN
+5                                     NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN
+6                                     NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN
+7   Classes, Grupos e Subgrupos ECOICO...     2025      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN     2026      NaN      NaN
+8                                     NaN      jan      fev      mar      abr      mai      jun      jul      ago      set      out      nov      dez      jan      fev      mar
+9                                     NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN
+10  Produtos alimentares e bebidas não...   98.945   98.681   99.633   99.435   99.332  100.303   99.585  100.673  100.628  100.779  101.901  100.106  101.873  104.208  103.054
+11                Produtos alimentares      98.879   98.468   99.536   99.355   99.243  100.358   99.567  100.742  100.751   100.92  101.991   100.19  101.866  104.494  103.241
+12    Cereais e produtos à base de cer...   96.545   97.225  100.352  100.226   99.973  100.468  100.975  100.762  100.417  101.061   100.51  101.487  101.882  103.634  105.234
+13   Animais vivos e carne e outras pa...   97.619   98.099   99.253   99.557  100.109   99.574   98.725  100.815  100.605  101.921  101.886  101.839  103.207  103.777  104.026
+14                      Peixe e marisco    107.144  100.411   98.151   96.973   95.367   97.642   94.355    98.61  100.294  101.505  109.778   99.772  109.799  129.911  110.689
+15    Leite, outros produtos lácteos e...   99.602   98.224   99.554   99.897   98.502  100.127   99.564  100.543  100.571   100.83  101.304  101.282  101.498  101.734  100.538
+16                      Matérias gordas    113.221   112.27  105.396  104.742  100.244   97.878   93.084   95.827   94.729    94.67    94.18    93.76    93.92   96.264   96.963
+17         Fruta e frutos de casca rija     91.575   91.408   93.601   95.295   98.364   104.05  104.695  109.144  106.238  103.647  103.958   98.028   98.109   95.159   97.608
+18    Produtos hortícolas, tubérculos ...   96.077   98.749   99.829   98.228    99.27  101.717  100.873    99.44  101.205  101.008  103.548  100.056  102.453  105.131  105.617
+19    Açúcar, produtos de confeitaria ...   99.526    99.63  101.494   100.19  101.372  101.649  101.517   99.715  100.033   98.316    99.76   96.799   98.653   99.382   98.207
+20    Pratos preparados e outros produ...   99.228   98.597  100.038  100.334   99.791  100.407   98.748  100.099   101.09  100.696  100.086  100.886  100.411   99.438   99.603
+21              Bebidas não alcoólicas      99.952   101.93  101.123  100.654  100.698   99.462   99.846   99.608   98.737   98.629  100.537   98.825  101.966   99.907  100.225
+22    Sumos de fruta e de produtos hor...   98.178  101.806  100.062   99.598   97.536   96.915   94.765  103.395  101.576  100.993  102.229  102.947  102.947   99.472  102.525
+23            Café e sucedâneos do café    100.243  101.543  102.749   99.776  100.465   99.457   99.303   99.138   97.565   97.424  102.025  100.312   98.545    97.71  106.362
+24    Chá, mate e outros produtos deri...  102.119  103.501  103.724   98.219  103.117   101.46   97.312   100.43   99.012   93.769    98.27   99.068  103.007   97.132   86.975
+25              Bebidas à base de cacau     84.481   88.169  101.622   113.13   99.802   99.727   114.12  109.072   99.091   96.518   100.92   93.348  103.343   99.744  102.219
+26                                 Água    100.589   98.589  101.046  100.446  100.366   101.69   101.06   100.43  100.083  100.436   98.486    96.78   97.184  100.876  100.378
+27                        Refrigerantes    102.619  106.016   99.681   99.466  101.254   98.588   98.407   96.571    98.15   99.732  100.567    98.95  105.702  101.612   98.981
+28                                    NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN
+29            Bebidas alcoólicas e tabaco  102.357  100.311   99.245   98.992   99.005    98.95  100.017   99.838  100.507  100.223  100.281  100.274  101.081   99.269  100.196
+30                  Bebidas alcoólicas     111.253  102.558   98.007   96.918   96.762   96.506  100.965  100.205  100.242   98.714   98.951    98.92  101.787   94.543   96.614
+31       Bebidas espirituosas e licores    101.076  100.333  103.328  103.504  103.261  101.185  102.004   99.341   96.298   97.829   96.009   95.833   98.448   99.607   99.526
+32                               Vinhos     114.22  104.439   97.006   94.916   95.116   95.264  101.512  100.887  101.676   99.113   96.464   99.389  103.017   92.541   95.352
+33                              Cerveja    107.956   97.914    97.98   99.313   98.078   97.632   98.596   98.557   98.059   97.977  108.646   99.293    99.31   99.337   99.894
+34                              Tabaco       99.62    99.62   99.626    99.63   99.696   99.702   99.725   99.725  100.589  100.687   100.69   100.69  100.798  100.831  101.369
+35                               Tabaco      99.62    99.62   99.626    99.63   99.696   99.702   99.725   99.725  100.589  100.687   100.69   100.69  100.798  100.831  101.369
+36                                    NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN
+37                    Vestuário e calçado   89.864   85.709  103.564  103.738  106.186  105.395   93.854   85.616  105.305  106.758  107.171  106.841   91.642   84.577  103.456
+38                           Vestuário      88.084   83.181  104.672  104.178  107.028  105.923   93.058   83.131  106.163  108.079  108.302    108.2   91.802   84.669   104.48
+39             Materiais para vestuário        100      100      100      100      100      100      100      100      100      100      100      100      100      100      100
+40                   Peças de vestuário     87.857   82.813  104.794  104.274  107.185  106.077   92.905   82.707  106.285  108.251  108.481  108.372   91.602   84.301  104.535
+41    Outros artigos e acessórios de v...   91.131   93.041  100.446  101.629  103.411  100.686   95.902   95.488  104.364  104.775  104.709  104.419   95.698   92.098    100.6
+42    Limpeza, reparação, confeção e a...   98.794    97.53  100.302  100.302  100.302  100.302  100.302  100.302  100.302  100.302  100.302  100.955  104.486  106.544  106.691
+43                             Calçado       95.23   93.328  100.225  102.411  103.647  103.801   96.251   93.105   102.72  102.775  103.763  102.745   91.336   84.468  100.421
+44      Sapatos e outro tipo de calçado     95.216   93.305  100.225  102.422  103.664  103.817   96.231    93.07   102.73  102.786  103.778  102.756   91.262   84.358  100.397
+... últimas linhas:
+                                        0       1      2        3        4        5        6        7        8        9        10       11       12       13       14       15
+193                     Outros serviços     98.703  98.76  100.007  100.007  100.007  100.007  100.007  100.007  100.007  100.831  100.831  100.831  100.831  100.831  101.598
+194                      Outros serviços    98.703  98.76  100.007  100.007  100.007  100.007  100.007  100.007  100.007  100.831  100.831  100.831  100.831  100.831  101.598
+195                                    NaN     NaN    NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN
+196                                    NaN     NaN    NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN
+197  Fonte: INE, Índice de Preços no Co...     NaN    NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN
+198  (1)  Classificação Europeia do Con...     NaN    NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN
+=== folha 'Q3' (89, 15)
+                                       0     1                           2     3     4     5     6     7     8     9     10    11    12    13                  14
+0   Índice de Preços no Consumidor - V...   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+1                                     NaN   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+2                           Base 100=2025   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+3                                     NaN   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+4                                     NaN   NaN  REGIÃO AUTÓNOMA DOS AÇORES   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+5   Variação média dos últimos 12 mese...   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+6                                     NaN   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+7                     Classes ECOICOP (1)  Anos                       Meses   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  (voltar ao índice)
+8                                     NaN   NaN                         jan   fev   mar   abr   mai   jun   jul   ago   set   out   nov   dez                 NaN
+9                                     NaN   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+10  Produtos alimentares e bebidas não...  2025                        2.99  2.72  2.79  2.69  2.59  2.54  2.47  2.46  2.45  2.33  2.31   2.3                 NaN
+11                                    NaN  2026                         2.4  2.79  2.89  3.06  3.16  3.12  3.13  2.98  2.81  2.71  2.41   NaN                 NaN
+12                                    NaN   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+13        Bebidas alcoólicas e tabaco      2025                        3.89  4.39   4.3  4.01  3.82  3.52  3.06  2.47  1.91  1.29  0.83  0.45                 NaN
+14                                    NaN  2026                       -0.06 -0.56 -0.57  -0.5 -0.37 -0.22 -0.12  0.17  0.33  0.51  0.65   NaN                 NaN
+15                                    NaN   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+16                Vestuário e calçado      2025                       -3.37 -2.89 -2.71  -2.8 -2.69 -2.33 -2.06 -2.24 -2.05 -1.94 -1.74  -1.5                 NaN
+17                                    NaN  2026                          -1 -1.14 -1.03 -0.55 -0.37 -0.33 -0.44 -0.29 -0.69    -1 -1.14   NaN                 NaN
+18                                    NaN   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+19  Habitação, água, eletricidade, gás...  2025                        2.48  3.06  3.63  4.05  4.35  4.49  4.56  4.68  4.77  4.89  5.06  5.18                 NaN
+20                                    NaN  2026                        4.67  4.09  3.52   3.1  3.12  3.16  3.15  2.98   2.9  2.88  3.02   NaN                 NaN
+21                                    NaN   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+22  Acess. para o lar, equip. doméstic...  2025                       -0.54 -0.54 -0.43 -0.29 -0.13  0.04  0.17  0.24  0.25  0.25   0.2  0.13                 NaN
+23                                    NaN  2026                        0.03  0.01  0.03     0 -0.04 -0.04 -0.05 -0.02  0.12  0.24  0.35   NaN                 NaN
+24                                    NaN   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+25                                  Saúde  2025                        4.03  4.02  4.14  4.21  4.25  4.24  4.25  4.26  4.24  4.18  4.17  4.14                 NaN
+26                                    NaN  2026                         4.1  4.08  3.74   3.5  3.29  3.13  2.93  2.78  2.61  2.47  2.32   NaN                 NaN
+27                                    NaN   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+28                            Transportes  2025                        1.19  1.31  1.17  1.45  1.51  1.75  1.81  1.86  1.91   2.2  2.69  2.58                 NaN
+29                                    NaN  2026                        2.56  2.44  2.52  2.38  2.74  3.05  3.42  3.74   4.1  4.29  4.37   NaN                 NaN
+30                                    NaN   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+31               Informação e comunicação  2025                        2.73  2.56  2.33  1.91  1.38  1.01  0.62  0.29 -0.16 -0.79 -1.41 -2.04                 NaN
+32                                    NaN  2026                       -2.51 -2.59 -2.66 -2.55 -2.48 -2.53 -2.68  -2.9 -2.92 -2.62 -2.31   NaN                 NaN
+33                                    NaN   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+34   Lazer, recreação, desporto e cultura  2025                        2.16  2.05  1.81  1.77  1.52  1.58  1.84  1.59  1.16  0.69  0.51  0.37                 NaN
+35                                    NaN  2026                       -0.09  -0.3 -0.21 -0.14  0.06  0.08  0.18  0.49  0.64  1.13  1.22   NaN                 NaN
+36                                    NaN   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+37                   Serviços de educação  2025                        0.66  0.69  0.85  1.01  1.17  1.39   1.6  1.81  1.96  2.31  2.65  2.94                 NaN
+38                                    NaN  2026                         3.1  3.24  3.31  3.38  3.45  3.52  3.59  3.66  3.81  3.62  3.43   NaN                 NaN
+39                                    NaN   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+40  Restaurantes e serviços de alojamento  2025                        4.69  4.73  4.91  5.46  5.99  6.14   6.3  6.52   6.7   7.1  7.27  7.37                 NaN
+41                                    NaN  2026                         7.3  7.36  7.39  7.22  7.07  7.35   7.7  8.11  8.07  7.84  7.64   NaN                 NaN
+42                                    NaN   NaN                         NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+43      Serviços financeiros e de seguros  2025                        2.18  2.26   2.3  2.37  2.33  2.42   2.5   2.5  2.52  2.53  2.45  2.44                 NaN
+44                                    NaN  2026                        2.32   2.2  2.05  1.95  1.93  1.78  1.68  1.64  1.56  1.52  1.54   NaN                 NaN
+... últimas linhas:
+                                       0     1     2     3     4     5     6     7     8     9    10    11    12    13   14
+83                               Serviços  2025   3.7  3.67  3.56  3.74  3.79  3.88  3.94  3.99  3.9  3.88  3.84  3.68  NaN
+84                                    NaN  2026  3.59  3.58  3.63  3.45  3.46  3.56   3.7  3.84  3.9  3.83   3.8   NaN  NaN
+85                                          NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  NaN   NaN   NaN   NaN  NaN
+86                                    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  NaN   NaN   NaN   NaN  NaN
+87  Fonte: INE, Índice de Preços no Co...   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  NaN   NaN   NaN   NaN  NaN
+88  (1)  Classificação Europeia do Con...   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  NaN   NaN   NaN   NaN  NaN
+=== folha 'Q4' (93, 15)
+                                       0     1      2     3     4     5     6     7     8     9     10    11    12    13                  14
+0   Índice de Preços no Consumidor - V...   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+1                                     NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+2                           Base 100=2025   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+3                                     NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+4              REGIÃO AUTÓNOMA DOS AÇORES   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+5                                     NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+6                                     NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+7                                     NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+8   Variação mês n do ano N / mês n do...   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+9                                     NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+10                                    NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+11                    Classes ECOICOP (1)  Anos  Meses   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  (voltar ao índice)
+12                                    NaN   NaN    jan   fev   mar   abr   mai   jun   jul   ago   set   out   nov   dez                 NaN
+13                                    NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+14  Produtos alimentares e bebidas não...  2025   1.72  0.98  2.27  1.26  2.53  2.61  2.22  3.22   2.7  1.81  3.43  2.84                 NaN
+15                                    NaN  2026   2.96   5.6  3.43  3.36  3.71  2.12  2.41  1.45   0.7  0.58  -0.1   NaN                 NaN
+16                                    NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+17        Bebidas alcoólicas e tabaco      2025   4.89  5.25  1.12   0.2 -0.23  0.11 -0.38 -1.58 -1.32 -1.33 -0.81  -0.1                 NaN
+18                                    NaN  2026  -1.25 -1.04  0.96     1  1.46  1.95  0.82  1.81  0.66  0.73  0.93   NaN                 NaN
+19                                    NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+20                Vestuário e calçado      2025  -4.58  0.73 -1.41 -4.15 -2.31 -1.11  -2.8 -2.91  1.06 -0.83 -0.45  0.62                 NaN
+21                                    NaN  2026   1.98 -1.32  -0.1  1.33 -0.33 -0.63  -4.3  -0.8 -3.56 -4.27 -2.06   NaN                 NaN
+22                                    NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+23  Habitação, água, eletricidade, gás...  2025    6.6  7.08  7.04  6.57  5.19  3.87  3.72  4.33  3.97  4.41  4.88  4.59                 NaN
+24                                    NaN  2026   0.69  0.25  0.27  1.56  5.29   4.3  3.59  2.26     3  4.09  6.47   NaN                 NaN
+25                                    NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+26  Acess. para o lar, equip. doméstic...  2025   0.26     0 -0.11  0.86  0.75  0.74  0.51  0.35 -0.44 -0.23 -0.49 -0.58                 NaN
+27                                    NaN  2026  -0.91 -0.32   0.1   0.5  0.28  0.77  0.41  0.68  1.21  1.25  0.77   NaN                 NaN
+28                                    NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+29                                  Saúde  2025   3.82  3.47  5.09  4.71  4.48  4.02  4.28  4.26  4.05  3.86  3.85  3.75                 NaN
+30                                    NaN  2026    3.4  3.29  1.06  1.93   1.9  2.13  1.93  2.38  2.08  2.06  2.03   NaN                 NaN
+31                                    NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+32                            Transportes  2025   2.68  3.54  1.72  3.91   2.3   2.9  1.43  1.24  1.77  3.53  4.85  1.23                 NaN
+33                                    NaN  2026   2.44  2.14  2.64  2.25  6.56  6.61   5.8  5.08   6.1  5.82  5.78   NaN                 NaN
+34                                    NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+35               Informação e comunicação  2025   3.51 -1.07 -1.46 -2.96 -2.98 -2.19  -1.8 -1.24 -2.61 -3.94 -3.92 -3.57                 NaN
+36                                    NaN  2026  -2.35    -2 -2.34 -1.57 -2.21 -2.74 -3.57 -3.97 -2.79 -0.31  -0.2   NaN                 NaN
+37                                    NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+38   Lazer, recreação, desporto e cultura  2025   4.39  2.85 -0.32  0.15 -0.45  1.08  1.36 -0.75 -1.35  -1.8 -0.11 -0.33                 NaN
+39                                    NaN  2026  -1.24  0.23  0.74  1.09  1.89  1.28  2.59   2.9  0.45   4.1  1.01   NaN                 NaN
+40                                    NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+41                   Serviços de educação  2025   1.71  1.87  2.69  2.69  2.69  2.69  2.69  2.69  2.13  4.44  4.44  4.44                 NaN
+42                                    NaN  2026    3.7  3.54  3.54  3.54  3.54  3.54  3.54  3.54  3.95  2.22  2.22   NaN                 NaN
+43                                    NaN   NaN    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+44  Restaurantes e serviços de alojamento  2025    6.7  5.93  6.78  8.65  9.74  7.32  6.64   6.2  7.09   8.4  7.65  7.36                 NaN
+... últimas linhas:
+                                       0     1     2     3     4     5     6     7     8     9     10    11    12    13   14
+87                               Serviços  2025  4.27  3.46  2.94   4.8  3.88     4  3.55  3.43  3.12  4.11  3.62  3.03  NaN
+88                                    NaN  2026  3.14   3.4  3.52  2.68  3.95  5.18   5.1   5.1  3.81  3.28   3.3   NaN  NaN
+89                                          NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  NaN
+90                                    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  NaN
+91  Fonte: INE, Índice de Preços no Co...   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  NaN
+92  (1)  Classificação Europeia do Con...   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  NaN
+=== folha 'Q5' (93, 15)
+                                       0     1      2     3      4     5     6     7      8     9      10    11    12    13                  14
+0   Índice de Preços no Consumidor - v...   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+1                                     NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+2                           Base 100=2025   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+3                                     NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+4              REGIÃO AUTÓNOMA DOS AÇORES   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+5                                     NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+6                                     NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+7                                     NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+8          Variação mês n / mês (n-1) - %   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+9                                     NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+10                                    NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+11                    Classes ECOICOP (1)  Anos  Meses   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN  (voltar ao índice)
+12                                    NaN   NaN    jan   fev    mar   abr   mai   jun    jul   ago    set   out   nov   dez                 NaN
+13                                    NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+14  Produtos alimentares e bebidas não...  2025   1.65 -0.27   0.96  -0.2  -0.1  0.98  -0.72  1.09  -0.04  0.15  1.11 -1.76                 NaN
+15                                    NaN  2026   1.77  2.29  -1.11 -0.27  0.24 -0.58  -0.43  0.15  -0.79  0.04  0.43   NaN                 NaN
+16                                    NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+17        Bebidas alcoólicas e tabaco      2025   1.97    -2  -1.06 -0.25  0.01 -0.06   1.08 -0.18   0.67 -0.28  0.06 -0.01                 NaN
+18                                    NaN  2026    0.8 -1.79   0.93 -0.21  0.47  0.43  -0.04   0.8  -0.47 -0.21  0.25   NaN                 NaN
+19                                    NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+20                Vestuário e calçado      2025 -15.37 -4.62  20.83  0.17  2.36 -0.74 -10.95 -8.78     23  1.38  0.39 -0.31                 NaN
+21                                    NaN  2026 -14.23 -7.71  22.32   1.6  0.69 -1.04 -14.24 -5.44  19.58  0.63  2.71   NaN                 NaN
+22                                    NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+23  Habitação, água, eletricidade, gás...  2025   4.47   0.7   0.19 -0.16 -1.16 -0.62  -0.12  0.67  -0.15  0.51  0.47 -0.19                 NaN
+24                                    NaN  2026   0.57  0.26   0.21  1.12  2.48 -1.56   -0.8 -0.63   0.57  1.57  2.77   NaN                 NaN
+25                                    NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+26  Acess. para o lar, equip. doméstic...  2025   0.95 -0.41  -0.44 -0.05  0.09  0.07  -0.15 -0.12  -0.51  0.16 -0.04 -0.13                 NaN
+27                                    NaN  2026   0.62  0.18  -0.02  0.35 -0.13  0.56  -0.49  0.14   0.01   0.2 -0.52   NaN                 NaN
+28                                    NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+29                                  Saúde  2025   0.71  0.22   2.51 -0.22  0.03     0   0.19  0.04   0.19     0  0.02  0.03                 NaN
+30                                    NaN  2026   0.37  0.12    0.3  0.63     0  0.22      0  0.49  -0.11 -0.02     0   NaN                 NaN
+31                                    NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+32                            Transportes  2025  -1.92  0.06   0.18  2.03 -1.47  0.23   0.47  1.07  -1.26  0.81  -0.9  2.02                 NaN
+33                                    NaN  2026  -0.75 -0.23   0.68  1.63  2.69  0.27   -0.3  0.38  -0.31  0.54 -0.95   NaN                 NaN
+34                                    NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+35               Informação e comunicação  2025  -0.65 -0.21    0.3 -1.18  0.37 -0.08   0.16  0.19  -1.08 -1.57 -0.19  0.32                 NaN
+36                                    NaN  2026   0.61  0.16  -0.05  -0.4 -0.28 -0.63   -0.7 -0.22   0.13  0.94 -0.08   NaN                 NaN
+37                                    NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+38   Lazer, recreação, desporto e cultura  2025   0.21  0.44  -2.54  1.02  0.36  0.87  -0.31  0.54   0.42 -1.96  0.55  0.14                 NaN
+39                                    NaN  2026   -0.7  1.93  -2.03  1.37  1.15  0.27   0.98  0.85  -1.97   1.6 -2.43   NaN                 NaN
+40                                    NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+41                   Serviços de educação  2025   0.71  0.15      0     0     0     0      0     0      0  3.54     0     0                 NaN
+42                                    NaN  2026      0     0      0     0     0     0      0     0    0.4  1.81     0   NaN                 NaN
+43                                    NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN    NaN   NaN    NaN   NaN   NaN   NaN                 NaN
+44  Restaurantes e serviços de alojamento  2025    1.9 -0.11   1.42  4.15  3.16  2.67   0.51   1.4  -0.33 -3.81 -3.43 -0.08                 NaN
+... últimas linhas:
+                                       0     1     2     3     4     5     6     7     8     9     10    11    12    13   14
+87                               Serviços  2025  -0.6 -0.05  0.64  2.32 -0.33  1.03  0.48  0.94  -0.9 -0.33 -1.79  1.66  NaN
+88                                    NaN  2026 -0.49   0.2  0.77  1.48  0.91  2.22  0.41  0.94 -2.11 -0.84 -1.78   NaN  NaN
+89                                          NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  NaN
+90                                    NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  NaN
+91  Fonte: INE, Índice de Preços no Co...   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  NaN
+92  (1)  Classificação Europeia do Con...   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  NaN
+=== folha 'Q6' (44, 12)
+                                       0         1        2        3                     4              5                     6         7        8                 9                 10                  11
+0          Índice de Preços no Consumidor       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+1                                     NaN       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+2                           Base 100=2025       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+3                                     NaN       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+4                         REGIÕES NUTS-II       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+5                                     NaN       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+6                                     NaN       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+7                                     NaN       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+8                        novembro de 2026       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                    
+9                     Classes ECOICOP (1)  Nacional    Norte   Centro  Oeste e Vale do Tejo  Grande Lisboa  Península de Setúbal  Alentejo  Algarve  R. A. dos Açores  R. A. da Madeira  (voltar ao índice)
+10                                    NaN       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+11  Produtos alimentares e bebidas não...   103.964  104.004  104.647               104.405        103.611               104.085   104.033  103.106           101.802           103.605                 NaN
+12        Bebidas alcoólicas e tabaco       103.574  104.298  103.659               103.842         103.04               103.054   104.062  101.123            101.21           104.196                 NaN
+13                Vestuário e calçado        103.02  101.972  103.504               103.361        103.898               102.246   103.095  104.063           104.962           102.855                 NaN
+14  Habitação, água, eletricidade, gás...   105.321  104.987  105.818               105.453        105.372               105.242   105.497  104.818           106.914            106.98                 NaN
+15  Acess. para o lar, equip. doméstic...   102.304  102.188   102.01               102.914         103.56                99.997   102.603  101.211           100.319           101.324                 NaN
+16                                  Saúde    103.63  103.446  103.757               102.453        103.736                104.19   103.629  104.811           102.688           104.277                 NaN
+17                            Transportes   106.724  107.875  109.896               105.142        104.641               104.602   105.503  105.182           105.587           112.026                 NaN
+18               Informação e comunicação    98.015   97.653   97.813                97.548         98.898                97.658     97.85   98.201            97.745            99.421                 NaN
+19   Lazer, recreação, desporto e cultura    99.889    99.08  100.264                98.772        101.562               101.771    97.352   98.214           100.748            98.771                 NaN
+20                   Serviços de educação   106.389  106.212   105.52               106.259         107.54               104.231   103.823  104.139           104.921           105.421                 NaN
+21  Restaurantes e serviços de alojamento   104.287  104.419  106.024                103.98        104.034               101.271   103.124  105.769           103.383           106.137                 NaN
+22      Serviços financeiros e de seguros    102.19  102.047  102.625                102.19        102.273               101.994   102.093  102.183           101.415           101.849                 NaN
+23  Serviços de higiene e cuidados pes...    105.02  105.217   105.01               104.139        106.433                103.68   102.462  102.257           104.189           105.026                 NaN
+24                                    NaN       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+25                                    NaN       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+26                                    NaN       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+27            Total e Agregados especiais  Nacional    Norte   Centro  Oeste e Vale do Tejo  Grande Lisboa  Península de Setúbal  Alentejo  Algarve  R. A. dos Açores  R. A. da Madeira                 NaN
+28                                    NaN       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+29                                  Total   104.019  104.022  104.751               103.696        104.083               103.257   103.376  103.323           103.241           105.381                 NaN
+30                                    NaN       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+31                 Total exceto habitação   103.877   103.88    104.7               103.618        103.889               102.955   103.305  103.145           103.132           105.248                 NaN
+32  Total exceto produtos alimentares ...   102.963  102.803  103.469                 102.6        103.373               102.234   102.262  102.421           102.059           104.465                 NaN
+33  Total exceto produtos alimentares ...   103.746  103.664  104.476               103.445        103.877               102.827   103.109  103.153           103.327           105.528                 NaN
+34      Total exceto produtos energéticos   103.327  103.271  103.863               102.927        103.631                102.75   102.633  102.692           102.063           104.395                 NaN
+35  Produtos alimentares não transform...    106.23  106.768    106.8                106.56        105.925               106.616   105.343  104.484           102.307           102.968                 NaN
+36     Produtos alimentares transformados   102.303  102.119  102.925                102.94        101.847               102.097   103.122  101.625           101.447           103.839                 NaN
+37                   Produtos energéticos   114.618  114.607  115.994               115.634        113.193               113.067   114.259  112.351           116.905           119.126                 NaN
+38                                   Bens    104.15  104.134  105.093               104.027        104.001               103.548   103.977  103.141           103.564           104.694                 NaN
+39                               Serviços   103.848  103.885  104.274               103.156        104.144               102.907   102.355  103.624           102.539            106.16                 NaN
+40                                    NaN       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+41                                    NaN       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+42  Fonte: INE, Índice de Preços no Co...       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+43  (1)  Classificação Europeia do Con...       NaN      NaN      NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+=== folha 'Q7' (44, 12)
+                                       0         1      2       3                     4              5                     6         7        8                 9                 10                  11
+0   Índice de Preços no Consumidor - V...       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+1                                     NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+2                           Base 100=2025       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+3                                     NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+4                         REGIÕES NUTS-II       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+5                                     NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+6   Variação média dos últimos 12 mese...       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+7                                     NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+8                        novembro de 2026       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+9                     Classes ECOICOP (1)  Nacional  Norte  Centro  Oeste e Vale do Tejo  Grande Lisboa  Península de Setúbal  Alentejo  Algarve  R. A. dos Açores  R. A. da Madeira  (voltar ao índice)
+10                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+11  Produtos alimentares e bebidas não...      3.04   3.04    3.36                  3.29           2.84                  2.93      3.32     2.63              2.41              3.06                 NaN
+12        Bebidas alcoólicas e tabaco          2.61   2.81    2.92                   2.9           2.42                  2.35      3.24     1.09              0.65               2.6                 NaN
+13                Vestuário e calçado         -1.83   -1.9   -1.41                 -2.03          -2.06                  -1.8     -1.91    -2.28             -1.14             -0.63                 NaN
+14  Habitação, água, eletricidade, gás...      3.17   2.92    3.09                  2.78            3.6                  3.38      2.75     2.91              3.02              4.43                 NaN
+15  Acess. para o lar, equip. doméstic...      1.37   0.92    1.37                  1.78            2.5                 -0.58       2.1     0.82              0.35              1.35                 NaN
+16                                  Saúde      2.66   2.31    2.95                  2.19           2.65                  3.09      2.52     3.72              2.32              3.75                 NaN
+17                            Transportes       4.7   5.18    6.29                  3.94           3.61                  3.75      3.98     3.86              4.37              8.25                 NaN
+18               Informação e comunicação     -2.22  -2.79   -2.13                 -2.41          -1.42                  -2.6     -2.07    -1.91             -2.31             -1.05                 NaN
+19   Lazer, recreação, desporto e cultura      0.99  -0.27    0.88                  -0.4           4.15                  1.52      -1.3    -0.77              1.22             -0.56                 NaN
+20                   Serviços de educação      4.13   3.91    2.51                  3.42           5.46                   2.2      2.69     2.71              3.43              3.63                 NaN
+21  Restaurantes e serviços de alojamento      5.86   6.39     5.8                  5.06           5.74                  3.79      5.66     6.74              7.64               7.1                 NaN
+22      Serviços financeiros e de seguros      2.43   2.58    2.68                  2.28           2.34                  2.18      2.23     2.37              1.54              1.88                 NaN
+23  Serviços de higiene e cuidados pes...      4.03   3.84    4.14                  3.77           5.65                  2.68      2.01     1.84              3.26              3.19                 NaN
+24                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+25                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+26                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+27            Total e Agregados especiais  Nacional  Norte  Centro  Oeste e Vale do Tejo  Grande Lisboa  Península de Setúbal  Alentejo  Algarve  R. A. dos Açores  R. A. da Madeira                 NaN
+28                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+29                                  Total      2.99    2.9    3.19                  2.56            3.4                   2.5      2.65     2.42              2.67              4.03                 NaN
+30                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+31                 Total exceto habitação      2.89   2.79    3.14                   2.5           3.28                  2.28      2.59     2.29              2.61              3.93                 NaN
+32  Total exceto produtos alimentares ...      2.32   2.11    2.37                  1.86           2.99                  1.84      1.94     1.66              2.06              3.45                 NaN
+33  Total exceto produtos alimentares ...      2.72   2.56    2.89                   2.3           3.23                  2.15      2.34     2.07               2.6              3.98                 NaN
+34      Total exceto produtos energéticos      2.66   2.53    2.74                  2.17            3.2                  2.23      2.31     2.08              2.18              3.55                 NaN
+35  Produtos alimentares não transform...      5.15   5.43    5.37                  5.49           4.81                  5.02      4.99     4.85              3.72              3.96                 NaN
+36     Produtos alimentares transformados       1.4   1.18    1.77                  1.78           1.26                  1.25      2.18     0.67              1.44              2.29                 NaN
+37                   Produtos energéticos      8.34   8.36    9.04                  8.94            7.7                  7.67      7.83      7.3              8.39             10.66                 NaN
+38                                   Bens      2.35    2.3     2.9                  2.15           2.36                  1.89       2.4     1.75              2.16              2.74                 NaN
+39                               Serviços       3.8    3.7     3.6                  3.23           4.39                  3.16      3.05      3.5               3.8              5.51                 NaN
+40                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+41                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+42  Fonte: INE, Índice de Preços no Co...       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+43  (1)  Classificação Europeia do Con...       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+=== folha 'Q8' (44, 12)
+                                       0         1      2       3                     4              5                     6         7        8                 9                 10                  11
+0   Índice de Preços no Consumidor  - ...       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+1                                     NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+2                           Base 100=2025       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+3                                     NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+4                         REGIÕES NUTS-II       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+5                                     NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+6   Variação mês n do ano N / mês n do...       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+7                                     NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+8                        novembro de 2026       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+9                     Classes ECOICOP (1)  Nacional  Norte  Centro  Oeste e Vale do Tejo  Grande Lisboa  Península de Setúbal  Alentejo  Algarve  R. A. dos Açores  R. A. da Madeira  (voltar ao índice)
+10                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+11  Produtos alimentares e bebidas não...      2.86   2.92    3.33                  3.37           2.54                  3.04      3.01      2.5              -0.1              2.26                 NaN
+12        Bebidas alcoólicas e tabaco           2.5   3.46    2.43                  3.15           1.68                  0.94      3.31     0.61              0.93              1.95                 NaN
+13                Vestuário e calçado         -3.13  -4.32   -3.14                 -2.87          -1.61                 -4.34     -2.22    -2.37             -2.06             -2.03                 NaN
+14  Habitação, água, eletricidade, gás...      4.69   4.46    5.37                  5.24           4.45                  4.32      5.26     4.37              6.47              5.95                 NaN
+15  Acess. para o lar, equip. doméstic...      2.33   2.21    2.21                  2.66           3.25                  1.13      2.45     0.85              0.77               1.3                 NaN
+16                                  Saúde      2.97   2.76     3.1                  1.87           3.01                  3.85      2.89     3.98              2.03              3.83                 NaN
+17                            Transportes      6.79   8.03    9.25                  4.92           4.89                  4.68      4.75     5.38              5.78             15.55                 NaN
+18               Informação e comunicação      0.38   0.25     0.4                 -0.33           0.85                  0.18      0.11     0.38              -0.2              1.67                 NaN
+19   Lazer, recreação, desporto e cultura      1.05   0.49    1.29                 -0.47           2.49                  2.27     -1.22    -0.47              1.01              2.06                 NaN
+20                   Serviços de educação      3.25   3.21    4.01                  3.63           3.21                  2.85      2.46     2.08              2.22              2.55                 NaN
+21  Restaurantes e serviços de alojamento      5.42   5.31    6.08                  4.45           5.54                  3.54      4.34     7.76              5.16              8.73                 NaN
+22      Serviços financeiros e de seguros      2.34   2.01    2.69                  2.57           2.64                  2.24      2.22     2.51              1.65              1.95                 NaN
+23  Serviços de higiene e cuidados pes...       3.6   4.17    3.68                  2.73           3.75                  2.64      2.31     2.64              2.16              3.82                 NaN
+24                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+25                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+26                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+27            Total e Agregados especiais  Nacional  Norte  Centro  Oeste e Vale do Tejo  Grande Lisboa  Península de Setúbal  Alentejo  Algarve  R. A. dos Açores  R. A. da Madeira                 NaN
+28                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+29                                  Total      3.37   3.43    3.81                  2.81           3.39                  2.79      2.85     2.95              2.49              5.63                 NaN
+30                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+31                 Total exceto habitação      3.28   3.34    3.78                  2.75           3.27                  2.57      2.81     2.83               2.4               5.6                 NaN
+32  Total exceto produtos alimentares ...      2.45   2.38    2.63                  1.77           2.79                  1.95      1.85     2.09              1.72              5.07                 NaN
+33  Total exceto produtos alimentares ...      3.25   3.25    3.67                  2.65           3.31                  2.54      2.72     2.85              2.98                 6                 NaN
+34      Total exceto produtos energéticos      2.66   2.66    2.89                     2           2.92                  2.27      2.07     2.29              1.28              4.75                 NaN
+35  Produtos alimentares não transform...      4.44    4.9    4.97                  4.78           4.13                  4.87       3.8     3.67             -1.94              1.12                 NaN
+36     Produtos alimentares transformados      1.74   1.71    2.04                   2.5            1.3                  1.42      2.56     1.21              1.36              2.63                 NaN
+37                   Produtos energéticos     14.28  14.34   15.44                 15.31          12.88                 12.69     14.21     12.3              16.5             17.95                 NaN
+38                                   Bens      2.95   3.07     3.6                  2.56           2.76                   2.4      2.97     2.24              2.14              3.57                 NaN
+39                               Serviços      3.96   3.97    4.18                  3.24           4.02                  3.26      2.68     4.13               3.3              8.12                 NaN
+40                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+41                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+42  Fonte: INE, Índice de Preços no Co...       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+43  (1)  Classificação Europeia do Con...       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+=== folha 'Q9' (44, 12)
+                                       0         1      2       3                     4              5                     6         7        8                 9                 10                  11
+0   Índice de Preços no Consumidor  - ...       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+1                                     NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+2                           Base 100=2025       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+3                                     NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+4                         REGIÕES NUTS-II       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+5                                     NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN                                 NaN                 NaN
+6          Variação mês n / mês (n-1) - %       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+7                                     NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+8                        novembro de 2026       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+9                     Classes ECOICOP (1)  Nacional  Norte  Centro  Oeste e Vale do Tejo  Grande Lisboa  Península de Setúbal  Alentejo  Algarve  R. A. dos Açores  R. A. da Madeira  (voltar ao índice)
+10                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+11  Produtos alimentares e bebidas não...      0.51   0.46    0.67                  0.81           0.56                  0.36      0.26     0.08              0.43              1.33                 NaN
+12        Bebidas alcoólicas e tabaco          0.43   0.78    0.21                 -0.23           0.34                  0.07      0.06     0.62              0.25              1.17                 NaN
+13                Vestuário e calçado         -0.02  -0.14    0.07                  1.28          -0.22                 -0.91      0.77    -1.97              2.71              0.41                 NaN
+14  Habitação, água, eletricidade, gás...      0.53   0.48    0.61                  0.82           0.36                  0.34       1.1     0.51              2.77              0.61                 NaN
+15  Acess. para o lar, equip. doméstic...     -0.04   0.12   -0.21                  0.22           0.09                 -0.75     -0.13     0.18             -0.52             -0.39                 NaN
+16                                  Saúde      0.18   0.18    0.02                 -0.02           0.43                     0      0.45     0.13                 0              0.01                 NaN
+17                            Transportes     -1.46  -1.18   -1.63                 -1.46          -2.16                 -1.72     -0.99    -1.95             -0.95              1.69                 NaN
+18               Informação e comunicação      0.02   0.32   -0.38                 -0.48           0.04                  0.06     -0.14     0.06             -0.08              0.02                 NaN
+19   Lazer, recreação, desporto e cultura     -0.86   -0.7   -1.06                 -0.07          -1.55                 -0.06     -0.28    -1.25             -2.43              1.04                 NaN
+20                   Serviços de educação      0.26   0.01    1.16                  0.45           0.19                     0         0    -0.16                 0              0.04                 NaN
+21  Restaurantes e serviços de alojamento     -5.28  -4.74   -1.64                 -2.48          -9.34                 -3.47     -3.04    -2.71             -3.95             -4.33                 NaN
+22      Serviços financeiros e de seguros     -1.32  -1.36    -1.3                 -1.34          -1.35                 -1.33     -1.19    -1.35             -0.94             -0.96                 NaN
+23  Serviços de higiene e cuidados pes...      0.16   0.64    0.11                  0.09          -0.18                 -0.38      0.03    -0.53              0.39             -0.15                 NaN
+24                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+25                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+26                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+27            Total e Agregados especiais  Nacional  Norte  Centro  Oeste e Vale do Tejo  Grande Lisboa  Península de Setúbal  Alentejo  Algarve  R. A. dos Açores  R. A. da Madeira                 NaN
+28                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+29                                  Total     -0.71  -0.51   -0.27                 -0.27          -1.62                 -0.68     -0.35    -0.69             -0.15              0.21                 NaN
+30                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+31                 Total exceto habitação     -0.76  -0.55   -0.29                 -0.28          -1.78                 -0.75     -0.37    -0.75             -0.17              0.21                 NaN
+32  Total exceto produtos alimentares ...     -0.75  -0.53   -0.22                 -0.24          -1.81                 -0.67     -0.31    -0.58             -0.49              0.34                 NaN
+33  Total exceto produtos alimentares ...     -0.84  -0.65   -0.37                 -0.36          -1.83                 -0.78      -0.4    -0.72              -0.2              0.19                 NaN
+34      Total exceto produtos energéticos     -0.62  -0.39   -0.12                 -0.15          -1.59                 -0.57     -0.27    -0.56             -0.41              0.35                 NaN
+35  Produtos alimentares não transform...      0.64   0.87    0.78                  0.95           0.75                  0.22      0.05    -0.46              0.49              0.48                 NaN
+36     Produtos alimentares transformados      0.43   0.31    0.52                  0.53           0.41                  0.39       0.3     0.55              0.37              1.71                 NaN
+37                   Produtos energéticos     -1.88  -1.93   -1.89                 -1.85          -2.25                  -2.5     -1.35    -2.24              2.55             -1.39                 NaN
+38                                   Bens     -0.02      0   -0.02                  0.18          -0.07                  -0.2      0.02    -0.49               0.6              0.47                 NaN
+39                               Serviços     -1.56  -1.15   -0.61                    -1          -3.07                 -1.22     -0.97    -0.99             -1.78             -0.08                 NaN
+40                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+41                                    NaN       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+42  Fonte: INE, Índice de Preços no Co...       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+43  (1)  Classificação Europeia do Con...       NaN    NaN     NaN                   NaN            NaN                   NaN       NaN      NaN               NaN               NaN                 NaN
+=== folha 'Q10' (33, 4)
+                                        0         1                 2                   3
+0          Índice de Preços no Consumidor       NaN               NaN                 NaN
+1                                     NaN       NaN               NaN                 NaN
+2                           Base 100=2025       NaN               NaN                 NaN
+3                                     NaN       NaN               NaN                 NaN
+4                                     NaN       NaN               NaN                 NaN
+5                                     NaN       NaN               NaN                 NaN
+6                                     NaN       NaN               NaN                 NaN
+7                                     NaN       NaN               NaN                 NaN
+8            PONDERADORES (ECOICOP 2) - ‰       NaN               NaN                 NaN
+9                                     NaN       NaN               NaN                 NaN
+10                                   2026       NaN               NaN                 NaN
+11                    Classes ECOICOP (1)  Nacional  R. A. dos Açores  (voltar ao índice)
+12                                    NaN       NaN               NaN                 NaN
+13                                    NaN       NaN               NaN                 NaN
+14  Produtos alimentares e bebidas não...  224.0434        228.160217                 NaN
+15        Bebidas alcoólicas e tabaco       34.1203         50.553202                 NaN
+16                Vestuário e calçado       58.4594         51.689293                 NaN
+17  Habitação, água, eletricidade, gás...   93.6188          84.79008                 NaN
+18  Acess. para o lar, equip. doméstic...   53.1827         63.740994                 NaN
+19                                  Saúde   71.1876         65.487948                 NaN
+20                            Transportes  151.3145        228.365741                 NaN
+21               Informação e comunicação   30.7616         36.292118                 NaN
+22   Lazer, recreação, desporto e cultura   58.7584           36.2807                 NaN
+23                   Serviços de educação   17.7344          9.631084                 NaN
+24  Restaurantes e serviços de alojamento  105.4109         67.474681                 NaN
+25      Serviços financeiros e de seguros   27.8383         24.246126                 NaN
+26  Serviços de higiene e cuidados pes...   73.5697         53.287814                 NaN
+27                                  Total    1000.0            1000.0                 NaN
+28                                              NaN               NaN                 NaN
+29                                    NaN       NaN               NaN                 NaN
+30  Fonte: INE, Índice de Preços no Co...       NaN               NaN                 NaN
+31  (1)  Classificação Europeia do Con...       NaN               NaN                 NaN
+32  O IPC dos Açores contribui com cer...       NaN               NaN                 NaN

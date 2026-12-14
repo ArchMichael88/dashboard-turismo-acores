@@ -1,0 +1,767 @@
+# https://srea.azores.gov.pt/wp-content/uploads/2026/11/3T_2026_Quadros_Publicacao_IE_SREA.xlsx (2026-11-03 18:42)
+=== folha 'Índice' (22, 1)
+                                        0
+0                 Estatísticas do Emprego
+1              Região Autónoma dos Açores
+2                      3.º trimestre 2026
+3                                     NaN
+4   Quadro 1. POPULAÇÃO TOTAL POR GRUP...
+5   Quadro 2. POPULAÇÃO ATIVA POR GRUP...
+6   Quadro 3. TAXA DE ATIVIDADE POR GR...
+7   Quadro 4. POPULAÇÃO EMPREGADA POR ...
+8   Quadro 5. TAXA DE EMPREGO POR GRUP...
+9   Quadro 6. POPULAÇÃO EMPREGADA POR ...
+10  Quadro 6.1 POPULAÇÃO EMPREGADA POR...
+11  Quadro 7. POPULAÇÃO EMPREGADA POR ...
+12  Quadro 8. POPULAÇÃO EMPREGADA TOTA...
+13  Quadro 9. POPULAÇÃO DESEMPREGADA P...
+14  Quadro 10. TAXA DE DESEMPREGO POR ...
+15  Quadro 11. POPULAÇÃO DESEMPREGADA ...
+16           Quadro 12. POPULAÇÃO INATIVA
+17         Quadro 13. TAXA DE INATIVIDADE
+18  Quadro 14. SUBUTILIZAÇÃO DO TRABAL...
+19  Quadro 15. TAXA SUBUTILIZAÇÃO DO T...
+20  Quadro 16. JOVENS COM IDADE DOS 16...
+21  Quadro 17. JOVENS COM IDADE DOS 16...
+=== folha 'Notas' (26, 4)
+                                        0                                      1   2                                      3
+0                    Sinais convencionais                                    NaN NaN                                    NaN
+1                                       *                        Dado retificado NaN                                    NaN
+2                                       %                            Percentagem NaN                                    NaN
+3                                       -             Dado nulo ou não aplicável NaN                                    NaN
+4                                       o  Dado inferior a metade do módulo d... NaN                                    NaN
+5                                       x                    Dado não disponível NaN                                    NaN
+6                                       §          Dado com fiabilidade reduzida NaN                                    NaN
+7                                     NaN                                    NaN NaN                                    NaN
+8                   Siglas e abreviaturas                                    NaN NaN                                    NaN
+9                              CAE-Rev. 3  Classificação Portuguesa das Ativi... NaN                                    NaN
+10                             CAE-Rev. 4  Classificação Portuguesa das Ativi... NaN                                    NaN
+11                                 CPP-10  Classificação Portuguesa de Profis... NaN                                    NaN
+12                                   C.V.                Coeficiente de variação NaN                                    NaN
+13                                      H                                 Homens NaN                                    NaN
+14                                     HM                      Homens e mulheres NaN                                    NaN
+15                                      M                               Mulheres NaN                                    NaN
+16                                  NS/NR                Não sabe / Não responde NaN                                    NaN
+17                                   NUTS  Nomenclatura das Unidades Territor... NaN                                    NaN
+18                                    N.º                                 Número NaN                                    NaN
+19                                      T                              Trimestre NaN                                    NaN
+20                                   p.p.                     Pontos percentuais NaN                                    NaN
+21                                    NaN                                    NaN NaN                                    NaN
+22  O objetivo de um inquérito por amo...                                    NaN NaN  De acordo com a análise do coefici...
+23  - Intervalo de confiança de 67% = ...                                    NaN NaN                                    NaN
+24  - Intervalo de confiança de 95% = ...                                    NaN NaN                                    NaN
+25  - Intervalo de confiança de 99% = ...                                    NaN NaN                                    NaN
+=== folha 'Quadro 1' (48, 26)
+                                       0     1                    2    3                   4    5                   6    7                   8    9                   10   11    12        13          14  15
+0   Q1. POPULAÇÃO TOTAL POR GRUPO ETÁR...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+1                                  Açores  Sexo  Valores trimestrais  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN  Variação         NaN NaN
+2                                     NaN   NaN   3.º trimestre 2025  NaN  4.º trimestre 2025  NaN  1.º trimestre 2026  NaN  2.º trimestre 2026  NaN  3.º trimestre 2026  NaN   NaN  Homóloga  Trimestral NaN
+3                                     NaN   NaN             milhares  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN  C.V.         %         NaN NaN
+4                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+5                        População total     HM                242.3  NaN               242.6  NaN               243.2  NaN               243.5  NaN               243.9  NaN     -       0.7         0.2 NaN
+6                                     NaN     H                  118  NaN               118.1  NaN               118.6  NaN               118.7  NaN               118.9  NaN     -       0.8         0.2 NaN
+7                                     NaN     M                124.3  NaN               124.5  NaN               124.6  NaN               124.8  NaN                 125  NaN     -       0.6         0.2 NaN
+8                        Menos de 16 anos    HM                   36  NaN                35.9  NaN                35.8  NaN                35.6  NaN                35.4  NaN     -      -1.7        -0.6 NaN
+9                                     NaN     H                 18.5  NaN                18.4  NaN                18.4  NaN                18.3  NaN                18.2  NaN     -      -1.6        -0.5 NaN
+10                                    NaN     M                 17.5  NaN                17.5  NaN                17.4  NaN                17.3  NaN                17.2  NaN     -      -1.7        -0.6 NaN
+11           População com 16 e mais anos    HM                206.3  NaN               206.7  NaN               207.4  NaN               207.9  NaN               208.4  NaN     -         1         0.2 NaN
+12                                    NaN     H                 99.5  NaN                99.7  NaN               100.2  NaN               100.4  NaN               100.7  NaN     -       1.2         0.3 NaN
+13                                    NaN     M                106.8  NaN                 107  NaN               107.2  NaN               107.5  NaN               107.8  NaN     -       0.9         0.3 NaN
+14                     Dos 16 aos 24 anos    HM                 25.1  NaN                25.1  NaN                25.1  NaN                25.1  NaN                25.2  NaN     -       0.4         0.4 NaN
+15                                    NaN     H                 12.7  NaN                12.7  NaN                12.7  NaN                12.7  NaN                12.7  NaN     -         0           0 NaN
+16                                    NaN     M                 12.4  NaN                12.4  NaN                12.4  NaN                12.4  NaN                12.4  NaN     -         0           0 NaN
+17                     Dos 25 aos 34 anos    HM                   30  NaN                30.1  NaN                30.3  NaN                30.3  NaN                30.4  NaN     -       1.3         0.3 NaN
+18                                    NaN     H                   15  NaN                  15  NaN                15.2  NaN                15.2  NaN                15.2  NaN     -       1.3           0 NaN
+19                                    NaN     M                   15  NaN                15.1  NaN                15.1  NaN                15.1  NaN                15.2  NaN     -       1.3         0.7 NaN
+20                     Dos 35 aos 44 anos    HM                 34.9  NaN                34.7  NaN                34.8  NaN                34.7  NaN                34.6  NaN     -      -0.9        -0.3 NaN
+21                                    NaN     H                 17.2  NaN                17.2  NaN                17.3  NaN                17.3  NaN                17.2  NaN     -         0        -0.6 NaN
+22                                    NaN     M                 17.6  NaN                17.6  NaN                17.5  NaN                17.5  NaN                17.4  NaN     -      -1.1        -0.6 NaN
+23                     Dos 45 aos 54 anos    HM                 38.4  NaN                38.5  NaN                38.7  NaN                38.8  NaN                38.8  NaN     -         1           0 NaN
+24                                    NaN     H                 18.9  NaN                18.9  NaN                  19  NaN                19.1  NaN                19.1  NaN     -       1.1           0 NaN
+25                                    NaN     M                 19.5  NaN                19.6  NaN                19.6  NaN                19.7  NaN                19.8  NaN     -       1.5         0.5 NaN
+26                     Dos 55 aos 64 anos    HM                 33.6  NaN                33.6  NaN                33.6  NaN                33.6  NaN                33.7  NaN     -       0.3         0.3 NaN
+27                                    NaN     H                 16.4  NaN                16.4  NaN                16.4  NaN                16.4  NaN                16.4  NaN     -         0           0 NaN
+28                                    NaN     M                 17.2  NaN                17.2  NaN                17.2  NaN                17.2  NaN                17.2  NaN     -         0           0 NaN
+29                     Dos 65 aos 89 anos    HM                 42.6  NaN                43.1  NaN                43.3  NaN                43.6  NaN                  44  NaN     -       3.3         0.9 NaN
+30                                    NaN     H                 18.9  NaN                19.1  NaN                19.2  NaN                19.4  NaN                19.6  NaN     -       3.7           1 NaN
+31                                    NaN     M                 23.7  NaN                23.9  NaN                24.1  NaN                24.3  NaN                24.5  NaN     -       3.4         0.8 NaN
+32                     Dos 16 aos 64 anos    HM                161.9  NaN               161.9  NaN               162.4  NaN               162.5  NaN               162.7  NaN     -       0.5         0.1 NaN
+33                                    NaN     H                 80.2  NaN                80.1  NaN                80.6  NaN                80.6  NaN                80.7  NaN     -       0.6         0.1 NaN
+34                                    NaN     M                 81.7  NaN                81.8  NaN                81.8  NaN                81.9  NaN                  82  NaN     -       0.4         0.1 NaN
+35         Nível de escolaridade completo   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+36                   (dos 16 aos 89 anos)   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+37              Até ao básico - 3.º ciclo    HM                  127  NaN               123.8  NaN                 125  NaN               124.8  NaN               125.5  NaN   2.7      -1.2         0.6 NaN
+38                                    NaN     H                 65.4  NaN                63.3  NaN                64.7  NaN                64.7  NaN                64.8  NaN   2.8      -0.9         0.2 NaN
+39                                    NaN     M                 61.6  NaN                60.5  NaN                60.4  NaN                60.1  NaN                60.7  NaN   3.1      -1.5           1 NaN
+40            Secundário e pós-secundário    HM                 48.4  NaN                50.9  NaN                48.9  NaN                49.1  NaN                49.9  NaN   3.6       3.1         1.6 NaN
+41                                    NaN     H                 22.9  NaN                24.4  NaN                23.6  NaN                23.4  NaN                23.7  NaN   5.5       3.5         1.3 NaN
+42                                    NaN     M                 25.5  NaN                26.5  NaN                25.2  NaN                25.7  NaN                26.2  NaN   4.1       2.7         1.9 NaN
+43                               Superior    HM                 29.2  NaN                30.3  NaN                31.8  NaN                32.3  NaN                31.3  NaN     8       7.2        -3.1 NaN
+44                                    NaN     H                 10.8    §                11.6    §                11.5    §                11.9    §                11.7    §  10.7       8.3        -1.7 NaN
+... últimas linhas:
+                                       0    1     2    3     4    5     6    7     8    9     10   11    12   13   14  15
+42                                    NaN    M  25.5  NaN  26.5  NaN  25.2  NaN  25.7  NaN  26.2  NaN   4.1  2.7  1.9 NaN
+43                               Superior   HM  29.2  NaN  30.3  NaN  31.8  NaN  32.3  NaN  31.3  NaN     8  7.2 -3.1 NaN
+44                                    NaN    H  10.8    §  11.6    §  11.5    §  11.9    §  11.7    §  10.7  8.3 -1.7 NaN
+45                                    NaN    M  18.4  NaN  18.7  NaN  20.3  NaN  20.4  NaN  19.5  NaN   7.6    6 -4.4 NaN
+46                                    NaN  NaN   NaN  NaN   NaN  NaN   NaN  NaN   NaN  NaN   NaN  NaN   NaN  NaN  NaN NaN
+47  Fonte: INE/SREA, Inquérito ao Empr...  NaN   NaN  NaN   NaN  NaN   NaN  NaN   NaN  NaN   NaN  NaN   NaN  NaN  NaN NaN
+=== folha 'Quadro 2' (41, 26)
+                                       0     1                    2    3                   4    5                   6    7                   8    9                   10   11    12        13          14  15
+0   Q2. POPULAÇÃO ATIVA POR GRUPO ETÁR...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+1                                  Açores  Sexo  Valores trimestrais  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN  Variação         NaN NaN
+2                                     NaN   NaN   3.º trimestre 2025  NaN  4.º trimestre 2025  NaN  1.º trimestre 2026  NaN  2.º trimestre 2026  NaN  3.º trimestre 2026  NaN   NaN  Homóloga  Trimestral NaN
+3                                     NaN   NaN             milhares  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN  C.V.         %         NaN NaN
+4                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+5                         População ativa    HM                125.6  NaN                 126  NaN               127.4  NaN               128.6  NaN               126.8  NaN   1.6         1        -1.4 NaN
+6                                     NaN     H                 65.1  NaN                66.1  NaN                66.1  NaN                66.9  NaN                65.3  NaN   1.9       0.3        -2.4 NaN
+7                                     NaN     M                 60.5  NaN                  60  NaN                61.3  NaN                61.7  NaN                61.6  NaN     2       1.8        -0.2 NaN
+8                      Dos 16 aos 24 anos    HM                 11.1  NaN                11.1  NaN                12.7  NaN                12.3  NaN                11.6  NaN   5.9       4.5        -5.7 NaN
+9                                     NaN     H                  5.7  NaN                 6.2  NaN                 6.3  NaN                 6.6  NaN                 6.2  NaN   8.6       8.8        -6.1 NaN
+10                                    NaN     M                  5.4  NaN                 4.9  NaN                 6.5  NaN                 5.7  NaN                 5.4  NaN     9         0        -5.3 NaN
+11                     Dos 25 aos 34 anos    HM                 26.9  NaN                26.5  NaN                26.9  NaN                26.7  NaN                26.7  NaN   2.1      -0.7           0 NaN
+12                                    NaN     H                 13.5  NaN                  13  NaN                13.3  NaN                13.3  NaN                13.3  NaN     3      -1.5           0 NaN
+13                                    NaN     M                 13.4  NaN                13.4  NaN                13.6  NaN                13.4  NaN                13.5  NaN   2.5       0.7         0.7 NaN
+14                     Dos 35 aos 44 anos    HM                 31.6  NaN                31.9  NaN                31.5  NaN                31.9  NaN                30.9  NaN   2.1      -2.2        -3.1 NaN
+15                                    NaN     H                 16.1  NaN                16.4  NaN                16.6  NaN                16.2  NaN                15.5  NaN   2.5      -3.7        -4.3 NaN
+16                                    NaN     M                 15.5  NaN                15.5  NaN                14.9  NaN                15.7  NaN                15.4  NaN   2.5      -0.6        -1.9 NaN
+17                     Dos 45 aos 54 anos    HM                 32.6  NaN                32.9  NaN                32.4  NaN                  33  NaN                32.6  NaN   2.1         0        -1.2 NaN
+18                                    NaN     H                   17  NaN                17.4  NaN                17.1  NaN                17.3  NaN                16.8  NaN   2.5      -1.2        -2.9 NaN
+19                                    NaN     M                 15.7  NaN                15.5  NaN                15.4  NaN                15.7  NaN                15.8  NaN   3.3       0.6         0.6 NaN
+20                     Dos 55 aos 64 anos    HM                 20.2  NaN                20.1  NaN                20.3  NaN                  21  NaN                21.3  NaN   3.9       5.4         1.4 NaN
+21                                    NaN     H                 10.5  NaN                10.6  NaN                10.5  NaN                11.1  NaN                11.4  NaN   4.2       8.6         2.7 NaN
+22                                    NaN     M                  9.7  NaN                 9.6  NaN                 9.8  NaN                 9.8  NaN                 9.9  NaN     6       2.1           1 NaN
+23                     Dos 65 aos 89 anos    HM                  3.2    §                 3.6    §                 3.5    §                 3.7    §                 3.7    §  13.8      15.6           0 NaN
+24                                    NaN     H                  2.4    §                 2.5    §                 2.4    §                 2.3    §                 2.1    §  15.8     -12.5        -8.7 NaN
+25                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                 1.4    §                 1.5    §  19.1         -         7.1 NaN
+26                     Dos 16 aos 64 anos    HM                122.5  NaN               122.5  NaN               123.9  NaN               124.9  NaN               123.2  NaN   1.5       0.6        -1.4 NaN
+27                                    NaN     H                 62.8  NaN                63.6  NaN                63.7  NaN                64.6  NaN                63.2  NaN   1.8       0.6        -2.2 NaN
+28                                    NaN     M                 59.7  NaN                58.9  NaN                60.2  NaN                60.3  NaN                  60  NaN   1.9       0.5        -0.5 NaN
+29      Nível de escolaridade completo \n   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+30              Até ao básico - 3.º ciclo    HM                 60.9  NaN                60.2  NaN                60.2  NaN                60.9  NaN                60.9  NaN     4         0           0 NaN
+31                                    NaN     H                 37.1  NaN                36.5  NaN                36.6  NaN                37.2  NaN                36.3  NaN   4.5      -2.2        -2.4 NaN
+32                                    NaN     M                 23.8  NaN                23.7  NaN                23.6  NaN                23.7  NaN                24.5  NaN   5.1       2.9         3.4 NaN
+33            Secundário e pós-secundário    HM                 39.4  NaN                40.4  NaN                39.9  NaN                40.2  NaN                39.9  NaN   4.1       1.3        -0.7 NaN
+34                                    NaN     H                 18.6  NaN                  20  NaN                19.6  NaN                19.8  NaN                19.3  NaN   6.3       3.8        -2.5 NaN
+35                                    NaN     M                 20.9  NaN                20.4  NaN                20.3  NaN                20.5  NaN                20.6  NaN   4.7      -1.4         0.5 NaN
+36                               Superior    HM                 25.3  NaN                25.4  NaN                27.3  NaN                27.4  NaN                26.1  NaN   8.7       3.2        -4.7 NaN
+37                                    NaN     H                  9.5    §                 9.6    §                 9.9    §                 9.9    §                 9.6    §  12.1       1.1          -3 NaN
+38                                    NaN     M                 15.8  NaN                15.8  NaN                17.3  NaN                17.5  NaN                16.4  NaN   8.1       3.8        -6.3 NaN
+39                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+40  Fonte: INE/SREA, Inquérito ao Empr...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+=== folha 'Quadro 3' (41, 26)
+                                       0     1                    2    3                   4    5                   6    7                   8    9                   10   11    12        13          14  15
+0   Q3. TAXA DE ATIVIDADE POR GRUPO ET...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+1                                  Açores  Sexo  Valores trimestrais  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN  Variação         NaN NaN
+2                                     NaN   NaN   3.º trimestre 2025  NaN  4.º trimestre 2025  NaN  1.º trimestre 2026  NaN  2.º trimestre 2026  NaN  3.º trimestre 2026  NaN   NaN  Homóloga  Trimestral NaN
+3                                     NaN   NaN                    %  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN  C.V.      p.p.         NaN NaN
+4                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+5                       Taxa de atividade    HM                 61.4  NaN                61.5  NaN                61.9  NaN                62.4  NaN                61.4  NaN   1.6         0          -1 NaN
+6                                     NaN     H                 65.7  NaN                66.5  NaN                66.2  NaN                66.9  NaN                65.1  NaN   1.9      -0.6        -1.8 NaN
+7                                     NaN     M                 57.4  NaN                56.7  NaN                57.9  NaN                58.1  NaN                57.8  NaN     2       0.4        -0.3 NaN
+8                      Dos 16 aos 24 anos    HM                 44.2  NaN                44.2  NaN                50.6  NaN                48.8  NaN                46.2  NaN   5.9         2        -2.6 NaN
+9                                     NaN     H                 44.5  NaN                48.6  NaN                49.2  NaN                  52  NaN                48.6  NaN   8.6       4.1        -3.4 NaN
+10                                    NaN     M                 43.9  NaN                39.6  NaN                52.1  NaN                45.5  NaN                43.7  NaN     9      -0.2        -1.8 NaN
+11                     Dos 25 aos 34 anos    HM                 89.8  NaN                  88  NaN                88.9  NaN                88.1  NaN                  88  NaN   2.1      -1.8        -0.1 NaN
+12                                    NaN     H                 90.2  NaN                  87  NaN                87.8  NaN                87.6  NaN                87.2  NaN     3        -3        -0.4 NaN
+13                                    NaN     M                 89.4  NaN                  89  NaN                  90  NaN                88.6  NaN                88.7  NaN   2.5      -0.7         0.1 NaN
+14                     Dos 35 aos 44 anos    HM                 90.6  NaN                91.8  NaN                90.6  NaN                91.8  NaN                89.1  NaN   2.1      -1.5        -2.7 NaN
+15                                    NaN     H                 93.6  NaN                95.4  NaN                95.9  NaN                93.9  NaN                89.8  NaN   2.5      -3.8        -4.1 NaN
+16                                    NaN     M                 87.7  NaN                88.4  NaN                85.3  NaN                89.7  NaN                88.4  NaN   2.5       0.7        -1.3 NaN
+17                     Dos 45 aos 54 anos    HM                 85.1  NaN                85.4  NaN                83.8  NaN                85.2  NaN                  84  NaN   2.1      -1.1        -1.2 NaN
+18                                    NaN     H                 89.9  NaN                  92  NaN                89.7  NaN                90.8  NaN                  88  NaN   2.5      -1.9        -2.8 NaN
+19                                    NaN     M                 80.4  NaN                79.1  NaN                78.2  NaN                79.8  NaN                80.2  NaN   3.3      -0.2         0.4 NaN
+20                     Dos 55 aos 64 anos    HM                 60.2  NaN                  60  NaN                60.5  NaN                62.4  NaN                63.4  NaN   3.9       3.2           1 NaN
+21                                    NaN     H                 64.1  NaN                64.5  NaN                  64  NaN                  68  NaN                69.7  NaN   4.2       5.6         1.7 NaN
+22                                    NaN     M                 56.5  NaN                55.6  NaN                57.2  NaN                57.2  NaN                57.4  NaN     6       0.9         0.2 NaN
+23                     Dos 65 aos 89 anos    HM                  7.4    §                 8.3    §                 8.1    §                 8.6    §                 8.3    §  13.8       0.9        -0.3 NaN
+24                                    NaN     H                 12.5    §                  13    §                12.4    §                11.8    §                10.8    §  15.8      -1.7          -1 NaN
+25                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   6    §                 6.3  NaN  19.1         -         0.3 NaN
+26                     Dos 16 aos 64 anos    HM                 75.6  NaN                75.6  NaN                76.3  NaN                76.8  NaN                75.7  NaN   1.5       0.1        -1.1 NaN
+27                                    NaN     H                 78.3  NaN                79.3  NaN                79.1  NaN                80.1  NaN                78.3  NaN   1.8         0        -1.8 NaN
+28                                    NaN     M                 73.1  NaN                  72  NaN                73.5  NaN                73.6  NaN                73.2  NaN   1.9       0.1        -0.4 NaN
+29      Nível de escolaridade completo \n   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+30              Até ao básico - 3.º ciclo    HM                   48  NaN                48.7  NaN                48.1  NaN                48.8  NaN                48.5  NaN   2.6       0.5        -0.3 NaN
+31                                    NaN     H                 56.8  NaN                57.7  NaN                56.6  NaN                57.5  NaN                56.1  NaN     3      -0.7        -1.4 NaN
+32                                    NaN     M                 38.7  NaN                39.2  NaN                39.1  NaN                39.5  NaN                40.4  NaN   3.8       1.7         0.9 NaN
+33            Secundário e pós-secundário    HM                 81.5  NaN                79.3  NaN                81.7  NaN                81.9  NaN                79.9  NaN   2.1      -1.6          -2 NaN
+34                                    NaN     H                   81  NaN                81.8  NaN                82.9  NaN                84.6  NaN                81.6  NaN   2.5       0.6          -3 NaN
+35                                    NaN     M                 81.9  NaN                77.1  NaN                80.6  NaN                79.5  NaN                78.4  NaN     3      -3.5        -1.1 NaN
+36                               Superior    HM                 86.6  NaN                83.9  NaN                85.7  NaN                84.9  NaN                83.3  NaN   2.4      -3.3        -1.6 NaN
+37                                    NaN     H                 87.4  NaN                82.9  NaN                86.3  NaN                82.9  NaN                81.8  NaN   3.9      -5.6        -1.1 NaN
+38                                    NaN     M                 86.1  NaN                84.5  NaN                85.4  NaN                86.1  NaN                84.2  NaN   2.5      -1.9        -1.9 NaN
+39                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+40  Fonte: INE/SREA, Inquérito ao Empr...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+=== folha 'Quadro 4' (41, 26)
+                                       0     1                    2    3                   4    5                   6    7                   8    9                   10   11    12        13          14  15
+0   Q4. POPULAÇÃO EMPREGADA POR GRUPO ...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+1                                  Açores  Sexo  Valores trimestrais  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN  Variação         NaN NaN
+2                                     NaN   NaN   3.º trimestre 2025  NaN  4.º trimestre 2025  NaN  1.º trimestre 2026  NaN  2.º trimestre 2026  NaN  3.º trimestre 2026  NaN   NaN  Homóloga  Trimestral NaN
+3                                     NaN   NaN             milhares  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN  C.V.         %         NaN NaN
+4                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+5                     População empregada    HM                119.7  NaN               119.6  NaN               120.4  NaN               122.1  NaN               121.3  NaN   1.8       1.3        -0.7 NaN
+6                                     NaN     H                 61.8  NaN                62.2  NaN                61.6  NaN                63.6  NaN                62.5  NaN   2.1       1.1        -1.7 NaN
+7                                     NaN     M                 57.9  NaN                57.4  NaN                58.8  NaN                58.5  NaN                58.8  NaN   2.3       1.6         0.5 NaN
+8                      Dos 16 aos 24 anos    HM                  9.4  NaN                 8.9  NaN                10.3  NaN                10.6  NaN                 9.5  NaN   6.8       1.1       -10.4 NaN
+9                                     NaN     H                  4.7    §                 4.8    §                 4.7    §                 5.7  NaN                   5    §  10.8       6.4       -12.3 NaN
+10                                    NaN     M                  4.7  NaN                 4.1  NaN                 5.6  NaN                 4.9  NaN                 4.5    §  10.4      -4.3        -8.2 NaN
+11                     Dos 25 aos 34 anos    HM                 25.3  NaN                24.8  NaN                25.4  NaN                  25  NaN                24.9  NaN   2.6      -1.6        -0.4 NaN
+12                                    NaN     H                 12.5  NaN                12.1  NaN                12.4  NaN                12.3  NaN                12.3  NaN   3.6      -1.6           0 NaN
+13                                    NaN     M                 12.8  NaN                12.7  NaN                  13  NaN                12.7  NaN                12.7  NaN   3.4      -0.8           0 NaN
+14                     Dos 35 aos 44 anos    HM                 30.3  NaN                30.7  NaN                30.3  NaN                30.4  NaN                30.1  NaN   2.4      -0.7          -1 NaN
+15                                    NaN     H                 15.4  NaN                15.8  NaN                15.7  NaN                15.7  NaN                15.2  NaN   2.9      -1.3        -3.2 NaN
+16                                    NaN     M                 14.9  NaN                14.8  NaN                14.5  NaN                14.7  NaN                14.9  NaN   2.9         0         1.4 NaN
+17                     Dos 45 aos 54 anos    HM                 31.9  NaN                31.9  NaN                31.4  NaN                32.1  NaN                32.3  NaN   2.2       1.3         0.6 NaN
+18                                    NaN     H                 16.7  NaN                16.7  NaN                16.3  NaN                16.7  NaN                16.6  NaN   2.7      -0.6        -0.6 NaN
+19                                    NaN     M                 15.2  NaN                15.1  NaN                15.1  NaN                15.4  NaN                15.7  NaN   3.3       3.3         1.9 NaN
+20                     Dos 55 aos 64 anos    HM                 19.7  NaN                19.8  NaN                19.7  NaN                20.3  NaN                  21  NaN   3.9       6.6         3.4 NaN
+21                                    NaN     H                 10.1  NaN                10.3  NaN                10.2  NaN                10.9  NaN                11.4  NaN   4.2      12.9         4.6 NaN
+22                                    NaN     M                  9.6  NaN                 9.5  NaN                 9.5  NaN                 9.5  NaN                 9.7  NaN   6.2         1         2.1 NaN
+23                     Dos 65 aos 89 anos    HM                  3.2    §                 3.5    §                 3.4    §                 3.7    §                 3.5    §  14.1       9.4        -5.4 NaN
+24                                    NaN     H                  2.4    §                 2.4    §                 2.3    §                 2.3    §                 2.1    §  15.8     -12.5        -8.7 NaN
+25                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                 1.4    §                   x  NaN    20         -           - NaN
+26                     Dos 16 aos 64 anos    HM                116.5  NaN               116.1  NaN               117.1  NaN               118.4  NaN               117.8  NaN   1.7       1.1        -0.5 NaN
+27                                    NaN     H                 59.4  NaN                59.8  NaN                59.3  NaN                61.3  NaN                60.4  NaN     2       1.7        -1.5 NaN
+28                                    NaN     M                 57.1  NaN                56.3  NaN                57.7  NaN                57.1  NaN                57.4  NaN   2.2       0.5         0.5 NaN
+29      Nível de escolaridade completo \n   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+30              Até ao básico - 3.º ciclo    HM                 57.9  NaN                56.9  NaN                56.2  NaN                57.6  NaN                57.9  NaN   4.2         0         0.5 NaN
+31                                    NaN     H                 35.2  NaN                34.3  NaN                33.8  NaN                35.4  NaN                34.9  NaN   4.5      -0.9        -1.4 NaN
+32                                    NaN     M                 22.7  NaN                22.6  NaN                22.4  NaN                22.2  NaN                  23  NaN   5.4       1.3         3.6 NaN
+33            Secundário e pós-secundário    HM                 37.3  NaN                  38  NaN                37.6  NaN                37.9  NaN                37.9  NaN   4.3       1.6           0 NaN
+34                                    NaN     H                 17.7  NaN                18.6  NaN                18.3  NaN                18.8  NaN                18.4  NaN   6.4         4        -2.1 NaN
+35                                    NaN     M                 19.6  NaN                19.4  NaN                19.3  NaN                19.1  NaN                19.5  NaN     5      -0.5         2.1 NaN
+36                               Superior    HM                 24.5  NaN                24.7  NaN                26.7  NaN                26.6  NaN                25.5  NaN   8.6       4.1        -4.1 NaN
+37                                    NaN     H                  8.9    §                 9.3    §                 9.5    §                 9.4    §                 9.2    §  11.8       3.4        -2.1 NaN
+38                                    NaN     M                 15.6  NaN                15.3  NaN                17.1  NaN                17.2  NaN                16.3  NaN   8.2       4.5        -5.2 NaN
+39                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+40  Fonte: INE/SREA, Inquérito ao Empr...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+=== folha 'Quadro 5' (41, 26)
+                                       0     1                    2    3                   4    5                   6    7                   8    9                   10   11    12        13          14  15
+0   Q5. TAXA DE EMPREGO POR GRUPO ETÁR...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+1                                  Açores  Sexo  Valores trimestrais  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN  Variação         NaN NaN
+2                                     NaN   NaN   3.º trimestre 2025  NaN  4.º trimestre 2025  NaN  1.º trimestre 2026  NaN  2.º trimestre 2026  NaN  3.º trimestre 2026  NaN   NaN  Homóloga  Trimestral NaN
+3                                     NaN   NaN                    %  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN  C.V.      p.p.         NaN NaN
+4                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+5                         Taxa de emprego    HM                 58.5  NaN                58.4  NaN                58.6  NaN                59.2  NaN                58.7  NaN   1.8       0.2        -0.5 NaN
+6                                     NaN     H                 62.3  NaN                62.7  NaN                61.7  NaN                63.6  NaN                62.4  NaN   2.1       0.1        -1.2 NaN
+7                                     NaN     M                 54.9  NaN                54.3  NaN                55.6  NaN                55.1  NaN                55.2  NaN   2.3       0.3         0.1 NaN
+8                      Dos 16 aos 24 anos    HM                 37.3  NaN                35.6  NaN                  41  NaN                42.3  NaN                37.7  NaN   6.8       0.4        -4.6 NaN
+9                                     NaN     H                 36.9    §                37.7    §                36.9    §                45.2  NaN                39.2    §  10.8       2.3          -6 NaN
+10                                    NaN     M                 37.8  NaN                33.3  NaN                45.1  NaN                39.4  NaN                36.1    §  10.4      -1.7        -3.3 NaN
+11                     Dos 25 aos 34 anos    HM                 84.4  NaN                82.6  NaN                83.9  NaN                82.3  NaN                  82  NaN   2.6      -2.4        -0.3 NaN
+12                                    NaN     H                 83.6  NaN                  81  NaN                81.5  NaN                  81  NaN                80.5  NaN   3.6      -3.1        -0.5 NaN
+13                                    NaN     M                 85.1  NaN                84.2  NaN                86.4  NaN                83.7  NaN                83.5  NaN   3.4      -1.6        -0.2 NaN
+14                     Dos 35 aos 44 anos    HM                 86.8  NaN                88.4  NaN                  87  NaN                87.5  NaN                86.9  NaN   2.4       0.1        -0.6 NaN
+15                                    NaN     H                 89.1  NaN                92.3  NaN                  91  NaN                  91  NaN                88.3  NaN   2.9      -0.8        -2.7 NaN
+16                                    NaN     M                 84.6  NaN                84.5  NaN                  83  NaN                84.1  NaN                85.5  NaN   2.9       0.9         1.4 NaN
+17                     Dos 45 aos 54 anos    HM                   83  NaN                82.8  NaN                81.1  NaN                82.8  NaN                  83  NaN   2.2         0         0.2 NaN
+18                                    NaN     H                 88.4  NaN                88.5  NaN                85.5  NaN                87.7  NaN                86.8  NaN   2.7      -1.6        -0.9 NaN
+19                                    NaN     M                 77.8  NaN                77.3  NaN                76.8  NaN                  78  NaN                79.4  NaN   3.3       1.6         1.4 NaN
+20                     Dos 55 aos 64 anos    HM                 58.7  NaN                59.1  NaN                58.7  NaN                60.5  NaN                62.5  NaN   3.9       3.8           2 NaN
+21                                    NaN     H                 61.8  NaN                62.9  NaN                62.6  NaN                66.3  NaN                69.4  NaN   4.2       7.6         3.1 NaN
+22                                    NaN     M                 55.6  NaN                55.5  NaN                55.1  NaN                55.1  NaN                  56  NaN   6.2       0.4         0.9 NaN
+23                     Dos 65 aos 89 anos    HM                  7.4    §                 8.1    §                 7.8    §                 8.5    §                 8.1    §  14.1       0.7        -0.4 NaN
+24                                    NaN     H                 12.5    §                12.7    §                11.9    §                11.8    §                10.8    §  15.8      -1.7          -1 NaN
+25                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                 5.8    §                   x  NaN    20         -           - NaN
+26                     Dos 16 aos 64 anos    HM                   72  NaN                71.7  NaN                72.1  NaN                72.8  NaN                72.4  NaN   1.7       0.4        -0.4 NaN
+27                                    NaN     H                   74  NaN                74.6  NaN                73.6  NaN                76.1  NaN                74.9  NaN     2       0.9        -1.2 NaN
+28                                    NaN     M                 69.9  NaN                68.9  NaN                70.5  NaN                69.7  NaN                  70  NaN   2.2       0.1         0.3 NaN
+29      Nível de escolaridade completo \n   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+30              Até ao básico - 3.º ciclo    HM                 45.6  NaN                  46  NaN                44.9  NaN                46.2  NaN                46.1  NaN   2.8       0.5        -0.1 NaN
+31                                    NaN     H                 53.8  NaN                54.2  NaN                52.3  NaN                54.8  NaN                53.9  NaN   3.1       0.1        -0.9 NaN
+32                                    NaN     M                 36.8  NaN                37.4  NaN                  37  NaN                36.9  NaN                37.9  NaN   4.1       1.1           1 NaN
+33            Secundário e pós-secundário    HM                 77.1  NaN                74.6  NaN                  77  NaN                77.1  NaN                75.9  NaN   2.2      -1.2        -1.2 NaN
+34                                    NaN     H                 77.2  NaN                76.1  NaN                77.3  NaN                80.3  NaN                77.7  NaN   2.7       0.5        -2.6 NaN
+35                                    NaN     M                 77.1  NaN                73.3  NaN                76.6  NaN                74.2  NaN                74.3  NaN   3.3      -2.8         0.1 NaN
+36                               Superior    HM                 83.8  NaN                81.5  NaN                83.9  NaN                82.4  NaN                81.6  NaN   2.4      -2.2        -0.8 NaN
+37                                    NaN     H                 82.1  NaN                80.8  NaN                82.9  NaN                78.7  NaN                78.4  NaN   4.1      -3.7        -0.3 NaN
+38                                    NaN     M                 84.7  NaN                81.9  NaN                84.5  NaN                84.6  NaN                83.6  NaN   2.5      -1.1          -1 NaN
+39                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+40  Fonte: INE/SREA, Inquérito ao Empr...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+=== folha 'Quadro 6' (43, 26)
+                                       0     1                    2    3                   4    5                   6    7                   8    9                   10   11    12        13          14  15
+0   Q6. POPULAÇÃO EMPREGADA POR SETOR ...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+1                                  Açores  Sexo  Valores trimestrais  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN  Variação         NaN NaN
+2                                     NaN   NaN   3.º trimestre 2025  NaN  4.º trimestre 2025  NaN  1.º trimestre 2026  NaN  2.º trimestre 2026  NaN  3.º trimestre 2026  NaN   NaN  Homóloga  Trimestral NaN
+3                                     NaN   NaN             milhares  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN  C.V.         %         NaN NaN
+4                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+5                     População empregada    HM                119.7  NaN               119.6  NaN               120.4  NaN               122.1  NaN               121.3  NaN   1.8       1.3        -0.7 NaN
+6                                     NaN     H                 61.8  NaN                62.2  NaN                61.6  NaN                63.6  NaN                62.5  NaN   2.1       1.1        -1.7 NaN
+7                                     NaN     M                 57.9  NaN                57.4  NaN                58.8  NaN                58.5  NaN                58.8  NaN   2.3       1.6         0.5 NaN
+8                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+9   A: Agricultura, produção animal, c...    HM                  8.1    §                 7.9    §                 8.1    §                 7.8    §                 6.8    §  11.6       -16       -12.8 NaN
+10                                    NaN     H                  6.9    §                 6.7    §                 6.7    §                 6.7    §                 5.6    §  11.8     -18.8       -16.4 NaN
+11                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN    24         -           - NaN
+12                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+13  B a F: Indústria, construção, ener...    HM                 20.1  NaN                20.8  NaN                  21  NaN                19.6  NaN                21.4  NaN   5.9       6.5         9.2 NaN
+14                                    NaN     H                 16.4  NaN                16.9  NaN                  17  NaN                16.6  NaN                17.8  NaN   6.1       8.5         7.2 NaN
+15                                    NaN     M                  3.7    §                   4    §                   4    §                   3    §                 3.5    §  15.8      -5.4        16.7 NaN
+16                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+17          C: Indústrias transformadoras    HM                  7.3    §                 8.3    §                 8.2    §                 7.6    §                 9.2  NaN   8.8        26        21.1 NaN
+18                          F: Construção    HM                 10.5  NaN                10.4  NaN                10.4  NaN                10.4  NaN                10.2  NaN   9.6      -2.9        -1.9 NaN
+19                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+20                        G a U: Serviços    HM                 91.5  NaN                90.9  NaN                91.3  NaN                94.7  NaN                93.2  NaN   2.7       1.9        -1.6 NaN
+21                                    NaN     H                 38.5  NaN                38.7  NaN                37.9  NaN                40.4  NaN                  39  NaN   4.1       1.3        -3.5 NaN
+22                                    NaN     M                   53  NaN                52.2  NaN                53.5  NaN                54.3  NaN                54.2  NaN   2.5       2.3        -0.2 NaN
+23                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+24     G: Comércio por grosso e a retalho    HM                 16.9  NaN                18.3  NaN                17.3  NaN                18.8  NaN                18.1  NaN   6.3       7.1        -3.7 NaN
+25                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+26           H: Transportes e armazenagem    HM                  3.9    §                 4.5    §                 4.3    §                 5.1    §                   5    §  14.3      28.2          -2 NaN
+27                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+28  I: Alojamento, restauração e simil...    HM                 12.2    §                10.5    §                11.1    §                11.4  NaN                11.6  NaN   9.8      -4.9         1.8 NaN
+29                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+30  M: Atividades de consultoria, cien...    HM                  3.1    §                 2.8    §                 2.5    §                 2.7    §                 2.1    §  18.6     -32.3       -22.2 NaN
+31                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+32  N: Atividades administrativas e do...    HM                  4.7    §                 3.8    §                 4.4    §                 3.4    §                 3.8    §  14.6     -19.1        11.8 NaN
+33                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+34  O: Administração Pública, Defesa e...    HM                 14.4  NaN                14.9  NaN                15.5  NaN                16.2  NaN                16.2  NaN   8.8      12.5           0 NaN
+35                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+36                            P: Educação    HM                  9.4    §                 8.9    §                 8.8  NaN                 9.3    §                 9.6    §  10.7       2.1         3.2 NaN
+37                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+38  Q: Atividades da saúde humana e ap...    HM                 13.5  NaN                13.5  NaN                14.9  NaN                15.3  NaN                  14  NaN   7.2       3.7        -8.5 NaN
+39                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+40                 S a U: Outros serviços    HM                  9.5    §                 9.1    §                 8.1  NaN                 7.7  NaN                 8.3    §    10     -12.6         7.8 NaN
+41                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+42  Fonte: INE/SREA, Inquérito ao Empr...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+=== folha 'Quadro 6.1' (53, 22)
+                                       0     1                   2    3                   4    5                   6    7     8         9           10  11                12                  13  14                  15
+0   Q6.1. POPULAÇÃO EMPREGADA POR SETO...   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN               NaN                 NaN NaN                 NaN
+1                                  Açores  Sexo                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN  Variação         NaN NaN               NaN                 NaN NaN                 NaN
+2                                     NaN   NaN  1.º trimestre 2026  NaN  2.º trimestre 2026  NaN  3.º trimestre 2026  NaN   NaN  Homóloga  Trimestral NaN  Voltar ao índice  1.º trimestre 2021 NaN  2.º trimestre 2021
+3                                     NaN   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN  C.V.         %         NaN NaN               NaN                 NaN NaN                 NaN
+4                                     NaN   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN               NaN                 NaN NaN                 NaN
+5                     População empregada    HM               120.4  NaN               122.1  NaN               121.3  NaN   1.8         -        -0.7 NaN               NaN                 NaN NaN                 NaN
+6                                     NaN     H                61.6  NaN                63.6  NaN                62.5  NaN   2.1         -        -1.7 NaN               NaN                 NaN NaN                 NaN
+7                                     NaN     M                58.8  NaN                58.5  NaN                58.8  NaN   2.3         -         0.5 NaN               NaN                 NaN NaN                 NaN
+8                                     NaN   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN               NaN                 NaN NaN                 NaN
+9        A: Agricultura, floresta e pesca    HM                 8.1    §                 7.8    §                 6.8    §  11.6         -       -12.8 NaN               NaN                 NaN NaN                 NaN
+10                                    NaN     H                 6.7    §                 6.7    §                 5.6    §  11.8         -       -16.4 NaN               NaN                 NaN NaN                 NaN
+11                                    NaN     M                   x  NaN                   x  NaN                   x  NaN    24         -           - NaN               NaN                 NaN NaN                 NaN
+12                                    NaN   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN               NaN                 NaN NaN                 NaN
+13  B a F: Indústria, construção, ener...    HM                  21  NaN                19.6  NaN                21.4  NaN   5.9         -         9.2 NaN               NaN                 NaN NaN                 NaN
+14                                    NaN     H                  17  NaN                16.6  NaN                17.8  NaN   6.1         -         7.2 NaN               NaN                 NaN NaN                 NaN
+15                                    NaN     M                   4    §                   3    §                 3.5    §  15.8         -        16.7 NaN               NaN                 NaN NaN                 NaN
+16                                    NaN   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN               NaN                 NaN NaN                 NaN
+17          C: Indústrias transformadoras    HM                 8.2    §                 7.6    §                 9.2  NaN   8.8         -        21.1 NaN               NaN                 NaN NaN                 NaN
+18                          F: Construção    HM                10.4  NaN                10.4  NaN                10.2  NaN   9.6         -        -1.9 NaN               NaN                 NaN NaN                 NaN
+19                                    NaN   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN               NaN                 NaN NaN                 NaN
+20                        G a V: Serviços    HM                91.3  NaN                94.7  NaN                93.2  NaN   2.7         -        -1.6 NaN               NaN                 NaN NaN                 NaN
+21                                    NaN     H                37.9  NaN                40.4  NaN                  39  NaN   4.1         -        -3.5 NaN               NaN                 NaN NaN                 NaN
+22                                    NaN     M                53.5  NaN                54.3  NaN                54.2  NaN   2.5         -        -0.2 NaN               NaN                 NaN NaN                 NaN
+23                                    NaN   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN               NaN                 NaN NaN                 NaN
+24     G: Comércio por grosso e a retalho    HM                14.7  NaN                16.5  NaN                15.7  NaN   7.3         -        -4.8 NaN               NaN                 NaN NaN                 NaN
+25                                    NaN   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN               NaN                 NaN NaN                 NaN
+26           H: Transportes e armazenagem    HM                 4.4    §                 5.1    §                 5.1    §  14.1         -           0 NaN               NaN                 NaN NaN                 NaN
+27                                    NaN   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN               NaN                 NaN NaN                 NaN
+28  I: Atividades de alojamento e rest...    HM                11.2    §                11.5  NaN                11.6  NaN   9.8         -         0.9 NaN               NaN                 NaN NaN                 NaN
+29                                    NaN   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN               NaN                 NaN NaN                 NaN
+30  J: Atividades de edição, difusão e...    HM                   x  NaN                   x  NaN                   x  NaN  32.8         -           - NaN               NaN                 NaN NaN                 NaN
+31                                    NaN   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN               NaN                 NaN NaN                 NaN
+32  K: Telecomunicações, programação i...    HM                   x  NaN                   x  NaN                   x  NaN  34.6         -           - NaN               NaN                 NaN NaN                 NaN
+33                                    NaN   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN               NaN                 NaN NaN                 NaN
+34  L: Atividades financeiras e de seg...    HM                   x  NaN                   x  NaN                   x  NaN    31         -           - NaN               NaN                 NaN NaN                 NaN
+35                                    NaN   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN               NaN                 NaN NaN                 NaN
+36             M: Atividades imobiliárias    HM                   x  NaN                   x  NaN                   x  NaN    37         -           - NaN               NaN                 NaN NaN                 NaN
+37                                    NaN   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN               NaN                 NaN NaN                 NaN
+38  N: Atividades de consultoria, cien...    HM                 2.5    §                 2.7    §                 2.1    §  18.6         -       -22.2 NaN               NaN                 NaN NaN                 NaN
+39                                    NaN   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN               NaN                 NaN NaN                 NaN
+40  O: Atividades administrativas e do...    HM                   4    §                 3.3    §                 3.2    §  16.2         -          -3 NaN               NaN                 NaN NaN                 NaN
+41                                    NaN   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN               NaN                 NaN NaN                 NaN
+42  P: Administração pública e defesa;...    HM                15.5  NaN                16.2  NaN                16.2  NaN   8.8         -           0 NaN               NaN                 NaN NaN                 NaN
+43                                    NaN   NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN               NaN                 NaN NaN                 NaN
+44                            Q: Educação    HM                 8.8  NaN                 9.2  NaN                 9.6    §  10.7         -         4.3 NaN               NaN                 NaN NaN                 NaN
+... últimas linhas:
+                                       0    1     2    3     4    5     6    7     8    9    10  11   12   13  14   15
+47                                    NaN  NaN   NaN  NaN   NaN  NaN   NaN  NaN   NaN  NaN  NaN NaN  NaN  NaN NaN  NaN
+48  S: Atividades artísticas, desporti...   HM     x  NaN     x  NaN     x  NaN  25.8  NaN  NaN NaN  NaN  NaN NaN  NaN
+49                                    NaN  NaN   NaN  NaN   NaN  NaN   NaN  NaN   NaN  NaN  NaN NaN  NaN  NaN NaN  NaN
+50                 T a V: Outros serviços   HM  10.8  NaN  10.1  NaN  11.1  NaN   8.8    -  9.9 NaN  NaN  NaN NaN  NaN
+51                                    NaN  NaN   NaN  NaN   NaN  NaN   NaN  NaN   NaN  NaN  NaN NaN  NaN  NaN NaN  NaN
+52  Fonte: INE/SREA, Inquérito ao Empr...  NaN   NaN  NaN   NaN  NaN   NaN  NaN   NaN  NaN  NaN NaN  NaN  NaN NaN  NaN
+=== folha 'Quadro 7' (62, 26)
+                                       0     1                    2    3                   4    5                   6    7                   8    9                   10   11    12        13          14  15
+0   Q7. POPULAÇÃO EMPREGADA POR PROFIS...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+1                                  Açores  Sexo  Valores trimestrais  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN  Variação         NaN NaN
+2                                     NaN   NaN   3.º trimestre 2025  NaN  4.º trimestre 2025  NaN  1.º trimestre 2026  NaN  2.º trimestre 2026  NaN  3.º trimestre 2026  NaN   NaN  Homóloga  Trimestral NaN
+3                                     NaN   NaN             milhares  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN  C.V.         %         NaN NaN
+4                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+5                     População empregada    HM                119.7  NaN               119.6  NaN               120.4  NaN               122.1  NaN               121.3  NaN   1.8       1.3        -0.7 NaN
+6                                     NaN     H                 61.8  NaN                62.2  NaN                61.6  NaN                63.6  NaN                62.5  NaN   2.1       1.1        -1.7 NaN
+7                                     NaN     M                 57.9  NaN                57.4  NaN                58.8  NaN                58.5  NaN                58.8  NaN   2.3       1.6         0.5 NaN
+8                      Profissão (CPP-10)   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+9   1: Representantes do poder legisla...    HM                  4.3    §                 4.7    §                 4.1    §                   4    §                 4.3    §  15.2         0         7.5 NaN
+10                                    NaN     H                  2.4    §                   x  NaN                 2.4    §                 2.3    §                   x  NaN  20.5         -           - NaN
+11                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                 1.7    §                   2    §  19.1         -        17.6 NaN
+12                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+13  2: Especialistas das atividades in...    HM                 18.3  NaN                17.8  NaN                19.7  NaN                19.7  NaN                18.8  NaN   9.7       2.7        -4.6 NaN
+14                                    NaN     H                    6    §                 6.4    §                 6.7    §                 6.6    §                 6.7    §  13.4      11.7         1.5 NaN
+15                                    NaN     M                 12.3  NaN                11.5  NaN                  13  NaN                13.1  NaN                12.1  NaN   9.8      -1.6        -7.6 NaN
+16                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+17  3: Técnicos e profissionais de nív...    HM                 13.6  NaN                15.3  NaN                14.5  NaN                13.9  NaN                14.6  NaN   8.2       7.4           5 NaN
+18                                    NaN     H                  7.3    §                 8.5  NaN                   8  NaN                 7.8  NaN                   8  NaN   9.1       9.6         2.6 NaN
+19                                    NaN     M                  6.2    §                 6.8  NaN                 6.5  NaN                   6    §                 6.6    §  10.8       6.5          10 NaN
+20                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+21             4: Pessoal administrativo     HM                  9.4  NaN                11.6  NaN                10.8  NaN                11.5  NaN                11.5  NaN   7.5      22.3           0 NaN
+22                                    NaN     H                  2.8    §                 3.9    §                 3.3    §                 3.7    §                 4.1    §  13.2      46.4        10.8 NaN
+23                                    NaN     M                  6.6    §                 7.7  NaN                 7.5  NaN                 7.8    §                 7.4  NaN   9.9      12.1        -5.1 NaN
+24                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+25  5: Trabalhadores dos serviços pess...    HM                 27.1  NaN                23.9  NaN                25.5  NaN                26.1  NaN                  24  NaN   5.4     -11.4          -8 NaN
+26                                    NaN     H                 10.1  NaN                 8.7  NaN                   8  NaN                 9.4  NaN                 7.8  NaN   8.4     -22.8         -17 NaN
+27                                    NaN     M                   17  NaN                15.1  NaN                17.5  NaN                16.7  NaN                16.3  NaN   6.6      -4.1        -2.4 NaN
+28                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+29  6: Agricultores e trabalhadores qu...    HM                  8.4    §                 8.1    §                 8.6    §                 8.5    §                 7.2    §  11.2     -14.3       -15.3 NaN
+30                                    NaN     H                  7.2    §                 7.1    §                 7.4    §                 7.6    §                 6.1    §  11.9     -15.3       -19.7 NaN
+31                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  23.5         -           - NaN
+32                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+33  7: Trabalhadores qualificados da i...    HM                 14.6  NaN                14.2  NaN                14.2  NaN                14.3  NaN                15.6  NaN   6.8       6.8         9.1 NaN
+34                                    NaN     H                   13  NaN                12.6  NaN                13.1  NaN                13.2  NaN                14.3  NaN   7.2        10         8.3 NaN
+35                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN    27         -           - NaN
+36                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+37  8: Operadores de instalações e máq...    HM                  6.4    §                 6.7    §                 6.7    §                 7.8    §                 8.1    §  10.6      26.6         3.8 NaN
+38                                    NaN     H                  5.5    §                 5.5    §                 5.7    §                 6.6    §                 6.8    §  11.2      23.6           3 NaN
+39                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  24.6         -           - NaN
+40                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+41      9: Trabalhadores não qualificados    HM                   17  NaN                16.8  NaN                15.9  NaN                15.8  NaN                16.4  NaN   7.6      -3.5         3.8 NaN
+42                                    NaN     H                  6.8    §                 6.9    §                 6.5    §                   6    §                 5.9    §  10.8     -13.2        -1.7 NaN
+43                                    NaN     M                 10.2  NaN                 9.9  NaN                 9.4  NaN                 9.7  NaN                10.6  NaN   9.8       3.9         9.3 NaN
+44                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+... últimas linhas:
+                                       0    1    2    3    4    5    6    7    8    9    10   11    12   13   14  15
+56                                    NaN    M    x  NaN    x  NaN    x  NaN    x  NaN    x  NaN  23.7    -    - NaN
+57  Trabalhadores familiares não remun...   HM    x  NaN    x  NaN    x  NaN    x  NaN    x  NaN  43.4    -    - NaN
+58                                    NaN    H    x  NaN    x  NaN    x  NaN    x  NaN    x  NaN  49.9    -    - NaN
+59                                    NaN    M    x  NaN    0  NaN    x  NaN    x  NaN    x  NaN  58.2    -    - NaN
+60                                    NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN   NaN  NaN  NaN NaN
+61  Fonte: INE/SREA, Inquérito ao Empr...  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN   NaN  NaN  NaN NaN
+=== folha 'Quadro 8' (40, 26)
+                                       0     1                    2    3                   4    5                   6    7                   8    9                   10   11    12        13          14  15
+0   Q8. POPULAÇÃO EMPREGADA TOTAL E PO...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+1                                  Açores  Sexo  Valores trimestrais  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN  Variação         NaN NaN
+2                                     NaN   NaN   3.º trimestre 2025  NaN  4.º trimestre 2025  NaN  1.º trimestre 2026  NaN  2.º trimestre 2026  NaN  3.º trimestre 2026  NaN   NaN  Homóloga  Trimestral NaN
+3                                     NaN   NaN             milhares  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN  C.V.         %         NaN NaN
+4                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+5                     População empregada    HM                119.7  NaN               119.6  NaN               120.4  NaN               122.1  NaN               121.3  NaN   1.8       1.3        -0.7 NaN
+6                                     NaN     H                 61.8  NaN                62.2  NaN                61.6  NaN                63.6  NaN                62.5  NaN   2.1       1.1        -1.7 NaN
+7                                     NaN     M                 57.9  NaN                57.4  NaN                58.8  NaN                58.5  NaN                58.8  NaN   2.3       1.6         0.5 NaN
+8                        A tempo completo    HM                  111  NaN               110.5  NaN                 111  NaN               113.6  NaN               112.1  NaN   1.9         1        -1.3 NaN
+9                                     NaN     H                 59.2  NaN                59.4  NaN                58.3  NaN                60.8  NaN                59.9  NaN   2.3       1.2        -1.5 NaN
+10                                    NaN     M                 51.8  NaN                51.2  NaN                52.6  NaN                52.8  NaN                52.2  NaN   2.7       0.8        -1.1 NaN
+11                        A tempo parcial    HM                  8.7  NaN                 9.1  NaN                 9.5  NaN                 8.5  NaN                 9.3  NaN   9.6       6.9         9.4 NaN
+12                                    NaN     H                  2.6    §                 2.9    §                 3.3    §                 2.9    §                 2.6    §  17.3         0       -10.3 NaN
+13                                    NaN     M                  6.1    §                 6.2    §                 6.2    §                 5.6  NaN                 6.6    §  11.3       8.2        17.9 NaN
+14                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+15      Trabalhadores por conta de outrem    HM                103.8  NaN               104.3  NaN               104.6  NaN               107.5  NaN               106.3  NaN   1.9       2.4        -1.1 NaN
+16                                    NaN     H                 51.1  NaN                51.8  NaN                50.5  NaN                52.8  NaN                52.1  NaN   2.6         2        -1.3 NaN
+17                                    NaN     M                 52.6  NaN                52.5  NaN                  54  NaN                54.6  NaN                54.2  NaN   2.2         3        -0.7 NaN
+18                       A tempo completo    HM                 98.2  NaN                  98  NaN                98.5  NaN               101.4  NaN                99.6  NaN   2.1       1.4        -1.8 NaN
+19                                    NaN     H                 50.1  NaN                50.6  NaN                49.4  NaN                51.3  NaN                50.7  NaN   2.6       1.2        -1.2 NaN
+20                                    NaN     M                 48.1  NaN                47.4  NaN                49.2  NaN                50.1  NaN                48.9  NaN   2.8       1.7        -2.4 NaN
+21                        A tempo parcial    HM                  5.6    §                 6.3    §                   6    §                   6    §                 6.7    §  11.9      19.6        11.7 NaN
+22                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  24.7         -           - NaN
+23                                    NaN     M                  4.5    §                 5.1    §                 4.9    §                 4.5    §                 5.3    §  12.3      17.8        17.8 NaN
+24           Tipo de contrato de trabalho   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+25                              Sem termo    HM                 90.2  NaN                90.7  NaN                89.1  NaN                91.8  NaN                91.1  NaN   2.3         1        -0.8 NaN
+26                                    NaN     H                 44.5  NaN                45.5  NaN                43.6  NaN                44.8  NaN                44.6  NaN     3       0.2        -0.4 NaN
+27                                    NaN     M                 45.7  NaN                45.2  NaN                45.5  NaN                  47  NaN                46.6  NaN   2.7         2        -0.9 NaN
+28                             Com termo     HM                 11.7  NaN                10.7  NaN                12.2  NaN                12.6  NaN                12.1  NaN   8.9       3.4          -4 NaN
+29                                    NaN     H                  5.4    §                 4.7    §                 5.4    §                   6    §                 6.2    §    14      14.8         3.3 NaN
+30                                    NaN     M                  6.4  NaN                   6    §                 6.8    §                 6.5    §                   6    §  10.6      -6.3        -7.7 NaN
+31                             Outro tipo    HM                  1.8    §                 2.9    §                 3.2    §                 3.1    §                   3    §  18.9      66.7        -3.2 NaN
+32                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   2    §                   x  NaN  23.2         -           - NaN
+33                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  23.7         -           - NaN
+34                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+35  Subemprego de trabalhadores a temp...    HM                  1.8    §                   x  NaN                 1.8    §                   x  NaN                   x  NaN  24.4         -           - NaN
+36                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  45.3         -           - NaN
+37                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  24.1         -           - NaN
+38                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+39  Fonte: INE/SREA, Inquérito ao Empr...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+=== folha 'Quadro 9' (38, 26)
+                                       0     1                    2    3                   4    5                   6    7                   8    9                   10   11     12        13          14  15
+0   Q9. POPULAÇÃO DESEMPREGADA POR GRU...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN    NaN       NaN         NaN NaN
+1                                  Açores  Sexo  Valores trimestrais  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN    NaN  Variação         NaN NaN
+2                                     NaN   NaN   3.º trimestre 2025  NaN  4.º trimestre 2025  NaN  1.º trimestre 2026  NaN  2.º trimestre 2026  NaN  3.º trimestre 2026  NaN    NaN  Homóloga  Trimestral NaN
+3                                     NaN   NaN             milhares  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   C.V.         %         NaN NaN
+4                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN    NaN       NaN         NaN NaN
+5                 População desempregada     HM                    6    §                 6.4    §                 6.9    §                 6.5    §                 5.5    §   12.5      -8.3       -15.4 NaN
+6                                     NaN     H                  3.4    §                 3.8    §                 4.5    §                 3.2    §                 2.8    §   17.3     -17.6       -12.5 NaN
+7                                     NaN     M                  2.6    §                 2.6    §                 2.4    §                 3.3    §                 2.8    §     18       7.7       -15.2 NaN
+8                      Dos 16 aos 24 anos    HM                    x  NaN                 2.2    §                   x  NaN                   x  NaN                 2.1    §   17.5         -           - NaN
+9                                     NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   24.4         -           - NaN
+10                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   30.4         -           - NaN
+11                     Dos 25 aos 34 anos    HM                    x  NaN                   x  NaN                   x  NaN                 1.8    §                   x  NaN   21.5         -           - NaN
+12                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   27.2         -           - NaN
+13                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   35.1         -           - NaN
+14                     Dos 35 aos 44 anos    HM                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   37.2         -           - NaN
+15                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   61.9         -           - NaN
+16                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   38.7         -           - NaN
+17                     Dos 45 aos 54 anos    HM                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   37.9         -           - NaN
+18                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   51.4         -           - NaN
+19                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN     59         -           - NaN
+20                     Dos 55 aos 74 anos    HM                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   42.5         -           - NaN
+21                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  101.7         -           - NaN
+22                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   41.3         -           - NaN
+23                     Dos 16 aos 64 anos    HM                    6    §                 6.3    §                 6.8    §                 6.5    §                 5.4    §   12.4       -10       -16.9 NaN
+24                                    NaN     H                  3.4    §                 3.7    §                 4.4    §                 3.2    §                 2.8    §   17.3     -17.6       -12.5 NaN
+25                                    NaN     M                  2.6    §                 2.6    §                 2.4    §                 3.2    §                 2.6    §   18.2         0       -18.8 NaN
+26         Nível de escolaridade completo   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN    NaN       NaN         NaN NaN
+27              Até ao básico - 3.º ciclo    HM                    x  NaN                 3.3    §                   4    §                 3.3    §                   3    §   16.5         -        -9.1 NaN
+28                                    NaN     H                  1.9    §                   x  NaN                 2.8    §                   x  NaN                   x  NaN   24.6         -           - NaN
+29                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   22.3         -           - NaN
+30            Secundário e pós-secundário    HM                    x  NaN                   x  NaN                 2.3    §                 2.4    §                   x  NaN   20.4         -           - NaN
+31                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN     29         -           - NaN
+32                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   31.6         -           - NaN
+33                               Superior    HM                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   38.2         -           - NaN
+34                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   45.7         -           - NaN
+35                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   71.7         -           - NaN
+36                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN    NaN       NaN         NaN NaN
+37  Fonte: INE/SREA, Inquérito ao Empr...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN    NaN       NaN         NaN NaN
+=== folha 'Quadro 10' (38, 26)
+                                       0     1                    2    3                   4    5                   6    7                   8    9                   10   11     12        13          14  15
+0   Q10. TAXA DE DESEMPREGO POR GRUPO ...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN    NaN       NaN         NaN NaN
+1                                  Açores  Sexo  Valores trimestrais  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN    NaN  Variação         NaN NaN
+2                                     NaN   NaN   3.º trimestre 2025  NaN  4.º trimestre 2025  NaN  1.º trimestre 2026  NaN  2.º trimestre 2026  NaN  3.º trimestre 2026  NaN    NaN  Homóloga  Trimestral NaN
+3                                     NaN   NaN                    %  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   C.V.      p.p.         NaN NaN
+4                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN    NaN       NaN         NaN NaN
+5                      Taxa de desemprego    HM                  4.8    §                 5.1    §                 5.4    §                   5    §                 4.3    §   12.7      -0.5        -0.7 NaN
+6                                     NaN     H                  5.2    §                 5.8    §                 6.8    §                 4.8    §                 4.2    §   17.4        -1        -0.6 NaN
+7                                     NaN     M                  4.3    §                 4.3    §                   4    §                 5.3    §                 4.5    §   18.2       0.2        -0.8 NaN
+8                      Dos 16 aos 24 anos    HM                 15.5    §                19.5    §                   x  NaN                   x  NaN                18.4    §   16.2       2.9           - NaN
+9                                     NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   23.8         -           - NaN
+10                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   28.6         -           - NaN
+11                     Dos 25 aos 34 anos    HM                    x  NaN                   x  NaN                   x  NaN                 6.6    §                   x  NaN   21.5         -           - NaN
+12                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   26.9         -           - NaN
+13                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN     35         -           - NaN
+14                     Dos 35 aos 44 anos    HM                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   37.3         -           - NaN
+15                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   62.2         -           - NaN
+16                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   38.7         -           - NaN
+17                     Dos 45 aos 54 anos    HM                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN     38         -           - NaN
+18                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   51.6         -           - NaN
+19                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   58.8         -           - NaN
+20                     Dos 55 aos 74 anos    HM                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   42.3         -           - NaN
+21                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  101.8         -           - NaN
+22                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   41.1         -           - NaN
+23                     Dos 16 aos 64 anos    HM                  4.9    §                 5.2    §                 5.5    §                 5.2    §                 4.4    §   12.6      -0.5        -0.8 NaN
+24                                    NaN     H                  5.4    §                 5.9    §                 6.9    §                   5    §                 4.4    §   17.3        -1        -0.6 NaN
+25                                    NaN     M                  4.3    §                 4.4    §                 4.1    §                 5.3    §                 4.4    §   18.4       0.1        -0.9 NaN
+26         Nível de escolaridade completo   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN    NaN       NaN         NaN NaN
+27              Até ao básico - 3.º ciclo    HM                    x  NaN                 5.5    §                 6.7    §                 5.5    §                 4.9    §   16.4         -        -0.6 NaN
+28                                    NaN     H                  5.2    §                   x  NaN                 7.6    §                   x  NaN                   x  NaN   23.9         -           - NaN
+29                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                 6.7    §                   x  NaN     22         -           - NaN
+30            Secundário e pós-secundário    HM                  5.3    §                   x  NaN                 5.8    §                 5.8    §                   x  NaN     20         -           - NaN
+31                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN     28         -           - NaN
+32                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   31.2         -           - NaN
+33                               Superior    HM                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   36.8         -           - NaN
+34                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   42.1         -           - NaN
+35                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN   72.1         -           - NaN
+36                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN    NaN       NaN         NaN NaN
+37  Fonte: INE/SREA, Inquérito ao Empr...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN    NaN       NaN         NaN NaN
+=== folha 'Quadro 11' (24, 26)
+                                       0     1                    2    3                   4    5                   6    7                   8    9                   10   11    12        13          14  15
+0   Q11. POPULAÇÃO DESEMPREGADA POR CO...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+1                                  Açores  Sexo  Valores trimestrais  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN  Variação         NaN NaN
+2                                     NaN   NaN   3.º trimestre 2025  NaN  4.º trimestre 2025  NaN  1.º trimestre 2026  NaN  2.º trimestre 2026  NaN  3.º trimestre 2026  NaN   NaN  Homóloga  Trimestral NaN
+3                                     NaN   NaN             milhares  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN  C.V.         %         NaN NaN
+4                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+5                  População desempregada    HM                    6    §                 6.4    §                 6.9    §                 6.5    §                 5.5    §  12.5      -8.3       -15.4 NaN
+6                                     NaN     H                  3.4    §                 3.8    §                 4.5    §                 3.2    §                 2.8    §  17.3     -17.6       -12.5 NaN
+7                                     NaN     M                  2.6    §                 2.6    §                 2.4    §                 3.3    §                 2.8    §    18       7.7       -15.2 NaN
+8              Por condição no desemprego   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+9                À procura de 1.º emprego    HM                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  25.7         -           - NaN
+10                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  34.7         -           - NaN
+11                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  44.2         -           - NaN
+12             À procura de novo emprego     HM                  4.9    §                 5.4    §                 5.6    §                 5.4    §                 4.4    §  14.3     -10.2       -18.5 NaN
+13                                    NaN     H                  2.9    §                 3.1    §                 3.6    §                 2.5    §                 2.1    §  19.2     -27.6         -16 NaN
+14                                    NaN     M                    x  NaN                 2.3    §                   2    §                 2.9    §                   x  NaN  20.8         -           - NaN
+15              Por duração do desemprego   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+16                          Curta duração    HM                  3.4    §                 3.9    §                 4.6    §                 4.4    §                 3.2    §  16.4      -5.9       -27.3 NaN
+17                         (Até 11 meses)     H                    x  NaN                   x  NaN                 2.6    §                   x  NaN                   x  NaN  26.4         -           - NaN
+18                                    NaN     M                    x  NaN                   x  NaN                   2    §                 2.3    §                   x  NaN  21.7         -           - NaN
+19                          Longa duração    HM                  2.6    §                 2.5    §                 2.3    §                 2.1    §                   x  NaN  21.3         -           - NaN
+20                      (12 e mais meses)     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  26.8         -           - NaN
+21                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  29.9         -           - NaN
+22                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+23  Fonte: INE/SREA, Inquérito ao Empr...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+=== folha 'Quadro 12' (57, 26)
+                                       0     1                    2    3                   4    5                   6    7                   8    9                   10   11    12        13          14  15
+0                  Q12. POPULAÇÃO INATIVA   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+1                                  Açores  Sexo  Valores trimestrais  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN  Variação         NaN NaN
+2                                     NaN   NaN   3.º trimestre 2025  NaN  4.º trimestre 2025  NaN  1.º trimestre 2026  NaN  2.º trimestre 2026  NaN  3.º trimestre 2026  NaN   NaN  Homóloga  Trimestral NaN
+3                                     NaN   NaN             milhares  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN  C.V.         %         NaN NaN
+4                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+5                       População inativa    HM                116.6  NaN               116.6  NaN               115.8  NaN               114.9  NaN                 117  NaN   1.7       0.3         1.8 NaN
+6                                     NaN     H                 52.9  NaN                52.1  NaN                52.5  NaN                51.8  NaN                53.6  NaN   2.3       1.3         3.5 NaN
+7                                     NaN     M                 63.8  NaN                64.5  NaN                63.3  NaN                63.1  NaN                63.4  NaN   1.9      -0.6         0.5 NaN
+8                        Menos de 16 anos    HM                   36  NaN                35.9  NaN                35.8  NaN                35.6  NaN                35.4  NaN     -      -1.7        -0.6 NaN
+9                                     NaN     H                 18.5  NaN                18.4  NaN                18.4  NaN                18.3  NaN                18.2  NaN     -      -1.6        -0.5 NaN
+10                                    NaN     M                 17.5  NaN                17.5  NaN                17.4  NaN                17.3  NaN                17.2  NaN     -      -1.7        -0.6 NaN
+11                     Dos 16 aos 24 anos    HM                   14  NaN                  14  NaN                12.4  NaN                12.9  NaN                13.5  NaN   5.1      -3.6         4.7 NaN
+12                                    NaN     H                  7.1  NaN                 6.5  NaN                 6.5  NaN                 6.1  NaN                 6.5  NaN   8.1      -8.5         6.6 NaN
+13                                    NaN     M                  6.9  NaN                 7.5  NaN                 5.9  NaN                 6.8  NaN                   7  NaN     7       1.4         2.9 NaN
+14                     Dos 25 aos 34 anos    HM                  3.1    §                 3.6    §                 3.4    §                 3.6    §                 3.7    §  15.1      19.4         2.8 NaN
+15                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  20.2         -           - NaN
+16                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN    20         -           - NaN
+17                     Dos 35 aos 44 anos    HM                  3.3    §                   x  NaN                 3.3    §                 2.9    §                 3.8    §    17      15.2          31 NaN
+18                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  21.8         -           - NaN
+19                                    NaN     M                    x  NaN                   x  NaN                 2.6    §                 1.8    §                   2    §  19.4         -        11.1 NaN
+20                     Dos 45 aos 54 anos    HM                  5.7    §                 5.6    §                 6.2    §                 5.7    §                 6.2    §  11.1       8.8         8.8 NaN
+21                                    NaN     H                  1.9    §                 1.5    §                   2    §                   x  NaN                 2.3    §  18.4      21.1           - NaN
+22                                    NaN     M                  3.8    §                 4.1    §                 4.3    §                   4    §                 3.9    §  13.3       2.6        -2.5 NaN
+23                     Dos 55 aos 64 anos    HM                 13.4  NaN                13.4  NaN                13.2  NaN                12.6  NaN                12.3  NaN   6.7      -8.2        -2.4 NaN
+24                                    NaN     H                  5.9  NaN                 5.8  NaN                 5.9  NaN                 5.3  NaN                   5  NaN   9.7     -15.3        -5.7 NaN
+25                                    NaN     M                  7.5  NaN                 7.6  NaN                 7.4  NaN                 7.4  NaN                 7.3  NaN   8.1      -2.7        -1.4 NaN
+26                     Dos 65 aos 89 anos    HM                 39.5  NaN                39.5  NaN                39.8  NaN                39.9  NaN                40.4  NaN   1.2       2.3         1.3 NaN
+27                                    NaN     H                 16.5  NaN                16.6  NaN                16.8  NaN                17.1  NaN                17.5  NaN   1.9       6.1         2.3 NaN
+28                                    NaN     M                   23  NaN                22.8  NaN                  23  NaN                22.8  NaN                22.9  NaN   1.3      -0.4         0.4 NaN
+29                     Dos 16 aos 64 anos    HM                 39.4  NaN                39.5  NaN                38.5  NaN                37.7  NaN                39.5  NaN   4.7       0.3         4.8 NaN
+30                                    NaN     H                 17.4  NaN                16.6  NaN                16.9  NaN                  16  NaN                17.5  NaN   6.4       0.6         9.4 NaN
+31                                    NaN     M                   22  NaN                22.9  NaN                21.7  NaN                21.7  NaN                  22  NaN   5.3         0         1.4 NaN
+32  População inativa                 ...    HM                 80.6  NaN                80.7  NaN                  80  NaN                79.3  NaN                81.6  NaN   2.4       1.2         2.9 NaN
+33                       (16 e mais anos)     H                 34.4  NaN                33.6  NaN                34.1  NaN                33.6  NaN                35.4  NaN   3.5       2.9         5.4 NaN
+34                                    NaN     M                 46.2  NaN                47.1  NaN                45.9  NaN                45.7  NaN                46.2  NaN   2.6         0         1.1 NaN
+35         Estudante (dos 16 aos 89 anos)    HM                 12.5  NaN                13.6  NaN                11.7  NaN                12.7  NaN                12.7  NaN   5.7       1.6           0 NaN
+36                                    NaN     H                  6.1  NaN                 6.4  NaN                 5.7  NaN                   6  NaN                 6.2  NaN   8.4       1.6         3.3 NaN
+37                                    NaN     M                  6.4  NaN                 7.2  NaN                 5.9  NaN                 6.7  NaN                 6.5  NaN   7.2       1.6          -3 NaN
+38        Doméstico  (dos 16 aos 89 anos)    HM                 13.7  NaN                13.4  NaN                  14  NaN                13.1  NaN                13.7  NaN   8.7         0         4.6 NaN
+39                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  73.3         -           - NaN
+40                                    NaN     M                 13.6  NaN                13.1  NaN                13.9  NaN                12.9  NaN                13.5  NaN   8.9      -0.7         4.7 NaN
+41         Reformado (dos 16 aos 89 anos)    HM                 33.3  NaN                33.1  NaN                33.8  NaN                33.9  NaN                33.8  NaN   2.9       1.5        -0.3 NaN
+42                                    NaN     H                 17.5  NaN                17.4  NaN                17.8  NaN                17.9  NaN                18.3  NaN   2.8       4.6         2.2 NaN
+43                                    NaN     M                 15.8  NaN                15.7  NaN                  16  NaN                  16  NaN                15.6  NaN   4.8      -1.3        -2.5 NaN
+44         Outro inativo (16 e mais anos)    HM                 21.1  NaN                20.6  NaN                20.5  NaN                19.6  NaN                21.4  NaN   6.2       1.4         9.2 NaN
+... últimas linhas:
+                                       0    1    2    3    4    5    6    7    8    9    10   11    12   13   14  15
+51                                    NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN   NaN  NaN  NaN NaN
+52  Inativos disponíveis, mas que não ...   HM  3.7    §    x  NaN    3    §  2.6    §    x  NaN  20.9    -    - NaN
+53                                    NaN    H    x  NaN    x  NaN    x  NaN    x  NaN    x  NaN  29.3    -    - NaN
+54                                    NaN    M    x  NaN    x  NaN  1.8    §    x  NaN    x  NaN  23.6    -    - NaN
+55                                    NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN   NaN  NaN  NaN NaN
+56  Fonte: INE/SREA, Inquérito ao Empr...  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN   NaN  NaN  NaN NaN
+=== folha 'Quadro 13' (10, 26)
+                                      0     1                    2   3                   4   5                   6   7                   8   9                   10  11    12        13          14  15
+0               Q13. TAXA DE INATIVIDADE   NaN                  NaN NaN                 NaN NaN                 NaN NaN                 NaN NaN                 NaN NaN   NaN       NaN         NaN NaN
+1                                 Açores  Sexo  Valores trimestrais NaN                 NaN NaN                 NaN NaN                 NaN NaN                 NaN NaN   NaN  Variação         NaN NaN
+2                                    NaN   NaN   3.º trimestre 2025 NaN  4.º trimestre 2025 NaN  1.º trimestre 2026 NaN  2.º trimestre 2026 NaN  3.º trimestre 2026 NaN   NaN  Homóloga  Trimestral NaN
+3                                    NaN   NaN                    % NaN                 NaN NaN                 NaN NaN                 NaN NaN                 NaN NaN  C.V.      p.p.         NaN NaN
+4                                    NaN   NaN                  NaN NaN                 NaN NaN                 NaN NaN                 NaN NaN                 NaN NaN   NaN       NaN         NaN NaN
+5  Taxa de inatividade               ...    HM                 39.1 NaN                  39 NaN                38.6 NaN                38.1 NaN                39.1 NaN   2.4         0           1 NaN
+6                       (16 e mais anos)     H                 34.5 NaN                33.7 NaN                  34 NaN                33.4 NaN                35.2 NaN   3.5       0.7         1.8 NaN
+7                                    NaN     M                 43.3 NaN                  44 NaN                42.8 NaN                42.6 NaN                42.9 NaN   2.6      -0.4         0.3 NaN
+8                                    NaN   NaN                  NaN NaN                 NaN NaN                 NaN NaN                 NaN NaN                 NaN NaN   NaN       NaN         NaN NaN
+9  Fonte: INE/SREA, Inquérito ao Empr...   NaN                  NaN NaN                 NaN NaN                 NaN NaN                 NaN NaN                 NaN NaN   NaN       NaN         NaN NaN
+=== folha 'Quadro 14' (22, 26)
+                                       0     1                    2    3                   4    5                   6    7                   8    9                   10   11    12        13          14  15
+0   Q14. SUBUTILIZAÇÃO DO TRABALHO POR...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+1                                  Açores  Sexo  Valores trimestrais  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN  Variação         NaN NaN
+2                                     NaN   NaN   3.º trimestre 2025  NaN  4.º trimestre 2025  NaN  1.º trimestre 2026  NaN  2.º trimestre 2026  NaN  3.º trimestre 2026  NaN   NaN  Homóloga  Trimestral NaN
+3                                     NaN   NaN             milhares  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN  C.V.         %         NaN NaN
+4                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+5               Subutilização do trabalho    HM                 12.1  NaN                11.5    §                12.1  NaN                11.3  NaN                  10    §  10.9     -17.4       -11.5 NaN
+6                                     NaN     H                  6.1    §                 5.9    §                 6.5    §                 5.6    §                 4.4    §  15.3     -27.9       -21.4 NaN
+7                                     NaN     M                    6    §                 5.6    §                 5.6    §                 5.7    §                 5.6    §  13.5      -6.7        -1.8 NaN
+8                 População desempregada     HM                    6    §                 6.4    §                 6.9    §                 6.5    §                 5.5    §  12.5      -8.3       -15.4 NaN
+9                                     NaN     H                  3.4    §                 3.8    §                 4.5    §                 3.2    §                 2.8    §  17.3     -17.6       -12.5 NaN
+10                                    NaN     M                  2.6    §                 2.6    §                 2.4    §                 3.3    §                 2.8    §    18       7.7       -15.2 NaN
+11  Subemprego de trabalhadores a temp...    HM                  1.8    §                   x  NaN                 1.8    §                   x  NaN                   x  NaN  24.4         -           - NaN
+12                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  45.3         -           - NaN
+13                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  24.1         -           - NaN
+14  Inativos à procura de emprego mas ...    HM                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  38.6         -           - NaN
+15                                    NaN     H                    x  NaN                   x  NaN                   0  NaN                   x  NaN                   x  NaN  56.5         -           - NaN
+16                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  51.6         -           - NaN
+17  Inativos disponíveis mas que não p...    HM                  3.7    §                   x  NaN                   3    §                 2.6    §                   x  NaN  20.9         -           - NaN
+18                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  29.3         -           - NaN
+19                                    NaN     M                    x  NaN                   x  NaN                 1.8    §                   x  NaN                   x  NaN  23.6         -           - NaN
+20                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+21  Fonte: INE/SREA, Inquérito ao Empr...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+=== folha 'Quadro 15' (13, 26)
+                                       0     1                    2    3                   4    5                   6    7                   8    9                   10   11    12        13          14  15
+0   Q15. TAXA SUBUTILIZAÇÃO DO TRABALH...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+1                                  Açores  Sexo  Valores trimestrais  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN  Variação         NaN NaN
+2                                     NaN   NaN   3.º trimestre 2025  NaN  4.º trimestre 2025  NaN  1.º trimestre 2026  NaN  2.º trimestre 2026  NaN  3.º trimestre 2026  NaN   NaN  Homóloga  Trimestral NaN
+3                                     NaN   NaN                    %  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN  C.V.      p.p.         NaN NaN
+4                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+5                      Taxa de desemprego    HM                  4.8    §                 5.1    §                 5.4    §                   5    §                 4.3    §  12.7      -0.5        -0.7 NaN
+6                                     NaN     H                  5.2    §                 5.8    §                 6.8    §                 4.8    §                 4.2    §  17.4        -1        -0.6 NaN
+7                                     NaN     M                  4.3    §                 4.3    §                   4    §                 5.3    §                 4.5    §  18.2       0.2        -0.8 NaN
+8       Taxa de subutilização do trabalho    HM                  9.3  NaN                 8.9    §                 9.2  NaN                 8.6  NaN                 7.8    §  10.8      -1.5        -0.8 NaN
+9                                     NaN     H                    9    §                 8.7    §                 9.6    §                 8.2    §                 6.6    §  15.1      -2.4        -1.6 NaN
+10                                    NaN     M                  9.6    §                   9    §                 8.8    §                   9    §                   9    §  13.4      -0.6           0 NaN
+11                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+12  Fonte: INE/SREA, Inquérito ao Empr...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+=== folha 'Quadro 16' (37, 26)
+                                       0     1                    2    3                   4    5                   6    7                   8    9                   10   11    12        13          14  15
+0   Q16. JOVENS COM IDADE DOS 16 AOS 3...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+1                                  Açores  Sexo  Valores trimestrais  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN  Variação         NaN NaN
+2                                     NaN   NaN   3.º trimestre 2025  NaN  4.º trimestre 2025  NaN  1.º trimestre 2026  NaN  2.º trimestre 2026  NaN  3.º trimestre 2026  NaN   NaN  Homóloga  Trimestral NaN
+3                                     NaN   NaN             milhares  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN  C.V.         %         NaN NaN
+4                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+5                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+6                                   Total    HM                  7.6    §                 7.8  NaN                 8.2    §                 7.2    §                 8.4    §  10.1      10.5        16.7 NaN
+7                                     NaN     H                  4.1    §                 4.3    §                 4.9    §                   4    §                 4.4    §  13.5       7.3          10 NaN
+8                                     NaN     M                  3.5    §                 3.4    §                 3.3    §                 3.2    §                 4.1    §  14.7      17.1        28.1 NaN
+9                      Dos 16 aos 19 anos    HM                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN    37         -           - NaN
+10                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  43.6         -           - NaN
+11                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  51.6         -           - NaN
+12                     Dos 20 aos 24 anos    HM                  3.1    §                   x  NaN                 2.9    §                   x  NaN                   3    §  14.5      -3.2           - NaN
+13                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  22.8         -           - NaN
+14                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  24.7         -           - NaN
+15                     Dos 25 aos 34 anos    HM                    4    §                 4.1    §                 3.9    §                 4.5    §                 4.6    §  13.8        15         2.2 NaN
+16                                    NaN     H                  2.2    §                 2.2    §                 2.2    §                 2.5    §                 2.5    §  16.6      13.6           0 NaN
+17                                    NaN     M                  1.8    §                 1.9    §                   x  NaN                   x  NaN                 2.1    §  19.2      16.7           - NaN
+18         Nível de escolaridade completo   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+19              Até ao básico - 3.º ciclo    HM                  4.6    §                 4.5    §                 5.2    §                 4.5    §                 5.2    §    14        13        15.6 NaN
+20                                    NaN     H                  2.8    §                 2.8    §                 3.5    §                 2.5    §                   3    §  18.5       7.1          20 NaN
+21                                    NaN     M                  1.8    §                 1.7    §                 1.7    §                   2    §                 2.2    §  19.5      22.2          10 NaN
+22            Secundário e pós-secundário    HM                    x  NaN                   3    §                 2.5    §                 2.2    §                 2.7    §  19.5         -        22.7 NaN
+23                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  27.5         -           - NaN
+24                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  25.7         -           - NaN
+25                               Superior    HM                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  37.1         -           - NaN
+26                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  45.7         -           - NaN
+27                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  70.3         -           - NaN
+28            Condição perante o trabalho   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+29                          Desempregados    HM                  2.7    §                 3.2    §                 3.4    §                 2.8    §                 3.5    §  15.6      29.6          25 NaN
+30                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  22.7         -           - NaN
+31                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  23.3         -           - NaN
+32                               Inativos    HM                  4.9    §                 4.6    §                 4.7    §                 4.4    §                 4.9    §  14.4         0        11.4 NaN
+33                                    NaN     H                  2.6    §                 2.2    §                 2.7    §                 2.3    §                 2.5    §  19.2      -3.8         8.7 NaN
+34                                    NaN     M                  2.3    §                 2.3    §                   2    §                   x  NaN                 2.4    §  18.6       4.3           - NaN
+35                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+36  Fonte: INE/SREA, Inquérito ao Empr...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+=== folha 'Quadro 17' (37, 26)
+                                       0     1                    2    3                   4    5                   6    7                   8    9                   10   11    12        13          14  15
+0   Q17. JOVENS COM IDADE DOS 16 AOS 3...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+1                                  Açores  Sexo  Valores trimestrais  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN  Variação         NaN NaN
+2                                     NaN   NaN   3.º trimestre 2025  NaN  4.º trimestre 2025  NaN  1.º trimestre 2026  NaN  2.º trimestre 2026  NaN  3.º trimestre 2026  NaN   NaN  Homóloga  Trimestral NaN
+3                                     NaN   NaN                    %  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN  C.V.      p.p.         NaN NaN
+4                                     NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+5                                    Taxa   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+6                                   Total    HM                 13.8    §                14.1  NaN                14.7    §                12.9    §                15.2    §  10.1       1.4         2.3 NaN
+7                                     NaN     H                 14.8    §                15.7    §                17.5    §                14.2    §                15.7    §  13.5       0.9         1.5 NaN
+8                                     NaN     M                 12.7    §                12.5    §                11.9    §                11.7    §                14.7    §  14.7         2           3 NaN
+9                      Dos 16 aos 19 anos    HM                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN    37         -           - NaN
+10                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  43.6         -           - NaN
+11                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  51.6         -           - NaN
+12                     Dos 20 aos 24 anos    HM                 21.4    §                   x  NaN                20.1    §                   x  NaN                21.1    §  14.5      -0.3           - NaN
+13                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  22.8         -           - NaN
+14                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  24.7         -           - NaN
+15                     Dos 25 aos 34 anos    HM                 13.3    §                13.8    §                12.9    §                14.7    §                15.2    §  13.8       1.9         0.5 NaN
+16                                    NaN     H                 14.4    §                  15    §                14.2    §                16.3    §                16.7    §  16.6       2.3         0.4 NaN
+17                                    NaN     M                 12.2    §                12.6    §                   x  NaN                   x  NaN                13.8    §  19.2       1.6           - NaN
+18         Nível de escolaridade completo   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+19              Até ao básico - 3.º ciclo    HM                 20.7    §                21.4    §                23.4  NaN                  21    §                23.8    §    12       3.1         2.8 NaN
+20                                    NaN     H                 21.6    §                22.6    §                  27    §                20.2    §                23.5    §  16.7       1.9         3.3 NaN
+21                                    NaN     M                 19.5    §                19.8    §                18.3    §                22.1    §                24.4    §  15.9       4.9         2.3 NaN
+22            Secundário e pós-secundário    HM                  9.7    §                12.2    §                10.7    §                 8.8    §                10.9    §  19.4       1.2         2.1 NaN
+23                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  27.6         -           - NaN
+24                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  25.2         -           - NaN
+25                               Superior    HM                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  35.4         -           - NaN
+26                                    NaN     H                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  43.1         -           - NaN
+27                                    NaN     M                    x  NaN                   x  NaN                   x  NaN                   x  NaN                   x  NaN  70.1         -           - NaN
+28  Condição perante o trabalho (propo...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+29                          Desempregados    HM                 35.6    §                  41    §                14.7    §                38.4    §                41.5    §  13.2       5.9         3.1 NaN
+30                                    NaN     H                    x  NaN                48.3    §                17.5    §                41.6    §                43.2    §  18.6         -         1.6 NaN
+31                                    NaN     M                 33.6    §                   x  NaN                11.9    §                   x  NaN                39.7    §  18.1       6.1           - NaN
+32                               Inativos    HM                 64.4  NaN                  59  NaN                   x  NaN                61.6  NaN                58.5  NaN   9.4      -5.9        -3.1 NaN
+33                                    NaN     H                 62.7    §                51.7    §                   x  NaN                58.4    §                56.8    §  14.2      -5.9        -1.6 NaN
+34                                    NaN     M                 66.4  NaN                68.2    §                   x  NaN                65.6    §                60.3    §  11.9      -6.1        -5.3 NaN
+35                                    NaN   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
+36  Fonte: INE/SREA, Inquérito ao Empr...   NaN                  NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN                 NaN  NaN   NaN       NaN         NaN NaN
