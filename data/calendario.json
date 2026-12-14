@@ -1909,12 +1909,6 @@
  },
  {
   "data": "2026-12-14",
-  "titulo": "Introduções no Consumo de Combustíveis",
-  "descricao": "3.º trimestre de 2026",
-  "relevante": false
- },
- {
-  "data": "2026-12-14",
   "titulo": "Índice de Preços no Consumidor (IPC)",
   "descricao": "novembro de 2026",
   "relevante": false
@@ -2008,6 +2002,12 @@
   "titulo": "Movimento de Passageiros Terrestres",
   "descricao": "novembro de 2026",
   "relevante": true
+ },
+ {
+  "data": "2027-01-07",
+  "titulo": "Introduções no Consumo de Combustíveis",
+  "descricao": "3.º trimestre de 2026",
+  "relevante": false
  },
  {
   "data": "2027-01-08",
