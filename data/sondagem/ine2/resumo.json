@@ -1,0 +1,2486 @@
+[
+ {
+  "varcd": "0012088",
+  "titulo": "Dormidas (N.º) nos estabelecimentos de alojamento turístico por Localização geográfica (NUTS - 2024) e Segmento (alojamento turístico); Mensal - INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos",
+  "periodicidade": "Mensal",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados (Mês)",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2024)",
+    "versao": "05257"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Segmento (alojamento turístico)",
+    "versao": "04179"
+   }
+  ],
+  "n": 1388,
+  "exemplo": [
+   {
+    "geocod": "1941811",
+    "geodsg": "Penalva do Castelo",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "1941814",
+    "geodsg": "Santa Comba Dão",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "1941816",
+    "geodsg": "São Pedro do Sul",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "12 462",
+    "valor": "12462"
+   }
+  ],
+  "acores": [
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "259 986",
+    "valor": "259986"
+   },
+   {
+    "geocod": "200",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "259 986",
+    "valor": "259986"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "259 986",
+    "valor": "259986"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "69 411",
+    "valor": "69411"
+   },
+   {
+    "geocod": "200",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "69 411",
+    "valor": "69411"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "69 411",
+    "valor": "69411"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "26 189",
+    "valor": "26189"
+   },
+   {
+    "geocod": "200",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "26 189",
+    "valor": "26189"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "26 189",
+    "valor": "26189"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "ind_string": "355 586",
+    "valor": "355586"
+   },
+   {
+    "geocod": "200",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "ind_string": "355 586",
+    "valor": "355586"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "ind_string": "355 586",
+    "valor": "355586"
+   }
+  ],
+  "madeira": [
+   {
+    "geocod": "11A0116",
+    "geodsg": "São João da Madeira",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "6 557",
+    "valor": "6557"
+   },
+   {
+    "geocod": "3",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "802 423",
+    "valor": "802423"
+   },
+   {
+    "geocod": "30",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "802 423",
+    "valor": "802423"
+   },
+   {
+    "geocod": "300",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "802 423",
+    "valor": "802423"
+   },
+   {
+    "geocod": "11A0116",
+    "geodsg": "São João da Madeira",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "367",
+    "valor": "367"
+   }
+  ],
+  "portugal": [
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "7 014 854",
+    "valor": "7014854"
+   },
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "5 952 445",
+    "valor": "5952445"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "1 281 072",
+    "valor": "1281072"
+   },
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "1 120 469",
+    "valor": "1120469"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "387 744",
+    "valor": "387744"
+   }
+  ]
+ },
+ {
+  "varcd": "0010735",
+  "titulo": "Dormidas (N.º) nos estabelecimentos de alojamento turístico por Localização geográfica (NUTS - 2013) e Segmento (alojamento turístico); Mensal - INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos",
+  "periodicidade": "Mensal",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados (Mês)",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2013)",
+    "versao": "03505"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Segmento (alojamento turístico)",
+    "versao": "04179"
+   }
+  ],
+  "n": 1376,
+  "exemplo": [
+   {
+    "geocod": "1861202",
+    "geodsg": "Arronches",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "1861203",
+    "geodsg": "Avis",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "1861204",
+    "geodsg": "Campo Maior",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   }
+  ],
+  "acores": [
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "259 986",
+    "valor": "259986"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "259 986",
+    "valor": "259986"
+   },
+   {
+    "geocod": "200",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "259 986",
+    "valor": "259986"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "69 411",
+    "valor": "69411"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "69 411",
+    "valor": "69411"
+   },
+   {
+    "geocod": "200",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "69 411",
+    "valor": "69411"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "26 189",
+    "valor": "26189"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "26 189",
+    "valor": "26189"
+   },
+   {
+    "geocod": "200",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "26 189",
+    "valor": "26189"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "ind_string": "355 586",
+    "valor": "355586"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "ind_string": "355 586",
+    "valor": "355586"
+   },
+   {
+    "geocod": "200",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "ind_string": "355 586",
+    "valor": "355586"
+   }
+  ],
+  "madeira": [
+   {
+    "geocod": "30",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "802 423",
+    "valor": "802423"
+   },
+   {
+    "geocod": "300",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "802 423",
+    "valor": "802423"
+   },
+   {
+    "geocod": "3",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "802 423",
+    "valor": "802423"
+   },
+   {
+    "geocod": "11A0116",
+    "geodsg": "São João da Madeira",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "6 557",
+    "valor": "6557"
+   },
+   {
+    "geocod": "30",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "91 192",
+    "valor": "91192"
+   }
+  ],
+  "portugal": [
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "5 952 445",
+    "valor": "5952445"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "7 014 854",
+    "valor": "7014854"
+   },
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "1 120 469",
+    "valor": "1120469"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "1 281 072",
+    "valor": "1281072"
+   },
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "335 931",
+    "valor": "335931"
+   }
+  ]
+ },
+ {
+  "varcd": "0010415",
+  "titulo": "Dormidas (N.º) nos estabelecimentos de alojamento turístico por Local de residência (Portugal, Estrangeiro); Mensal - INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos",
+  "periodicidade": "Mensal",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados (Mês)",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (Portugal)",
+    "versao": "05361"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Local de residência (Portugal, Estrangeiro)",
+    "versao": "03890"
+   }
+  ],
+  "n": 3,
+  "exemplo": [
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "E",
+    "dim_3_t": "Estrangeiro",
+    "ind_string": "6 152 449",
+    "valor": "6152449"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "PT",
+    "dim_3_t": "Portugal",
+    "ind_string": "2 494 289",
+    "valor": "2494289"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "ind_string": "8 646 738",
+    "valor": "8646738"
+   }
+  ],
+  "acores": [],
+  "madeira": [],
+  "portugal": [
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "E",
+    "dim_3_t": "Estrangeiro",
+    "ind_string": "6 152 449",
+    "valor": "6152449"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "PT",
+    "dim_3_t": "Portugal",
+    "ind_string": "2 494 289",
+    "valor": "2494289"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "ind_string": "8 646 738",
+    "valor": "8646738"
+   }
+  ]
+ },
+ {
+  "varcd": "0009808",
+  "titulo": "Dormidas (N.º) nos estabelecimentos de alojamento turístico por Localização geográfica (NUTS - 2013) e Tipo (alojamento turístico); Mensal - INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos",
+  "periodicidade": "Mensal",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados (Mês)",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2013)",
+    "versao": "03505"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Tipo (alojamento turístico)",
+    "versao": "04179"
+   }
+  ],
+  "n": 99,
+  "exemplo": [
+   {
+    "geocod": "11",
+    "geodsg": "Norte",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "1 127 285",
+    "valor": "1127285"
+   },
+   {
+    "geocod": "15",
+    "geodsg": "Algarve",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "1 043 402",
+    "valor": "1043402"
+   },
+   {
+    "geocod": "16",
+    "geodsg": "Centro",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "606 053",
+    "valor": "606053"
+   }
+  ],
+  "acores": [
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "222 820",
+    "valor": "222820"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "222 820",
+    "valor": "222820"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0102",
+    "dim_3_t": "Hotéis-apartamentos",
+    "ind_string": "11 082",
+    "valor": "11082"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0102",
+    "dim_3_t": "Hotéis-apartamentos",
+    "ind_string": "11 082",
+    "valor": "11082"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0103",
+    "dim_3_t": "Pousadas/Quintas da Madeira",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0103",
+    "dim_3_t": "Pousadas/Quintas da Madeira",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0104",
+    "dim_3_t": "Apartamentos turísticos",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0104",
+    "dim_3_t": "Apartamentos turísticos",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0105",
+    "dim_3_t": "Aldeamentos turísticos",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0105",
+    "dim_3_t": "Aldeamentos turísticos",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "259 986",
+    "valor": "259986"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "259 986",
+    "valor": "259986"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "69 431",
+    "valor": "69431"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "69 431",
+    "valor": "69431"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "26 177",
+    "valor": "26177"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "26 177",
+    "valor": "26177"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "ind_string": "355 594",
+    "valor": "355594"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "ind_string": "355 594",
+    "valor": "355594"
+   }
+  ],
+  "madeira": [
+   {
+    "geocod": "30",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "584 104",
+    "valor": "584104"
+   },
+   {
+    "geocod": "3",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "584 104",
+    "valor": "584104"
+   },
+   {
+    "geocod": "30",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "0102",
+    "dim_3_t": "Hotéis-apartamentos",
+    "ind_string": "163 500",
+    "valor": "163500"
+   },
+   {
+    "geocod": "3",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "0102",
+    "dim_3_t": "Hotéis-apartamentos",
+    "ind_string": "163 500",
+    "valor": "163500"
+   },
+   {
+    "geocod": "11",
+    "geodsg": "Norte",
+    "dim_3": "0103",
+    "dim_3_t": "Pousadas/Quintas da Madeira",
+    "ind_string": "16 349",
+    "valor": "16349"
+   }
+  ],
+  "portugal": [
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "4 392 712",
+    "valor": "4392712"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "5 199 636",
+    "valor": "5199636"
+   },
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "0102",
+    "dim_3_t": "Hotéis-apartamentos",
+    "ind_string": "730 770",
+    "valor": "730770"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "0102",
+    "dim_3_t": "Hotéis-apartamentos",
+    "ind_string": "905 352",
+    "valor": "905352"
+   },
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "0103",
+    "dim_3_t": "Pousadas/Quintas da Madeira",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   }
+  ]
+ },
+ {
+  "varcd": "0009181",
+  "titulo": "Receitas de cinema (Metodologia 2006 - €) por Origem dos filmes exibidos; Trimestral - Instituto do Cinema e Audiovisual",
+  "periodicidade": "Trimestral",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados (Trimestre)",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (Portugal)",
+    "versao": "05361"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Origem dos filmes exibidos",
+    "versao": "03889"
+   }
+  ],
+  "n": 0,
+  "exemplo": [],
+  "acores": [],
+  "madeira": [],
+  "portugal": []
+ },
+ {
+  "varcd": "0009182",
+  "titulo": "Dormidas (N.º) nos estabelecimentos de alojamento turístico por Localização geográfica (NUTS - 2013) e Local de residência (País); Anual - INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos",
+  "periodicidade": "Anual",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2013)",
+    "versao": "03505"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Local de residência (País)",
+    "versao": "03890"
+   }
+  ],
+  "n": 0,
+  "exemplo": [],
+  "acores": [],
+  "madeira": [],
+  "portugal": []
+ },
+ {
+  "varcd": "0009183",
+  "titulo": "Dormidas (N.º) nos estabelecimentos de alojamento turístico por Localização geográfica e Local de residência (País - lista reduzida); Anual - INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos",
+  "periodicidade": "Anual",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2013)",
+    "versao": "03505"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Local de residência (País - lista reduzida)",
+    "versao": "03891"
+   }
+  ],
+  "n": 0,
+  "exemplo": [],
+  "acores": [],
+  "madeira": [],
+  "portugal": []
+ },
+ {
+  "varcd": "0009184",
+  "titulo": "Capacidade de alojamento (N.º) nos estabelecimentos de alojamento turístico por Localização geográfica (NUTS - 2013) e Grau de urbanização; Anual - INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos",
+  "periodicidade": "Anual",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2013)",
+    "versao": "03505"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Grau de urbanização",
+    "versao": "03880"
+   }
+  ],
+  "n": 0,
+  "exemplo": [],
+  "acores": [],
+  "madeira": [],
+  "portugal": []
+ },
+ {
+  "varcd": "0009185",
+  "erro_meta": "Expecting value: line 1 column 1 (char 0)",
+  "titulo": null,
+  "n": 0,
+  "exemplo": [],
+  "acores": [],
+  "madeira": [],
+  "portugal": []
+ },
+ {
+  "varcd": "0009186",
+  "titulo": "Proporção da despesa em desenvolvimento das empresas no Valor Acrescentado Bruto a preços de mercado (%) por Localização geográfica (NUTS - 2013) e Escalão de pessoal ao serviço; Anual - INE, Sistema de contas integradas das empresas",
+  "periodicidade": "Anual",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2013)",
+    "versao": "03505"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Escalão de pessoal ao serviço",
+    "versao": "03888"
+   }
+  ],
+  "n": 0,
+  "exemplo": [],
+  "acores": [],
+  "madeira": [],
+  "portugal": []
+ },
+ {
+  "varcd": "0009187",
+  "titulo": "Proporção da despesa em desenvolvimento das empresas no Valor Acrescentado Bruto a preços de mercado (%) por Regiões para o Portugal 2020 e Escalão de pessoal ao serviço; Anual - INE, Sistema de contas integradas das empresas",
+  "periodicidade": "Anual",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Regiões para o Portugal 2020",
+    "versao": "03875"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Escalão de pessoal ao serviço",
+    "versao": "03888"
+   }
+  ],
+  "n": 0,
+  "exemplo": [],
+  "acores": [],
+  "madeira": [],
+  "portugal": []
+ },
+ {
+  "varcd": "0009188",
+  "titulo": "Proporção dos nascimentos de empresas em Setores de alta e média-alta tecnologia (CAE Rev. 3 - %) por Regiões para o Portugal 2020; Anual - INE, Demografia das empresas",
+  "periodicidade": "Anual",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Regiões para o Portugal 2020",
+    "versao": "03875"
+   }
+  ],
+  "n": 0,
+  "exemplo": [],
+  "acores": [],
+  "madeira": [],
+  "portugal": []
+ },
+ {
+  "varcd": "0009189",
+  "titulo": "Proporção do volume de negócios para o exterior no volume de negócios das sociedades com menos de 250 pessoas ao serviço (%) por Localização geográfica (NUTS - 2013) e Escalão de pessoal ao serviço; Anual - INE, Sistema de contas integradas das empresas",
+  "periodicidade": "Anual",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2013)",
+    "versao": "03505"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Escalão de pessoal ao serviço",
+    "versao": "03888"
+   }
+  ],
+  "n": 0,
+  "exemplo": [],
+  "acores": [],
+  "madeira": [],
+  "portugal": []
+ },
+ {
+  "varcd": "0009190",
+  "titulo": "Proporção do volume de negócios para o exterior no volume de negócios das sociedades com menos de 250 pessoas ao serviço (%) por Regiões para o Portugal 2020 e Escalão de pessoal ao serviço; Anual - INE, Sistema de contas integradas das empresas",
+  "periodicidade": "Anual",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Regiões para o Portugal 2020",
+    "versao": "03875"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Escalão de pessoal ao serviço",
+    "versao": "03888"
+   }
+  ],
+  "n": 0,
+  "exemplo": [],
+  "acores": [],
+  "madeira": [],
+  "portugal": []
+ },
+ {
+  "varcd": "0009191",
+  "titulo": "Despesa em desenvolvimento (€) das empresas por Localização geográfica (NUTS - 2013) e Escalão de pessoal ao serviço; Anual - INE, Sistema de contas integradas das empresas",
+  "periodicidade": "Anual",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2013)",
+    "versao": "03505"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Escalão de pessoal ao serviço",
+    "versao": "03888"
+   }
+  ],
+  "n": 0,
+  "exemplo": [],
+  "acores": [],
+  "madeira": [],
+  "portugal": []
+ },
+ {
+  "varcd": "0009192",
+  "titulo": "Taxa de natalidade (%) das Empresas por Localização geográfica (NUTS - 2013) e Forma jurídica; Anual - INE, Demografia das empresas",
+  "periodicidade": "Anual",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2013)",
+    "versao": "03505"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Forma jurídica",
+    "versao": "01500"
+   }
+  ],
+  "n": 0,
+  "exemplo": [],
+  "acores": [],
+  "madeira": [],
+  "portugal": []
+ },
+ {
+  "varcd": "0012082",
+  "titulo": "Despesas em ambiente dos municípios por habitante (€/ hab.) por Localização geográfica (NUTS - 2024) e Domínios de ambiente; Anual - INE, Estatísticas dos municípios em ambiente - série longa",
+  "periodicidade": "Anual",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2024)",
+    "versao": "05257"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Domínios de ambiente",
+    "versao": "00494"
+   }
+  ],
+  "n": 0,
+  "exemplo": [],
+  "acores": [],
+  "madeira": [],
+  "portugal": []
+ },
+ {
+  "varcd": "0012083",
+  "titulo": "Investimentos em gestão de resíduos dos municípios (€) por Localização geográfica (NUTS - 2024) e Tipo de investimento; Anual - INE, Estatísticas dos municípios em ambiente - série longa",
+  "periodicidade": "Anual",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2024)",
+    "versao": "05257"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Tipo de investimento",
+    "versao": "02771"
+   }
+  ],
+  "erro": "Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "varcd": "0012084",
+  "titulo": "Investimentos na proteção da biodiversidade e paisagem dos municípios (€) por Localização geográfica (NUTS - 2024) e Tipo de investimento; Anual - INE, Estatísticas dos municípios em ambiente - série longa",
+  "periodicidade": "Anual",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2024)",
+    "versao": "05257"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Tipo de investimento",
+    "versao": "02770"
+   }
+  ],
+  "n": 0,
+  "exemplo": [],
+  "acores": [],
+  "madeira": [],
+  "portugal": []
+ },
+ {
+  "varcd": "0012085",
+  "erro_meta": "Expecting value: line 1 column 1 (char 0)",
+  "titulo": null,
+  "n": 0,
+  "exemplo": [],
+  "acores": [],
+  "madeira": [],
+  "portugal": []
+ },
+ {
+  "varcd": "0012086",
+  "erro_meta": "Expecting value: line 1 column 1 (char 0)",
+  "titulo": null,
+  "n": 0,
+  "exemplo": [],
+  "acores": [],
+  "madeira": [],
+  "portugal": []
+ },
+ {
+  "varcd": "0012087",
+  "erro_meta": "Expecting value: line 1 column 1 (char 0)",
+  "titulo": null,
+  "n": 0,
+  "exemplo": [],
+  "acores": [],
+  "madeira": [],
+  "portugal": []
+ },
+ {
+  "varcd": "0012089",
+  "titulo": "Hóspedes (N.º) nos estabelecimentos de alojamento turístico por Localização geográfica (NUTS - 2024) e Segmento (alojamento turístico); Mensal - INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos",
+  "periodicidade": "Mensal",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados (Mês)",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2024)",
+    "versao": "05257"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Segmento (alojamento turístico)",
+    "versao": "04179"
+   }
+  ],
+  "n": 1388,
+  "exemplo": [
+   {
+    "geocod": "1500802",
+    "geodsg": "Alcoutim",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "1500803",
+    "geodsg": "Aljezur",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "1500804",
+    "geodsg": "Castro Marim",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "5 192",
+    "valor": "5192"
+   }
+  ],
+  "acores": [
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "82 922",
+    "valor": "82922"
+   },
+   {
+    "geocod": "200",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "82 922",
+    "valor": "82922"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "82 922",
+    "valor": "82922"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "21 475",
+    "valor": "21475"
+   },
+   {
+    "geocod": "200",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "21 475",
+    "valor": "21475"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "21 475",
+    "valor": "21475"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "7 596",
+    "valor": "7596"
+   },
+   {
+    "geocod": "200",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "7 596",
+    "valor": "7596"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "7 596",
+    "valor": "7596"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "ind_string": "111 993",
+    "valor": "111993"
+   },
+   {
+    "geocod": "200",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "ind_string": "111 993",
+    "valor": "111993"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "ind_string": "111 993",
+    "valor": "111993"
+   }
+  ],
+  "madeira": [
+   {
+    "geocod": "30",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "169 345",
+    "valor": "169345"
+   },
+   {
+    "geocod": "300",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "169 345",
+    "valor": "169345"
+   },
+   {
+    "geocod": "11A0116",
+    "geodsg": "São João da Madeira",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "3 720",
+    "valor": "3720"
+   },
+   {
+    "geocod": "3",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "169 345",
+    "valor": "169345"
+   },
+   {
+    "geocod": "30",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "25 488",
+    "valor": "25488"
+   }
+  ],
+  "portugal": [
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "2 643 495",
+    "valor": "2643495"
+   },
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "2 391 228",
+    "valor": "2391228"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "553 234",
+    "valor": "553234"
+   },
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "506 271",
+    "valor": "506271"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "178 654",
+    "valor": "178654"
+   }
+  ]
+ },
+ {
+  "varcd": "0012090",
+  "titulo": "Proveitos totais (€) nos estabelecimentos de alojamento turístico por Localização geográfica (NUTS - 2024) e Tipo (alojamento turístico); Mensal - INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos",
+  "periodicidade": "Mensal",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados (Mês)",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2024)",
+    "versao": "05257"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Tipo (alojamento turístico)",
+    "versao": "04179"
+   }
+  ],
+  "n": 117,
+  "exemplo": [
+   {
+    "geocod": "11",
+    "geodsg": "Norte",
+    "dim_3": "0104",
+    "dim_3_t": "Apartamentos turísticos",
+    "ind_string": "3 359",
+    "valor": "3359"
+   },
+   {
+    "geocod": "15",
+    "geodsg": "Algarve",
+    "dim_3": "0104",
+    "dim_3_t": "Apartamentos turísticos",
+    "ind_string": "25 738",
+    "valor": "25738"
+   },
+   {
+    "geocod": "19",
+    "geodsg": "Centro",
+    "dim_3": "0104",
+    "dim_3_t": "Apartamentos turísticos",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   }
+  ],
+  "acores": [
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0104",
+    "dim_3_t": "Apartamentos turísticos",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0104",
+    "dim_3_t": "Apartamentos turísticos",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0105",
+    "dim_3_t": "Aldeamentos turísticos",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0105",
+    "dim_3_t": "Aldeamentos turísticos",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "27 935",
+    "valor": "27935"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "27 935",
+    "valor": "27935"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "3 499",
+    "valor": "3499"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "3 499",
+    "valor": "3499"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "2 957",
+    "valor": "2957"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "2 957",
+    "valor": "2957"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "ind_string": "34 391",
+    "valor": "34391"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "ind_string": "34 391",
+    "valor": "34391"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0103",
+    "dim_3_t": "Pousadas/Quintas da Madeira",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0103",
+    "dim_3_t": "Pousadas/Quintas da Madeira",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "24 232",
+    "valor": "24232"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "24 232",
+    "valor": "24232"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0102",
+    "dim_3_t": "Hotéis-apartamentos",
+    "ind_string": "980",
+    "valor": "980"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0102",
+    "dim_3_t": "Hotéis-apartamentos",
+    "ind_string": "980",
+    "valor": "980"
+   }
+  ],
+  "madeira": [
+   {
+    "geocod": "30",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "0104",
+    "dim_3_t": "Apartamentos turísticos",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "3",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "0104",
+    "dim_3_t": "Apartamentos turísticos",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "30",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "0105",
+    "dim_3_t": "Aldeamentos turísticos",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "3",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "0105",
+    "dim_3_t": "Aldeamentos turísticos",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "30",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "87 763",
+    "valor": "87763"
+   }
+  ],
+  "portugal": [
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "0104",
+    "dim_3_t": "Apartamentos turísticos",
+    "ind_string": "37 922",
+    "valor": "37922"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "0104",
+    "dim_3_t": "Apartamentos turísticos",
+    "ind_string": "41 561",
+    "valor": "41561"
+   },
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "0105",
+    "dim_3_t": "Aldeamentos turísticos",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "0105",
+    "dim_3_t": "Aldeamentos turísticos",
+    "ind_string": "20 907",
+    "valor": "20907"
+   },
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "658 881",
+    "valor": "658881"
+   }
+  ]
+ },
+ {
+  "varcd": "0012091",
+  "titulo": "Proveitos de aposento (€) nos estabelecimentos de alojamento turístico por Localização geográfica (NUTS - 2024) e Tipo (alojamento turístico); Mensal - INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos",
+  "periodicidade": "Mensal",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados (Mês)",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2024)",
+    "versao": "05257"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Tipo (alojamento turístico)",
+    "versao": "04179"
+   }
+  ],
+  "n": 117,
+  "exemplo": [
+   {
+    "geocod": "19",
+    "geodsg": "Centro",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "19 152",
+    "valor": "19152"
+   },
+   {
+    "geocod": "1A",
+    "geodsg": "Grande Lisboa",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "159 199",
+    "valor": "159199"
+   },
+   {
+    "geocod": "1B",
+    "geodsg": "Península de Setúbal",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "7 129",
+    "valor": "7129"
+   }
+  ],
+  "acores": [
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "18 853",
+    "valor": "18853"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "18 853",
+    "valor": "18853"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0102",
+    "dim_3_t": "Hotéis-apartamentos",
+    "ind_string": "818",
+    "valor": "818"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0102",
+    "dim_3_t": "Hotéis-apartamentos",
+    "ind_string": "818",
+    "valor": "818"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "2 500",
+    "valor": "2500"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "2 500",
+    "valor": "2500"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "ind_string": "27 958",
+    "valor": "27958"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "Total",
+    "ind_string": "27 958",
+    "valor": "27958"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "22 072",
+    "valor": "22072"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "01",
+    "dim_3_t": "Hotelaria",
+    "ind_string": "22 072",
+    "valor": "22072"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "3 386",
+    "valor": "3386"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "02",
+    "dim_3_t": "Alojamento local",
+    "ind_string": "3 386",
+    "valor": "3386"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0105",
+    "dim_3_t": "Aldeamentos turísticos",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0105",
+    "dim_3_t": "Aldeamentos turísticos",
+    "sinal_conv": "-",
+    "sinal_conv_desc": "Dado nulo ou não aplicável",
+    "ind_string": "-"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0103",
+    "dim_3_t": "Pousadas/Quintas da Madeira",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0103",
+    "dim_3_t": "Pousadas/Quintas da Madeira",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0104",
+    "dim_3_t": "Apartamentos turísticos",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "0104",
+    "dim_3_t": "Apartamentos turísticos",
+    "sinal_conv": "…",
+    "sinal_conv_desc": "Dado confidencial",
+    "ind_string": "…"
+   }
+  ],
+  "madeira": [
+   {
+    "geocod": "30",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "48 620",
+    "valor": "48620"
+   },
+   {
+    "geocod": "3",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "48 620",
+    "valor": "48620"
+   },
+   {
+    "geocod": "30",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "0102",
+    "dim_3_t": "Hotéis-apartamentos",
+    "ind_string": "9 796",
+    "valor": "9796"
+   },
+   {
+    "geocod": "3",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "0102",
+    "dim_3_t": "Hotéis-apartamentos",
+    "ind_string": "9 796",
+    "valor": "9796"
+   },
+   {
+    "geocod": "30",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "1 847",
+    "valor": "1847"
+   }
+  ],
+  "portugal": [
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "395 511",
+    "valor": "395511"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "0101",
+    "dim_3_t": "Hotéis",
+    "ind_string": "462 985",
+    "valor": "462985"
+   },
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "0102",
+    "dim_3_t": "Hotéis-apartamentos",
+    "ind_string": "60 697",
+    "valor": "60697"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "0102",
+    "dim_3_t": "Hotéis-apartamentos",
+    "ind_string": "71 312",
+    "valor": "71312"
+   },
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "03",
+    "dim_3_t": "Turismo no espaço rural e de habitação",
+    "ind_string": "26 738",
+    "valor": "26738"
+   }
+  ]
+ },
+ {
+  "varcd": "0012092",
+  "titulo": "Dormidas (N.º) nos estabelecimentos de alojamento turístico por Localização geográfica (NUTS - 2024) e Tipo (alojamento turístico); Mensal - INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos",
+  "periodicidade": "Mensal",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados (Mês)",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2024)",
+    "versao": "05257"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Tipo (alojamento turístico)",
+    "versao": "04179"
+   }
+  ],
+  "erro": "Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "varcd": "0012093",
+  "titulo": "Hóspedes (N.º) nos estabelecimentos de alojamento turístico por Localização geográfica (NUTS - 2024) e Tipo (alojamento turístico); Mensal - INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos",
+  "periodicidade": "Mensal",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados (Mês)",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Localização geográfica (NUTS - 2024)",
+    "versao": "05257"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Tipo (alojamento turístico)",
+    "versao": "04179"
+   }
+  ],
+  "erro": "Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "varcd": "0012094",
+  "titulo": "Nados-vivos (N.º) por Local de residência da mãe (NUTS - 2024) e Sexo; Mensal - INE, Nados-vivos",
+  "periodicidade": "Mensal",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados (Mês)",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Local de residência da mãe (NUTS - 2024)",
+    "versao": "05398"
+   },
+   {
+    "dim_num": "3",
+    "abrv": "Sexo",
+    "versao": "00305"
+   }
+  ],
+  "n": 141,
+  "exemplo": [
+   {
+    "geocod": "0",
+    "geodsg": "Estrangeiro",
+    "dim_3": "T",
+    "dim_3_t": "HM",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "22 //",
+    "valor": "22"
+   },
+   {
+    "geocod": "00",
+    "geodsg": "Estrangeiro",
+    "dim_3": "T",
+    "dim_3_t": "HM",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "22 //",
+    "valor": "22"
+   },
+   {
+    "geocod": "000",
+    "geodsg": "Estrangeiro",
+    "dim_3": "T",
+    "dim_3_t": "HM",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "22 //",
+    "valor": "22"
+   }
+  ],
+  "acores": [
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "HM",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "178 //",
+    "valor": "178"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "HM",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "178 //",
+    "valor": "178"
+   },
+   {
+    "geocod": "200",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "T",
+    "dim_3_t": "HM",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "178 //",
+    "valor": "178"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "1",
+    "dim_3_t": "H",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "90 //",
+    "valor": "90"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "1",
+    "dim_3_t": "H",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "90 //",
+    "valor": "90"
+   },
+   {
+    "geocod": "200",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "1",
+    "dim_3_t": "H",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "90 //",
+    "valor": "90"
+   },
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "2",
+    "dim_3_t": "M",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "88 //",
+    "valor": "88"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "2",
+    "dim_3_t": "M",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "88 //",
+    "valor": "88"
+   },
+   {
+    "geocod": "200",
+    "geodsg": "Região Autónoma dos Açores",
+    "dim_3": "2",
+    "dim_3_t": "M",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "88 //",
+    "valor": "88"
+   }
+  ],
+  "madeira": [
+   {
+    "geocod": "300",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "T",
+    "dim_3_t": "HM",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "146 //",
+    "valor": "146"
+   },
+   {
+    "geocod": "3",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "T",
+    "dim_3_t": "HM",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "146 //",
+    "valor": "146"
+   },
+   {
+    "geocod": "30",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "T",
+    "dim_3_t": "HM",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "146 //",
+    "valor": "146"
+   },
+   {
+    "geocod": "300",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "1",
+    "dim_3_t": "H",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "70 //",
+    "valor": "70"
+   },
+   {
+    "geocod": "3",
+    "geodsg": "Região Autónoma da Madeira",
+    "dim_3": "1",
+    "dim_3_t": "H",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "70 //",
+    "valor": "70"
+   }
+  ],
+  "portugal": [
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "T",
+    "dim_3_t": "HM",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "7 390 //",
+    "valor": "7390"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "T",
+    "dim_3_t": "HM",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "7 714 //",
+    "valor": "7714"
+   },
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "1",
+    "dim_3_t": "H",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "3 772 //",
+    "valor": "3772"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "dim_3": "1",
+    "dim_3_t": "H",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "3 932 //",
+    "valor": "3932"
+   },
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "dim_3": "2",
+    "dim_3_t": "M",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "3 618 //",
+    "valor": "3618"
+   }
+  ]
+ },
+ {
+  "varcd": "0012095",
+  "titulo": "Casamentos celebrados (N.º) por Local de registo (NUTS - 2024); Mensal - INE, Casamentos",
+  "periodicidade": "Mensal",
+  "ultimo": null,
+  "dims": [
+   {
+    "dim_num": "1",
+    "abrv": "Período de referência dos dados (Mês)",
+    "versao": "XXXXX"
+   },
+   {
+    "dim_num": "2",
+    "abrv": "Local de registo (NUTS - 2024)",
+    "versao": "05257"
+   }
+  ],
+  "n": 39,
+  "exemplo": [
+   {
+    "geocod": "11B",
+    "geodsg": "Alto Tâmega e Barroso",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "21 //",
+    "valor": "21"
+   },
+   {
+    "geocod": "11E",
+    "geodsg": "Terras de Trás-os-Montes",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "32 //",
+    "valor": "32"
+   },
+   {
+    "geocod": "195",
+    "geodsg": "Beira Baixa",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "45 //",
+    "valor": "45"
+   }
+  ],
+  "acores": [
+   {
+    "geocod": "2",
+    "geodsg": "Região Autónoma dos Açores",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "153 //",
+    "valor": "153"
+   },
+   {
+    "geocod": "20",
+    "geodsg": "Região Autónoma dos Açores",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "153 //",
+    "valor": "153"
+   },
+   {
+    "geocod": "200",
+    "geodsg": "Região Autónoma dos Açores",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "153 //",
+    "valor": "153"
+   }
+  ],
+  "madeira": [
+   {
+    "geocod": "3",
+    "geodsg": "Região Autónoma da Madeira",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "170 //",
+    "valor": "170"
+   },
+   {
+    "geocod": "30",
+    "geodsg": "Região Autónoma da Madeira",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "170 //",
+    "valor": "170"
+   },
+   {
+    "geocod": "300",
+    "geodsg": "Região Autónoma da Madeira",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "170 //",
+    "valor": "170"
+   }
+  ],
+  "portugal": [
+   {
+    "geocod": "1",
+    "geodsg": "Continente",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "4 784 //",
+    "valor": "4784"
+   },
+   {
+    "geocod": "PT",
+    "geodsg": "Portugal",
+    "sinal_conv": "//",
+    "sinal_conv_desc": "Dado preliminar",
+    "ind_string": "5 107 //",
+    "valor": "5107"
+   }
+  ]
+ }
+]
