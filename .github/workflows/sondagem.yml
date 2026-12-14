@@ -9,14 +9,16 @@ permissions:
 jobs:
   sondar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      - run: python scripts/sondar_srea.py
       - run: python scripts/sondar_ine.py
+        continue-on-error: true
       - name: Guardar resultado
         run: |
           git config user.name "github-actions[bot]"

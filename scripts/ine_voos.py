@@ -4,9 +4,10 @@ São os mesmos dados que o SREA divulga (Inquérito aos aeroportos e aeródromos
 com base na ANA, ACL e SATA Gestão de Aeródromos), lidos diretamente da API do INE:
   0000861  Passageiros embarcados  (aeroporto × tipo de tráfego × natureza do tráfego, mensal)
   0000862  Passageiros desembarcados (idem)
+  0000865  Aeronaves aterradas (idem) -> separador KPI
 
 Escreve data/voos.csv (fonte, folha, serie, periodo, valor) e data/voos_manifest.json:
-  fonte  = TR-INE-Embarcados | TR-INE-Desembarcados
+  fonte  = TR-INE-Embarcados | TR-INE-Desembarcados | TR-INE-Aterragens
   folha  = natureza do tráfego: Total | Interior (inter-ilhas) | Territorial | Internacional
   serie  = ilha do aeroporto (Total Açores = soma dos 9 aeroportos)
 Só tráfego "Total" (regular + não regular).
@@ -20,11 +21,15 @@ import json
 import sys
 from pathlib import Path
 
+import time
+
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 API = "https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd={v}&lang=PT"
-INDICADORES = {"0000861": "TR-INE-Embarcados", "0000862": "TR-INE-Desembarcados"}
+INDICADORES = {"0000861": "TR-INE-Embarcados", "0000862": "TR-INE-Desembarcados", "0000865": "TR-INE-Aterragens"}
+OPCIONAIS = {"0000865"}            # se falhar, os passageiros gravam-se na mesma
+DESDE_IND = {"0000865": 2022}      # aterragens: só o necessário para o separador KPI
 AEROPORTOS = {  # código ICAO -> ilha
     "LPPD": "São Miguel", "LPLA": "Terceira", "LPHR": "Faial", "LPPI": "Pico", "LPSJ": "São Jorge",
     "LPGR": "Graciosa", "LPPO": "Santa Maria", "LPFL": "Flores", "LPCR": "Corvo",
@@ -54,6 +59,21 @@ def meses_a_pedir() -> list[str]:
     return out
 
 
+def pedir(s: requests.Session, url: str) -> dict:
+    """GET com pausa entre pedidos e novas tentativas quando o INE limita (429) ou falha (5xx)."""
+    for espera in (0, 5, 15, 30, 60, 90):
+        time.sleep(espera or 0.4)
+        try:
+            r = s.get(url, timeout=(20, 120))
+        except requests.RequestException:
+            continue
+        if r.status_code == 429 or r.status_code >= 500:
+            continue
+        r.raise_for_status()
+        return r.json()[0]
+    raise RuntimeError(f"INE indisponível: {url}")
+
+
 def main() -> int:
     s = requests.Session()
     s.headers["User-Agent"] = "dashboard-turismo-acores/1.0"
@@ -61,17 +81,26 @@ def main() -> int:
     for varcd, fonte in INDICADORES.items():
         totais: dict[tuple[str, str], float] = {}
         dados: dict[str, list] = {}
-        for ym in meses_a_pedir():
-            r = s.get(API.format(v=varcd) + f"&Dim1=S3A{ym}", timeout=(20, 120))
-            r.raise_for_status()
-            j = r.json()[0]
-            if "Dados" not in j:
-                continue  # mês ainda não publicado
-            dados.update(j["Dados"])
-            manifest[fonte] = {"name": j.get("IndicadorDsg", varcd), "url": API.format(v=varcd),
-                               "modified": j.get("DataUltimoAtualizacao")}
+        try:
+            for ym in meses_a_pedir():
+                if int(ym[:4]) < DESDE_IND.get(varcd, DESDE):
+                    continue
+                j = pedir(s, API.format(v=varcd) + f"&Dim1=S3A{ym}")
+                if "Dados" not in j:
+                    continue  # mês ainda não publicado
+                dados.update(j["Dados"])
+                manifest[fonte] = {"name": j.get("IndicadorDsg", varcd), "url": API.format(v=varcd),
+                                   "modified": j.get("DataUltimoAtualizacao")}
+        except RuntimeError as e:
+            if varcd not in OPCIONAIS:
+                raise
+            print("AVISO:", e, "- sigo sem", fonte, file=sys.stderr)
+            manifest.pop(fonte, None)
+            continue
         if not dados:
             print("INE sem dados para", varcd, file=sys.stderr)
+            if varcd in OPCIONAIS:
+                continue
             return 1
         for rot, regs in dados.items():
             per = periodo(rot)

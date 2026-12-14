@@ -61,6 +61,31 @@ def parse_ics(text: str) -> list[dict]:
     return out
 
 
+def escrever_csv(eventos: list[dict], hoje: dt.date) -> None:
+    """data/calendario.csv para o Supabase (fonte CAL-SREA): o painel mostra as próximas divulgações.
+    serie = título (e período a que se refere), periodo = data AAAA-MM-DD, valor = 1 se é de turismo/transportes."""
+    import csv
+    desde = (hoje - dt.timedelta(days=45)).isoformat()
+    linhas, vistos = [], set()
+    for e in eventos:
+        if e["data"] < desde:
+            continue
+        serie = e["titulo"] + (f" ({e['descricao']})" if e["descricao"] else "")
+        k = (serie, e["data"])
+        if k in vistos:
+            continue
+        vistos.add(k)
+        linhas.append({"fonte": "CAL-SREA", "folha": "Divulgações", "serie": serie[:200], "periodo": e["data"],
+                       "valor": 1 if e["relevante"] else 0})
+    with open(ROOT / "data" / "calendario.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["fonte", "folha", "serie", "periodo", "valor"])
+        w.writeheader()
+        w.writerows(linhas)
+    (ROOT / "data" / "calendario_manifest.json").write_text(json.dumps(
+        {"CAL-SREA": {"name": "Calendário de divulgações do SREA", "url": ICS_URL, "modified": hoje.isoformat()}},
+        ensure_ascii=False, indent=1))
+
+
 def main() -> int:
     hoje = dt.date.today()
     eventos: list[dict] = []
@@ -71,6 +96,7 @@ def main() -> int:
         (ROOT / "data").mkdir(exist_ok=True)
         (ROOT / "data" / "calendario.json").write_text(json.dumps(eventos, ensure_ascii=False, indent=1))
         print(f"{len(eventos)} divulgações no calendário; relevantes: {sum(e['relevante'] for e in eventos)}")
+        escrever_csv(eventos, hoje)
     except requests.RequestException as e:
         print(f"AVISO: calendário indisponível ({e}); recolho por segurança", file=sys.stderr)
 

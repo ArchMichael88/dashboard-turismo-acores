@@ -18,7 +18,7 @@ concurrency:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     env:
       SUPABASE_URL: https://blmxwnmxcvisrlkzjhlm.supabase.co
       SUPABASE_ANON_KEY: sb_publishable_IZNysbYZQ-aNLpdKjsMIJA_yqy1qKTo  # chave pública (só leitura + funções com token)
@@ -36,6 +36,12 @@ jobs:
       - name: Calendário de divulgações do SREA
         id: cal
         run: python scripts/calendario.py
+
+      # Próximas divulgações do SREA para o separador KPI (fonte CAL-SREA). Leve, todos os dias.
+      - name: Gravar calendário no Supabase
+        if: env.INGEST_TOKEN != '' && hashFiles('data/calendario.csv') != ''
+        continue-on-error: true
+        run: python scripts/load_supabase.py data/calendario.csv data/calendario_manifest.json
 
       - name: Descarregar do SREA
         if: steps.cal.outputs.recolher == 'true'
@@ -62,6 +68,17 @@ jobs:
       - name: Gravar voos no Supabase
         if: steps.ine.outcome == 'success' && env.INGEST_TOKEN != ''
         run: python scripts/load_supabase.py data/voos.csv data/voos_manifest.json
+
+      # Comparação Açores / Madeira / Portugal (separador KPI): dormidas e hóspedes por NUTS II, API do INE.
+      - name: Turismo por região (INE)
+        id: nuts
+        continue-on-error: true
+        run: python scripts/ine_nuts.py
+
+      - name: Gravar turismo por região no Supabase
+        if: steps.nuts.outcome == 'success' && env.INGEST_TOKEN != ''
+        continue-on-error: true
+        run: python scripts/load_supabase.py data/ine_nuts.csv data/ine_nuts_manifest.json
 
       - name: Guardar dados no repositório
         run: |
