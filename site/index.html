@@ -161,7 +161,7 @@
 <div class="ta">
   <header id="topo">
     <div class="ta-topbar">
-      <p class="ta-vibe">“Vibecoded” by Hugo Almeida - Claude opus5.5</p>
+      <p class="ta-vibe">Construído por Hugo Almeida - Claude opus5.5</p>
       <div class="ta-seg" role="group" aria-label="Tema">
         <button type="button" data-tema-btn="auto" aria-pressed="true">Auto</button>
         <button type="button" data-tema-btn="claro" aria-pressed="false">☀ Claro</button>
@@ -388,6 +388,10 @@
     <div class="ta-card ta-text" id="card-resumo" data-embeddable>
       <h3>Resumo do mês</h3>
       <div data-draw="resumo">—</div>
+    </div>
+    <div class="ta-card ta-text" id="card-resumo-ano" data-embeddable>
+      <h3 data-draw="resumo-ano-t">Resumo do ano (acumulado)</h3>
+      <div data-draw="resumo-ano">—</div>
     </div>
     <div class="ta-grid2">
       <div class="ta-card" id="card-dest-ilhas" data-embeddable>
@@ -1022,6 +1026,96 @@
       const b3 = document.createElement('b'); b3.className = ta.cls(ri.varAcum); b3.textContent = ta.signed(ri.varAcum, '%');
       p6.append(`Nos aeroportos, em ${ta.mesNome(pv)} desembarcaram `, b1, ' passageiros (', b2, ' face ao ano anterior); os desembarques de voos internacionais variam ', b3, ' no acumulado do ano (fonte: INE).');
       ps.push(p6);
+    }
+    el.replaceChildren(...ps);
+  });
+
+  taDef('resumo-ano-t', (el) => {
+    const T = ta.kpi('Total', 'Dormidas');
+    el.textContent = T ? `Resumo do ano: janeiro a ${ta.meses[+T.periodo.slice(5, 7) - 1]} de ${T.periodo.slice(0, 4)} (acumulado)` : 'Resumo do ano (acumulado)';
+  });
+  taDef('resumo-ano', (el) => {
+    const mark = taMark;
+    const d = dash.data('kpis'), tm = dash.data('turismo_mensal'), il = dash.data('ilhas'), me = dash.data('mercados');
+    if (d.status === 'error') return ta.err(el, 'Não foi possível carregar os dados.');
+    if (d.status !== 'ok') { el.textContent = '—'; return; }
+    const g = (t, i) => d.data.find((r) => r.tipologia === t && r.indicador === i);
+    const w = (t, i) => `tipologia=${ta.pct(t)}&indicador=${ta.pct(i)}`;
+    const T = g('Total', 'Dormidas'), Hs = g('Total', 'Hóspedes');
+    if (!T) { el.textContent = '—'; return; }
+    const ano = T.periodo.slice(0, 4), anoA = String(+ano - 1), mes = T.periodo.slice(5, 7);
+    const ps = [];
+    const p1 = document.createElement('p');
+    const dif = T.acumulado - T.acumulado_homologo;
+    p1.append('Desde janeiro, os alojamentos turísticos dos Açores somaram ', mark(ta.int(T.acumulado), 'kpis', 'acumulado', w('Total', 'Dormidas')), ' dormidas (', mark(ta.signed(T.variacao_acumulado, '%'), 'kpis', 'variacao_acumulado', w('Total', 'Dormidas'), ta.cls(T.variacao_acumulado)), ` face ao mesmo período de ${anoA}, ${dif < 0 ? 'menos' : 'mais'} ${ta.int(Math.abs(dif))} dormidas)`);
+    if (Hs) {
+      p1.append(' e ', mark(ta.int(Hs.acumulado), 'kpis', 'acumulado', w('Total', 'Hóspedes')), ' hóspedes (', mark(ta.signed(Hs.variacao_acumulado, '%'), 'kpis', 'variacao_acumulado', w('Total', 'Hóspedes'), ta.cls(Hs.variacao_acumulado)), ')');
+      const e = T.acumulado / Hs.acumulado, eA = T.acumulado_homologo / Hs.acumulado_homologo;
+      const b = document.createElement('b'); b.textContent = ta.dec2(e);
+      p1.append('. A estada média no ano é de ', b, ` noites (${ta.dec2(eA)} em ${anoA})`);
+    }
+    p1.append('.');
+    ps.push(p1);
+    const tipos = ['Hotelaria', 'Alojamento local', 'Turismo rural'].map((t) => g(t, 'Dormidas')).filter(Boolean);
+    if (tipos.length) {
+      const p2 = document.createElement('p');
+      p2.append('Dormidas por tipo de alojamento: ');
+      tipos.forEach((r, i) => {
+        p2.append(i ? (i === tipos.length - 1 ? ' e ' : '; ') : '', `${r.tipologia.toLowerCase()} `, mark(ta.int(r.acumulado), 'kpis', 'acumulado', w(r.tipologia, 'Dormidas')), ` (${ta.dec1(r.acumulado / T.acumulado * 100)}% do total, `, mark(ta.signed(r.variacao_acumulado, '%'), 'kpis', 'variacao_acumulado', w(r.tipologia, 'Dormidas'), ta.cls(r.variacao_acumulado)), ')');
+      });
+      p2.append('.');
+      ps.push(p2);
+    }
+    const P = g('Hotelaria', 'Proveitos totais (€)');
+    if (P) {
+      const p3 = document.createElement('p');
+      p3.append('Na hotelaria, os proveitos totais acumulados chegam a ', mark(ta.short(P.acumulado) + ' €', 'kpis', 'acumulado', w('Hotelaria', 'Proveitos totais (€)')), ' (', mark(ta.signed(P.variacao_acumulado, '%'), 'kpis', 'variacao_acumulado', w('Hotelaria', 'Proveitos totais (€)'), ta.cls(P.variacao_acumulado)), ')');
+      if (tm.status === 'ok') {
+        const med = (a) => d3.mean(tm.data.filter((r) => r.tipologia === 'Hotelaria' && r.indicador === 'Ocupação-cama (%)' && r.periodo.startsWith(a) && r.periodo.slice(5, 7) <= mes), (r) => r.valor);
+        const o = med(ano), oA = med(anoA);
+        if (o != null && oA != null) {
+          const b = document.createElement('b'); b.textContent = ta.dec1(o) + '%';
+          const b2 = document.createElement('b'); b2.className = ta.cls(o - oA); b2.textContent = ta.signed(o - oA, 'p.p.');
+          p3.append(', e a ocupação-cama média mensal é de ', b, ' (', b2, ')');
+        }
+      }
+      p3.append('.');
+      ps.push(p3);
+    }
+    if (me.status === 'ok' && me.data.length) {
+      const pt = me.data.find((r) => r.mercado === 'Portugal');
+      const ext = me.data.filter((r) => r.mercado !== 'Portugal');
+      const eA = d3.sum(ext, (r) => r.acumulado), eAh = d3.sum(ext, (r) => r.acumulado_homologo);
+      if (pt && eAh) {
+        const p4 = document.createElement('p');
+        const b = document.createElement('b'); b.textContent = ta.int(eA);
+        const b2 = document.createElement('b'); const ve = (eA / eAh - 1) * 100; b2.className = ta.cls(ve); b2.textContent = ta.signed(ve, '%');
+        p4.append('Os residentes no estrangeiro somam ', b, ' dormidas (', b2, '); os residentes em Portugal ', mark(ta.int(pt.acumulado), 'mercados', 'acumulado', 'mercado=Portugal'), ' (', mark(ta.signed(pt.variacao_acumulado, '%'), 'mercados', 'variacao_acumulado', 'mercado=Portugal', ta.cls(pt.variacao_acumulado)), `). O mercado nacional pesa ${ta.dec1(pt.quota_acumulado)}% das dormidas.`);
+        ps.push(p4);
+      }
+      const rel = me.data.filter((r) => r.mercado !== 'Outros Países' && r.mercado !== 'Portugal' && r.acumulado_homologo);
+      const sob = rel.slice().sort((a, b) => (b.acumulado - b.acumulado_homologo) - (a.acumulado - a.acumulado_homologo));
+      if (sob.length > 1) {
+        const up = sob[0], dn = sob[sob.length - 1];
+        const p5 = document.createElement('p');
+        const f = (r) => { const x = r.acumulado - r.acumulado_homologo; const b = document.createElement('b'); b.className = ta.cls(x); b.textContent = (x > 0 ? '+' : x < 0 ? '−' : '') + ta.int(Math.abs(x)); return b; };
+        p5.append(`Em número de dormidas, o mercado estrangeiro que mais ganhou foi ${up.mercado} (`, f(up), ') e o que mais perdeu foi ', `${dn.mercado} (`, f(dn), ').');
+        ps.push(p5);
+      }
+    }
+    if (il.status === 'ok' && il.data.length) {
+      const sobe = il.data.filter((r) => r.variacao_acumulado > 0).length;
+      const p6 = document.createElement('p');
+      p6.append(`Por ilha, ${sobe} das ${il.data.length} ilhas têm mais dormidas do que em ${anoA} (hotelaria e alojamento local).`);
+      ps.push(p6);
+    }
+    const pv = taVoosUlt();
+    if (pv) {
+      const r = taVoosResumo(taVoos('Desembarcados', 'Total'), pv), ri = taVoosResumo(taVoos('Desembarcados', 'Internacional'), pv), rt = taVoosResumo(taVoos('Desembarcados', 'Territorial'), pv);
+      const p7 = document.createElement('p');
+      const b = (t, c) => { const x = document.createElement('b'); x.textContent = t; if (c) x.className = c; return x; };
+      p7.append(`Nos aeroportos, de janeiro a ${ta.meses[+pv.slice(5, 7) - 1]} desembarcaram `, b(ta.int(r.acum)), ' passageiros (', b(ta.signed(r.varAcum, '%'), ta.cls(r.varAcum)), '): ', b(ta.int(rt.acum)), ' em voos territoriais (', b(ta.signed(rt.varAcum, '%'), ta.cls(rt.varAcum)), ') e ', b(ta.int(ri.acum)), ' em voos internacionais (', b(ta.signed(ri.varAcum, '%'), ta.cls(ri.varAcum)), '). Fonte: INE.');
+      ps.push(p7);
     }
     el.replaceChildren(...ps);
   });

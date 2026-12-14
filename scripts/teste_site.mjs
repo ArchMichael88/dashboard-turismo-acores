@@ -17,7 +17,7 @@ for (const [nome, vp] of [['desktop', { width: 1280, height: 900 }], ['telemovel
   p.on('console', (m) => { if (['error', 'warning'].includes(m.type())) rel.push(`[${nome}] consola ${m.type()}: ${m.text()}`); });
   p.on('pageerror', (e) => rel.push(`[${nome}] pageerror: ${e.message}`));
   p.on('requestfailed', (r) => rel.push(`[${nome}] falhou: ${r.url()} ${r.failure()?.errorText}`));
-  await p.goto(URL, { waitUntil: 'networkidle' });
+  await p.goto(URL + '?t=' + Date.now(), { waitUntil: 'networkidle' });
   await p.waitForTimeout(2500);
   for (const tab of ['turismo', 'transportes', 'analise']) {
     await p.click(`.ta-tab[data-tab="${tab}"]`);
