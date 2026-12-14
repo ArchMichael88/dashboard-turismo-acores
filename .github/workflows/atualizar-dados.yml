@@ -2,8 +2,10 @@ name: Atualizar dados SREA e INE
 
 on:
   schedule:
-    # Todos os dias às 13:00 UTC (12:00 nos Açores); o passo "Calendário" decide se há algo novo.
-    - cron: "0 13 * * *"
+    # Todos os dias por volta das 13:00 UTC (12:00 nos Açores); o passo "Calendário" decide se há algo novo.
+    # O GitHub atrasa ou salta agendamentos à hora certa: minuto fora da hora cheia e uma 2.ª corrida de reserva.
+    - cron: "17 13 * * *"
+    - cron: "43 17 * * *"
   workflow_dispatch:
 
 permissions:

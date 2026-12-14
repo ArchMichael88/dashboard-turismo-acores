@@ -27,6 +27,7 @@
       --cds-surface-popover: #212b3a; --cds-border: #334052; --cds-shadow-popover: 0 6px 20px rgba(0, 0, 0, 0.45);
     }
   }
+  [hidden] { display: none !important; }
   html, body { margin: 0; background: var(--color-bg); }
   body { max-width: 1240px; margin: 0 auto; padding: 16px; }
   @media (max-width: 640px) { body { padding: 8px; } }
@@ -401,6 +402,16 @@
     </div>
   </section>
 
+  <section class="ta-card ta-text" id="atualizacoes" aria-labelledby="atualizacoes-t">
+    <h3 id="atualizacoes-t">Como são atualizados os dados</h3>
+    <ul class="ta-list">
+      <li>O SREA publica os dados de turismo uma vez por mês, com cerca de dois meses de atraso; os passageiros aéreos vêm da API do INE.</li>
+      <li>Há uma verificação automática todos os dias por volta do meio-dia (hora dos Açores), guiada pelo calendário público de divulgações do SREA, e uma verificação extra às segundas-feiras.</li>
+      <li>Quando há dados novos, entram na base de dados e este painel mostra-os logo, porque lê diretamente da base de dados sempre que é aberto.</li>
+    </ul>
+    <p class="ta-note" data-draw="atualizacao-info">—</p>
+  </section>
+
   <details class="ta-foot" id="notas">
     <summary>Definições e notas</summary>
     <p>Dormidas: noites passadas pelos hóspedes. Hóspedes: pessoas que pernoitaram pelo menos uma noite. Estada média: dormidas ÷ hóspedes. RevPAR: proveitos de aposento por quarto disponível. ADR: proveitos de aposento por quarto ocupado. O total de alojamentos soma hotelaria, alojamento local e turismo rural.</p>
@@ -540,7 +551,10 @@
     const W = el.clientWidth || 600, H = 260;
     const ext = d3.extent(ok, (p) => p.v);
     const y = d3.scaleLinear().domain([Math.min(0, ext[0]), Math.max(0, ext[1])]).nice().range([H - 26, 12]);
-    const m = { t: 12, r: 16, b: 26, l: 50 };
+    const tmp = d3.select(el).append('svg').attr('width', 10).attr('height', 10);
+    const tw = d3.max(y.ticks(6), (v) => tmp.append('text').text(ta.signed(v, unit)).style('font-size', 'var(--cds-font-size-caption)').node().getComputedTextLength()) || 44;
+    tmp.remove();
+    const m = { t: 12, r: 16, b: 26, l: Math.max(tw + 14, 40) };
     const x = d3.scalePoint().domain(d3.range(12)).range([m.l, W - m.r]).padding(0.3);
     const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', aria);
     svg.append('g').attr('class', 'ta-gridline').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(6).tickSize(-(W - m.l - m.r)).tickFormat('')).select('.domain').remove();
@@ -608,6 +622,14 @@
     const f = r.ultima_recolha ? new Date(r.ultima_recolha).toLocaleString('pt-PT', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Atlantic/Azores' }) : '—';
     const s = document.createElement('span'); s.textContent = f; s.dataset.source = 'atualizacao'; s.dataset.field = 'ultima_recolha'; s.dataset.row = '0';
     el.replaceChildren(document.createTextNode('última recolha '), s);
+  });
+
+  taDef('atualizacao-info', (el) => {
+    const d = dash.data('atualizacao'); const k = ta.kpi('Total', 'Dormidas');
+    if (d.status === 'loading') return;
+    const r = d.status === 'ok' && d.data[0];
+    const f = r && r.ultima_recolha ? new Date(r.ultima_recolha).toLocaleString('pt-PT', { dateStyle: 'long', timeStyle: 'short', timeZone: 'Atlantic/Azores' }) : '—';
+    el.textContent = `Última atualização da base de dados: ${f}. Mês mais recente de turismo: ${k ? ta.mesNome(k.periodo) : '—'}.`;
   });
 
   taDef('lede', (el) => {
@@ -733,22 +755,24 @@
     el.replaceChildren();
     const campo = taMercPer === 'acum' ? 'variacao_acumulado' : 'variacao';
     const rows = d.data.filter((r) => r[campo] != null).sort((a, b) => b.acumulado - a.acumulado).slice(0, 16);
-    const W = el.clientWidth || 600, bh = 24, H = rows.length * bh + 30;
+    // Ecrã estreito (telemóvel): nome do mercado por cima da barra, em vez de ao lado.
+    const W = el.clientWidth || 600, estreito = W < 520, bh = estreito ? 40 : 24, H = rows.length * bh + 30;
     const tmp = d3.select(el).append('svg');
-    const lw = d3.max(rows, (r) => tmp.append('text').text(r.mercado).style('font-size', 'var(--cds-font-size-caption)').node().getComputedTextLength()) || 80;
+    const lw = estreito ? 0 : d3.max(rows, (r) => tmp.append('text').text(r.mercado).style('font-size', 'var(--cds-font-size-caption)').node().getComputedTextLength()) || 80;
     tmp.remove();
-    const m = { l: lw + 12, r: 60, t: 4, b: 22 };
+    const m = { l: lw + 12, r: estreito ? 52 : 60, t: 4, b: 22 };
+    const nt = estreito ? 3 : 5, by = estreito ? 18 : 4, bc = estreito ? 29 : bh / 2;
     const ext = d3.extent(rows, (r) => r[campo]);
     const x = d3.scaleLinear().domain([Math.min(0, ext[0]), Math.max(0, ext[1])]).nice().range([m.l + 44, W - m.r]);
     const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', `Variação homóloga das dormidas por mercado, ${taMercPer === 'acum' ? 'acumulado do ano' : 'último mês'}`);
-    svg.append('g').attr('class', 'ta-gridline').attr('transform', `translate(0,${m.t})`).call(d3.axisBottom(x).ticks(5).tickSize(H - m.t - m.b).tickFormat('')).select('.domain').remove();
-    svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(5).tickFormat((v) => ta.signed(v, '%'))).select('.domain').remove();
+    svg.append('g').attr('class', 'ta-gridline').attr('transform', `translate(0,${m.t})`).call(d3.axisBottom(x).ticks(nt).tickSize(H - m.t - m.b).tickFormat('')).select('.domain').remove();
+    svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(nt).tickFormat((v) => ta.signed(v, '%'))).select('.domain').remove();
     svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-axis)');
     const g = svg.selectAll('g.r').data(rows).join('g').attr('class', 'r').attr('transform', (_, i) => `translate(0,${m.t + i * bh})`);
-    g.append('text').attr('x', 0).attr('y', bh / 2).attr('dy', '0.3em').text((r) => r.mercado);
-    g.append('rect').attr('x', (r) => x(Math.min(0, r[campo]))).attr('y', 4).attr('height', bh - 8).attr('width', (r) => Math.max(1, Math.abs(x(r[campo]) - x(0))))
+    g.append('text').attr('x', 0).attr('y', estreito ? 9 : bh / 2).attr('dy', '0.3em').style('fill', estreito ? 'var(--color-fg)' : null).text((r) => r.mercado);
+    g.append('rect').attr('x', (r) => x(Math.min(0, r[campo]))).attr('y', by).attr('height', estreito ? 16 : bh - 8).attr('width', (r) => Math.max(1, Math.abs(x(r[campo]) - x(0))))
       .style('fill', (r) => (r[campo] >= 0 ? 'var(--color-ok)' : 'var(--color-bad)'));
-    g.append('text').attr('x', (r) => (r[campo] >= 0 ? x(r[campo]) + 4 : x(r[campo]) - 4)).attr('text-anchor', (r) => (r[campo] >= 0 ? 'start' : 'end')).attr('y', bh / 2).attr('dy', '0.3em')
+    g.append('text').attr('x', (r) => (r[campo] >= 0 ? x(r[campo]) + 4 : x(r[campo]) - 4)).attr('text-anchor', (r) => (r[campo] >= 0 ? 'start' : 'end')).attr('y', bc).attr('dy', '0.3em')
       .text((r) => ta.signed(r[campo], '%'));
     const tip = ta.tip(el);
     const acum = taMercPer === 'acum';
