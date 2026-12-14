@@ -1,0 +1,69 @@
+0012096 | Edifícios licenciados (N.º) por Localização geográfica (NUTS - 2024), Tipo de obra e Destino da obra; Mensal - INE, Inquérito aos projetos de obras de edificação e de demolição de edifícios
+0012097 | Fogos licenciados (N.º) em construções novas para habitação familiar por Localização geográfica (NUTS - 2024) e Tipologia do fogo; Mensal - INE, Inquérito aos projetos de obras de edificação e de demolição de edifícios
+0012098 | Fogos licenciados em construções novas para habitação familiar nos últimos 3 meses (N.º) por Localização geográfica (NUTS - 2024); Mensal - INE, Inquérito aos projetos de obras de edificação e de demolição de edifícios
+0012099 | Óbitos (N.º) por Local de residência (NUTS - 2024) e Sexo; Mensal - INE, Óbitos
+0012100 | Óbitos (N.º) por Local de residência (NUTS - 2024), Sexo e Grupo etário; Semanal - INE, Óbitos
+0012101 | Óbitos (N.º) por Local de residência (NUTS - 2024), Sexo, Grupo etário e Dia do óbito; Anual - INE, Óbitos
+0012102 | Óbitos (N.º) por Local de residência (NUTS - 2024), Sexo, Grupo etário (Grandes grupos) e Dia do óbito; Anual - INE, Óbitos
+0012103 | Compras através de Terminais de Pagamento Automático (€) por Localização geográfica (NUTS - 2024) e Proveniência geográfica do cartão bancário; Mensal - SIBS, Estatísticas das operações da Rede Multibanco
+0012104 | Levantamentos nacionais em Caixas Automáticos Multibanco (€) por Localização geográfica (NUTS - 2024); Mensal - SIBS, Estatísticas das operações da Rede Multibanco
+0012105 | Duração semanal efetiva de trabalho (Serie 2021 - h) da população empregada por conta de outrem por Local de residência (NUTS - 2024), Sexo e Setor de atividade económica (CAE Rev. 3); Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012106 | Duração semanal efetiva de trabalho (Série 2021 - h) da população empregada por Local de residência (NUTS - 2024), Sexo e Regime de duração de trabalho; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012107 | Duração semanal efetiva de trabalho (Série 2021 - h) da população empregada por Local de residência (NUTS - 2024), Sexo e Setor de atividade económica (CAE Rev. 3); Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012108 | Duração semanal efetiva de trabalho (Série 2021 - h) da população empregada por Local de residência (NUTS - 2024), Sexo e Situação na profissão; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012109 | Jovens com idade entre 16 e 34 anos não empregados que não estão em educação ou formação (Série 2021 - N.º) por Local de residência (NUTS - 2024) e Grupo etário; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012110 | Taxa de jovens com idade entre 16 e 34 anos não empregados que não estão em educação ou formação (Série 2021 - %) por Local de residência (NUTS - 2024) e Grupo etário; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012111 | População ativa (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo, Grupo etário e Nível de escolaridade mais elevado completo; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012112 | População desempregada (Série 2021 - N.º) por Local de residência (NUTS - 2024) e Sexo; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012113 | População empregada (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo e Duração semanal efetiva de trabalho; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012114 | População empregada (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo e Duração semanal habitual de trabalho; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012115 | População empregada (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo e Exercício de atividade secundária; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012116 | População empregada (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo e Profissão (Grande grupo - CPP 2010); Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012117 | População empregada (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo e Regime de duração de trabalho; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012118 | População empregada (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo e Situação na profissão; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012119 | População empregada (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo, Grupo etário e Nível de escolaridade mais elevado completo; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012120 | População empregada (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo, Sector de atividade económica (CAE Rev. 3) e Antiguidade no emprego; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012121 | População empregada (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sector de atividade económica (CAE Rev. 3) e Sector de atividade económica secundária (CAE Rev. 3); Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012122 | População empregada por conta de outrem (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo e Contrato de trabalho; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012123 | População empregada por conta de outrem (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo e Nível de escolaridade mais elevado completo; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012124 | População empregada por conta de outrem (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo e Profissão (Grande grupo - CPP 2010); Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012125 | População empregada por conta de outrem (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo e Regime de duração de trabalho; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012126 | População empregada por conta de outrem (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo, Sector de atividade económica (CAE Rev. 3) e Rendimento líquido mensal; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012127 | População inativa (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo e Condição perante o trabalho (inativo); Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012128 | População inativa (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo e Grupo etário; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012129 | População inativa com 16 e mais anos de idade (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo e Condição perante o trabalho (Inativo); Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012130 | População residente (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo e Grupo etário; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012131 | População residente com idade entre 16 e 89 anos (Série 2021 - N.º) por Local de residência (NUTS - 2024), Condição perante o trabalho e Condição perante o trabalho (auto classificação); Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012132 | População residente com idade entre 16 e 89 anos (Série 2021 - N.º) por Local de residência (NUTS - 2024), Sexo, Grupo etário e Nível de escolaridade mais elevado completo; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012133 | Rendimento médio mensal líquido (Série 2021 - €) da população empregada por conta de outrem por Local de residência (NUTS - 2024) e Profissão (Grande grupo - CPP 2010); Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012134 | Rendimento médio mensal líquido (Série 2021 - €) da população empregada por conta de outrem por Local de residência (NUTS - 2024) e Setor de atividade económica (CAE Rev. 3); Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012135 | Taxa de atividade da população em idade ativa (Série 2021 - %) por Local de residência (NUTS - 2024), Sexo, Grupo etário e Nível de escolaridade mais elevado completo; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012136 | Taxa de desemprego (Série 2021 - %) por Local de residência (NUTS - 2024) e Sexo; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012137 | Taxa de emprego (Série 2021 - %) por Local de residência (NUTS - 2024), Sexo, Grupo etário e Nível de escolaridade mais elevado completo; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012138 | Taxa de inatividade (Série 2021 - %) por Local de residência (NUTS - 2024), Sexo e Grupo etário; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012139 | População desempregada (Série 2021 - N.º) por Local de residência (NUTS - 2024) e Duração do desemprego; Trimestral - INE, Inquérito ao emprego (Série - 2021)
+0012140 | Agregados domésticos privados (N.º) por Local de residência à data dos Censos [2021] (NUTS - 2013), Sexo (representante do agregado doméstico privado), Grupo etário (representante do agregado doméstico privado) e Dimensão (agregado doméstico privado); Decenal - INE, Recenseamento da população e habitação - Censos 2021
+0010736 | Hóspedes (N.º) nos estabelecimentos de alojamento turístico por Localização geográfica (NUTS - 2013) e Segmento (alojamento turístico); Mensal - INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos
+0010737 | Distribuição da população residente com idade dos 18 aos 64 anos (%) por Sexo e Existência de responsabilidades de cuidados; Não periódica - Módulo ad hoc do Inquérito ao Emprego 2018 "Conciliação da vida profissional com a vida familiar"
+0010738 | Distribuição da população empregada com idade dos 18 aos 64 anos que cuida regularmente de filhos menores de 15 anos (%) por Sexo e Efeitos das responsabilidades parentais na atividade profissional; Não periódica - Módulo ad hoc do Inquérito ao Emprego 2018 "Conciliação da vida profissional com a vida familiar"
+0010739 | Distribuição da população residente com idade dos 18 aos 64 anos (%) por Sexo e Interrupção da carreira profissional para cuidar de filhos menores de 15 anos; Não periódica - Módulo ad hoc do Inquérito ao Emprego 2018 "Conciliação da vida profissional com a vida familiar"
+0010740 | Distribuição da população com idade dos 18 aos 64 anos, empregada e não empregada, com experiência profissional anterior, que interrompeu a carreira profissional para cuidar de filhos menores de 15 anos (%) por Sexo e Duração das interrupções; Não periódica - Módulo ad hoc do Inquérito ao Emprego 2018 "Conciliação da vida profissional com a vida familiar"
+0010741 | Distribuição da população com idade dos 18 aos 64 anos, empregada e não empregada, com experiência profissional anterior, que interrompeu a carreira profissional para cuidar de filhos menores de 15 anos (%) por Sexo e Gozo de licença parental alargada a tempo completo; Não periódica - Módulo ad hoc do Inquérito ao Emprego 2018 "Conciliação da vida profissional com a vida familiar"
+0010742 | Distribuição da população com idade dos 18 aos 64 anos, empregada e não empregada, com experiência profissional anterior (%) por Sexo e Interrupção da carreira profissional para cuidar de familiares dependentes com 15 e mais anos; Não periódica - Módulo ad hoc do Inquérito ao Emprego 2018 "Conciliação da vida profissional com a vida familiar"
+0010743 | 
+0010744 | 
+0010745 | 
+0010746 | 
+0010747 | 
+0010748 | 
+0010749 | 
+0010750 | 
+0010751 | 
+0010752 | 
+0010753 | 
+0010754 | 
+0010755 | 
+0010756 | 
+0010757 | Taxa de voluntariado da população residente com 15 e mais anos (%) por Local de residência (NUTS - 2013), Sexo e Tipo de trabalho voluntário; Não periódica - INE, Inquérito ao Trabalho Voluntário
+0010758 | Taxa de voluntariado da população residente com 15 e mais anos (%) por Sexo e Grupo etário; Não periódica - INE, Inquérito ao Trabalho Voluntário
+0010759 | Taxa de voluntariado da população residente com 15 e mais anos (%) por Sexo e Estado civil (De facto); Não periódica - INE, Inquérito ao Trabalho Voluntário
