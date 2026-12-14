@@ -501,7 +501,7 @@
 
     <h2 class="ta-h2">Próximas divulgações do SREA</h2>
     <div class="ta-card">
-      <p class="ta-sub">Do calendário público do SREA: só turismo e transportes. O painel recolhe os dados novos no próprio dia, por volta do meio-dia (hora dos Açores).</p>
+      <p class="ta-sub">Do calendário público do SREA: só as divulgações que alimentam este painel (atividade turística e passageiros aéreos). O painel recolhe os dados novos no próprio dia, por volta do meio-dia (hora dos Açores).</p>
       <ul class="ta-list" data-draw="kcal"></ul>
     </div>
   </section>
@@ -1396,7 +1396,7 @@
       const d = K(); if (d.status === 'error') return ta.err(ul, 'Dados indisponíveis.');
       if (d.status !== 'ok') return ul.replaceChildren();
       const hoje = new Date().toISOString().slice(0, 10);
-      const ev = d.data.filter((r) => r.fonte === 'CAL-SREA' && r.valor === 1 && r.periodo >= hoje && !/Alojamentos Familiares/i.test(r.serie)).sort((a, b) => (a.periodo < b.periodo ? -1 : 1)).slice(0, 8);
+      const ev = d.data.filter((r) => r.fonte === 'CAL-SREA' && r.valor === 1 && r.periodo >= hoje && /Atividade Turística|Passageiros Aéreos/i.test(r.serie)).sort((a, b) => (a.periodo < b.periodo ? -1 : 1)).slice(0, 8);
       if (!ev.length) { const li = document.createElement('li'); li.textContent = 'O calendário entra na base de dados na próxima recolha automática.'; return ul.replaceChildren(li); }
       ul.replaceChildren(...ev.map((r) => {
         const li = document.createElement('li'); const b = document.createElement('b');

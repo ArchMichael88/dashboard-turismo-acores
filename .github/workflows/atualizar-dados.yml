@@ -69,6 +69,17 @@ jobs:
         if: steps.ine.outcome == 'success' && env.INGEST_TOKEN != ''
         run: python scripts/load_supabase.py data/voos.csv data/voos_manifest.json
 
+      # Comparação Açores / Madeira / Portugal (separador KPI): dormidas e hóspedes por NUTS II, API do INE.
+      - name: Turismo por região (INE)
+        id: nuts
+        continue-on-error: true
+        run: python scripts/ine_nuts.py
+
+      - name: Gravar turismo por região no Supabase
+        if: steps.nuts.outcome == 'success' && env.INGEST_TOKEN != ''
+        continue-on-error: true
+        run: python scripts/load_supabase.py data/ine_nuts.csv data/ine_nuts_manifest.json
+
       - name: Guardar dados no repositório
         run: |
           git config user.name "github-actions[bot]"
