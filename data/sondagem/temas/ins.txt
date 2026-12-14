@@ -1,0 +1,96 @@
+# https://srea.azores.gov.pt/wp-content/uploads/2026/09/INS_2025_RAA_.xlsx (2026-09-28 11:25)
+=== folha 'Índice' (20, 1)
+                                    0
+0                                 NaN
+1                                 NaN
+2                                 NaN
+3                                 NaN
+4                              ÍNDICE
+5   Q1 - População residente com 1...
+6   Q2 - População residente com 1...
+7   Q3 - População residente com 1...
+8   Q4 - População residente com 1...
+9   Q5 - População residente com 1...
+10  Q6 - População residente com 1...
+11  Q7 - População residente com 1...
+12  Q8 - Proporção da população co...
+13  Q9 - Proporção da população re...
+14  QMC1 - População residente com...
+15  QMC2 - População residente com...
+16  QMC3 - População residente com...
+17  QMC4 - População residente com...
+18                     Metainformação
+19               Sinais Convencionais
+=== folha 'Q1' (5, 19)
+                                  0                    1                       2                                  3                                  4                                  5                     6                                  7        8                                  9                                  10        11        12                  13                        14                  15         16                                 17
+0  Q1 - População residente com 1...                  NaN                     NaN                                NaN                                NaN                                NaN                   NaN                                NaN      NaN                                NaN                                NaN       NaN       NaN                 NaN                       NaN                 NaN        NaN                                NaN
+1                       R. A. Açores  População residente  Tipo de doença crónica                                NaN                                NaN                                NaN                   NaN                                NaN      NaN                                NaN                                NaN       NaN       NaN                 NaN                       NaN                 NaN        NaN                                NaN
+2                                NaN                  NaN                    Asma  Bronquite crónica, doença pulm...  Enfarte do miocárdio e respeti...  Doença coronária ou angina de ...  Hipertensão arterial  Acidente vascular cerebral e r...  Artrose  Dores lombares ou outros probl...  Dores cervicais ou outros prob...  Diabetes  Alergias  Cirrose \nhepática  Incontinência \nurinária  Problemas \nrenais  Depressão  Colesterol elevado \n(níveis e...
+3                                N.º               210196                   15796                              11615                               4504                               8557                 59211                               4526    38558                              73375                              49167     26235     37179                   x                     16686               10117      32476                              56677
+4                                  %                  NaN                     7.5                                5.5                                2.1                                4.1                  28.2                                2.2     18.3                               34.9                               23.4      12.5      17.7                   x                       7.9                 4.8       15.5                                 27
+=== folha 'Q2' (4, 5)
+                                   0                    1                 2         3                 4
+0  Q2 - População residente com 1...                  NaN               NaN       NaN               NaN
+1                       R. A. Açores  População residente  Muito bom ou bom  Razoável  Muito mau ou mau
+2                                N.º               210196            121304     66246             20596
+3                                  %                  NaN              57.7      31.5               9.8
+=== folha 'Q3' (4, 6)
+                                   0                    1                      2                              3                      4                5
+0  Q3 - População residente com 1...                  NaN                    NaN                            NaN                    NaN              NaN
+1                       R. A. Açores  População residente  Há menos \nde 6 meses  Entre 6 e menos \nde 12 meses  Há 12 meses \nou mais  Nunca consultou
+2                                N.º               210196                  73985                          44341                  83902                x
+3                                  %                  NaN                   35.2                           21.1                   39.9                x
+=== folha 'Q4' (5, 6)
+                                   0                    1                                  2                                  3                                  4                            5
+0  Q4 - População residente com 1...                  NaN                                NaN                                NaN                                NaN                          NaN
+1                       R. A. Açores  População residente  Classes de Índice de massa cor...                                NaN                                NaN                          NaN
+2                                NaN                  NaN     Baixo peso\n(IMC < 18,5 kg/m²)  Peso normal\n(IMC ≥ 18,5 Kg/m²...  Pré-obesidade\n(IMC ≥ 25 Kg/m²...  Obesidade\n(IMC ≥ 30 kg/m²)
+3                                N.º               202509                                  x                              70747                              75132                        53799
+4                                  %                  NaN                                  x                               34.9                               37.1                         26.6
+=== folha 'Q5' (5, 7)
+                                   0                    1                                  2                       3                       4                            5      6
+0  Q5 - População residente com 1...                  NaN                                NaN                     NaN                     NaN                          NaN    NaN
+1                       R. A. Açores  População residente  Frequência do consumo de legum...                     NaN                     NaN                          NaN    NaN
+2                                NaN                  NaN          Uma vez ou \nmais por dia  4 a 6 vezes por semana  1 a 3 vezes por semana  Menos de uma vez por semana  Nunca
+3                                N.º               210196                              49822                   52225                   69046                        24705   9825
+4                                  %                  NaN                               23.7                    24.8                    32.8                         11.8    4.7
+=== folha 'Q6' (5, 9)
+                                   0                    1                                  2            3             4            5               6                                  7               8
+0  Q5 - População residente com 1...                  NaN                                NaN          NaN           NaN          NaN             NaN                                NaN             NaN
+1                       R. A. Açores  População residente  Consumiu nos 12 meses anterior...          NaN           NaN          NaN             NaN  Não consumiu nos 12 meses ante...  Nunca consumiu
+2                                NaN                  NaN                              Total  Diariamente  Semanalmente  Mensalmente  Ocasionalmente                                NaN             NaN
+3                                N.º               210196                             132051        21887         35858        40211           34095                              18510           54750
+4                                  %                  NaN                               62.8         10.4          17.1         19.1            16.2                                8.8              26
+=== folha 'Q7' (5, 8)
+                                   0                    1            2            3           4        5                    6                 7
+0  Q7 - População residente com 1...                  NaN          NaN          NaN         NaN      NaN                  NaN               NaN
+1                       R. A. Açores  População residente  Não fumador          NaN         NaN  Fumador                  NaN               NaN
+2                                NaN                  NaN        Total  Nunca fumou  Ex-fumador    Total  Fuma ocasionalmente  Fuma diariamente
+3                                N.º               210196       165397       120673       44724    40914                    x             38061
+4                                  %                  NaN         78.7         57.4        21.3     19.5                    x              18.1
+=== folha 'Q8' (4, 3)
+                                   0                          1                              2
+0  Q8 - Proporção da população co...                        NaN                            NaN
+1                       R. A. Açores  Medicamentos \nprescritos  Medicamentos \nnão prescritos
+2                                NaN                        NaN                            NaN
+3                                  %                       58.5                           36.7
+=== folha 'Q9' (4, 2)
+                                   0                          1
+0  Q9 - Proporção da população re...                        NaN
+1                       R. A. Açores  Medicamentos \nprescritos
+2                                NaN                        NaN
+3                                  %                       47.6
+=== folha 'QMC1' (5, 4)
+                                   0                    1                                  2                             3
+0  QMC1 - População residente com...                  NaN                                NaN                           NaN
+1                       R. A. Açores  População residente  Apreciação sobre o estado de s...                           NaN
+2                                NaN                  NaN                   Muito bom ou bom  Razoável ou Mau ou muito mau
+3                                N.º                34154                              31572                          2270
+4                                  %                  NaN                               92.4                           6.6
+=== folha 'QMC2' (5, 3)
+                                   0                      1                                  2
+0  QMC2 - População residente com...                    NaN                                NaN
+1                       R. A. Açores  População \nresidente  Com problemas de saúde que afe...
+2                                NaN                    NaN                                NaN
+3                                N.º                  34154                               5355
+4                                  %                    NaN                               15.7

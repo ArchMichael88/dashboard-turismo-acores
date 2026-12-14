@@ -1,0 +1,588 @@
+# https://srea.azores.gov.pt/wp-content/uploads/2025/11/Projeccoes-de-Populacao-Residente-2015-2080.xls (2025-11-05 11:44)
+=== folha 'Índice' (12, 3)
+     0                                  1             2
+0  NaN                                NaN           NaN
+1  NaN          Índice - lista de quadros  nº de folhas
+2  NaN  Esperança de vida à nascença (...             1
+3  NaN  Quociente de mortalidade (proj...             5
+4  NaN  Índice sintético de fecundidad...             1
+5  NaN  Taxa de fecundidade (projeções...             3
+6  NaN  Saldo migratório (projeções 20...             1
+7  NaN  População residente (projeções...             7
+8  NaN  Índice de dependência de idoso...             1
+9  NaN  Índice de dependência de joven...             1
+10 NaN  Índice de envelhecimento (proj...             1
+11 NaN  Índice de sustentabilidade pot...             1
+=== folha 'e0' (80, 19)
+                                   0     1                                2                                  3   4      5   6        7   8      9   10     11  12     13  14             15  16     17
+0                                 NaN   NaN                              NaN                                NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+1                                 NaN   NaN                              NaN                                NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+2                   http://www.ine.pt   NaN                              NaN                                NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+3                                 NaN   NaN                              NaN                                NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+4                                 NaN   NaN                              NaN                                NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+5   Local de residência (NUTS - 2013)   NaN  Período de referência dos dados  Esperança de vida à nascença (... NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+6                                 NaN   NaN                              NaN                            Cenário NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+7                                 NaN   NaN                              NaN                              Baixo NaN    NaN NaN  Central NaN    NaN NaN   Alto NaN    NaN NaN  Sem migrações NaN    NaN
+8                                 NaN   NaN                              NaN                               Sexo NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+9                                 NaN   NaN                              NaN                                  H NaN      M NaN        H NaN      M NaN      H NaN      M NaN              H NaN      M
+10                                NaN   NaN                              NaN                               Ano  NaN   Ano  NaN     Ano  NaN   Ano  NaN   Ano  NaN   Ano  NaN           Ano  NaN   Ano 
+11         Região Autónoma dos Açores  20.0                             2080                              84.33 NaN   90.3 NaN    84.33 NaN   90.3 NaN  85.62 NaN  91.02 NaN          84.33 NaN   90.3
+12                                NaN   NaN                             2079                              84.19 NaN  90.17 NaN    84.19 NaN  90.17 NaN  85.48 NaN  90.89 NaN          84.19 NaN  90.17
+13                                NaN   NaN                             2078                              84.07 NaN  90.07 NaN    84.07 NaN  90.07 NaN  85.36 NaN   90.8 NaN          84.07 NaN  90.07
+14                                NaN   NaN                             2077                              83.95 NaN  89.97 NaN    83.95 NaN  89.97 NaN  85.25 NaN  90.71 NaN          83.95 NaN  89.97
+15                                NaN   NaN                             2076                              83.83 NaN  89.87 NaN    83.83 NaN  89.87 NaN  85.12 NaN  90.61 NaN          83.83 NaN  89.87
+16                                NaN   NaN                             2075                               83.7 NaN  89.76 NaN     83.7 NaN  89.76 NaN     85 NaN  90.52 NaN           83.7 NaN  89.76
+17                                NaN   NaN                             2074                              83.58 NaN  89.66 NaN    83.58 NaN  89.66 NaN  84.87 NaN  90.43 NaN          83.58 NaN  89.66
+18                                NaN   NaN                             2073                              83.45 NaN  89.54 NaN    83.45 NaN  89.54 NaN  84.74 NaN  90.31 NaN          83.45 NaN  89.54
+19                                NaN   NaN                             2072                              83.31 NaN  89.42 NaN    83.31 NaN  89.42 NaN   84.6 NaN   90.2 NaN          83.31 NaN  89.42
+20                                NaN   NaN                             2071                              83.17 NaN   89.3 NaN    83.17 NaN   89.3 NaN  84.47 NaN  90.08 NaN          83.17 NaN   89.3
+21                                NaN   NaN                             2070                              83.02 NaN  89.14 NaN    83.02 NaN  89.14 NaN   84.3 NaN  89.93 NaN          83.02 NaN  89.14
+22                                NaN   NaN                             2069                              82.87 NaN  88.99 NaN    82.87 NaN  88.99 NaN  84.15 NaN  89.78 NaN          82.87 NaN  88.99
+23                                NaN   NaN                             2068                              82.72 NaN  88.84 NaN    82.72 NaN  88.84 NaN     84 NaN  89.64 NaN          82.72 NaN  88.84
+24                                NaN   NaN                             2067                              82.59 NaN  88.74 NaN    82.59 NaN  88.74 NaN  83.87 NaN  89.55 NaN          82.59 NaN  88.74
+25                                NaN   NaN                             2066                              82.46 NaN  88.63 NaN    82.46 NaN  88.63 NaN  83.73 NaN  89.44 NaN          82.46 NaN  88.63
+26                                NaN   NaN                             2065                              82.32 NaN  88.51 NaN    82.32 NaN  88.51 NaN  83.61 NaN  89.35 NaN          82.32 NaN  88.51
+27                                NaN   NaN                             2064                              82.19 NaN   88.4 NaN    82.19 NaN   88.4 NaN  83.47 NaN  89.24 NaN          82.19 NaN   88.4
+28                                NaN   NaN                             2063                              82.05 NaN  88.29 NaN    82.05 NaN  88.29 NaN  83.33 NaN  89.13 NaN          82.05 NaN  88.29
+29                                NaN   NaN                             2062                              81.91 NaN  88.16 NaN    81.91 NaN  88.16 NaN  83.17 NaN     89 NaN          81.91 NaN  88.16
+30                                NaN   NaN                             2061                              81.77 NaN  88.03 NaN    81.77 NaN  88.03 NaN  83.03 NaN  88.88 NaN          81.77 NaN  88.03
+31                                NaN   NaN                             2060                              81.62 NaN   87.9 NaN    81.62 NaN   87.9 NaN  82.87 NaN  88.75 NaN          81.62 NaN   87.9
+32                                NaN   NaN                             2059                              81.46 NaN  87.74 NaN    81.46 NaN  87.74 NaN  82.71 NaN  88.59 NaN          81.46 NaN  87.74
+33                                NaN   NaN                             2058                               81.3 NaN  87.58 NaN     81.3 NaN  87.58 NaN  82.55 NaN  88.43 NaN           81.3 NaN  87.58
+34                                NaN   NaN                             2057                              81.14 NaN  87.43 NaN    81.14 NaN  87.43 NaN  82.38 NaN  88.29 NaN          81.14 NaN  87.43
+35                                NaN   NaN                             2056                                 81 NaN  87.31 NaN       81 NaN  87.31 NaN  82.23 NaN  88.17 NaN             81 NaN  87.31
+36                                NaN   NaN                             2055                              80.85 NaN  87.19 NaN    80.85 NaN  87.19 NaN  82.08 NaN  88.06 NaN          80.85 NaN  87.19
+37                                NaN   NaN                             2054                              80.71 NaN  87.07 NaN    80.71 NaN  87.07 NaN  81.94 NaN  87.94 NaN          80.71 NaN  87.07
+38                                NaN   NaN                             2053                              80.56 NaN  86.94 NaN    80.56 NaN  86.94 NaN  81.78 NaN  87.81 NaN          80.56 NaN  86.94
+39                                NaN   NaN                             2052                              80.41 NaN  86.82 NaN    80.41 NaN  86.82 NaN  81.63 NaN   87.7 NaN          80.41 NaN  86.82
+40                                NaN   NaN                             2051                              80.26 NaN  86.68 NaN    80.26 NaN  86.68 NaN  81.48 NaN  87.57 NaN          80.26 NaN  86.68
+41                                NaN   NaN                             2050                               80.1 NaN  86.54 NaN     80.1 NaN  86.54 NaN  81.32 NaN  87.44 NaN           80.1 NaN  86.54
+42                                NaN   NaN                             2049                              79.94 NaN   86.4 NaN    79.94 NaN   86.4 NaN  81.15 NaN  87.29 NaN          79.94 NaN   86.4
+43                                NaN   NaN                             2048                              79.77 NaN  86.23 NaN    79.77 NaN  86.23 NaN  80.97 NaN  87.12 NaN          79.77 NaN  86.23
+44                                NaN   NaN                             2047                               79.6 NaN  86.07 NaN     79.6 NaN  86.07 NaN  80.79 NaN  86.95 NaN           79.6 NaN  86.07
+45                                NaN   NaN                             2046                              79.43 NaN  85.91 NaN    79.43 NaN  85.91 NaN  80.61 NaN  86.79 NaN          79.43 NaN  85.91
+46                                NaN   NaN                             2045                              79.27 NaN  85.78 NaN    79.27 NaN  85.78 NaN  80.46 NaN  86.67 NaN          79.27 NaN  85.78
+47                                NaN   NaN                             2044                              79.12 NaN  85.64 NaN    79.12 NaN  85.64 NaN  80.29 NaN  86.54 NaN          79.12 NaN  85.64
+48                                NaN   NaN                             2043                              78.96 NaN   85.5 NaN    78.96 NaN   85.5 NaN  80.13 NaN  86.41 NaN          78.96 NaN   85.5
+49                                NaN   NaN                             2042                              78.79 NaN  85.37 NaN    78.79 NaN  85.37 NaN  79.96 NaN  86.27 NaN          78.79 NaN  85.37
+... últimas linhas:
+                                   0   1     2      3   4      5   6      7   8      9   10     11  12     13  14     15  16     17
+72                                NaN NaN  2019  74.42 NaN  81.57 NaN  74.42 NaN  81.57 NaN  75.04 NaN  82.07 NaN  74.42 NaN  81.57
+73                                NaN NaN  2018   74.2 NaN  81.39 NaN   74.2 NaN  81.39 NaN  74.76 NaN  81.85 NaN   74.2 NaN  81.39
+74                                NaN NaN  2017  73.97 NaN  81.21 NaN  73.97 NaN  81.21 NaN  74.47 NaN  81.61 NaN  73.97 NaN  81.21
+75  Esperança de vida à nascença (... NaN   NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN
+76                                NaN NaN   NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN
+77                                NaN NaN   NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN
+78                                NaN NaN   NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN
+79  Última atualização destes dado... NaN   NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN
+=== folha 'MetaInfo_e0' (24, 2)
+                                    0                                  1
+0                                 NaN                                NaN
+1   Metainformação associada ao qu...                                NaN
+2                                 NaN                                NaN
+3                                 NaN                                NaN
+4   Esperança de vida à nascença (...                                NaN
+5                          Designação  Esperança de vida à nascença (...
+6                       Periodicidade                              Anual
+7                               Fonte  INE, Projeções da população re...
+8         Primeiro período disponível                               2017
+9           Ultimo período disponível                               2080
+10                          Dimensões                                NaN
+11                         Dimensão 1    Período de referência dos dados
+12                         Dimensão 2  Local de residência (NUTS - 2013)
+13                         Dimensão 3                               Sexo
+14                         Dimensão 4                            Cenário
+15                          Conceitos                                NaN
+16       ESPERANÇA DE VIDA À NASCE...  Número médio de anos que uma p...
+17                POPULAÇÃO RESIDENTE  Conjunto de pessoas que, indep...
+18              PERÍODO DE REFERÊNCIA  Período de tempo a que a infor...
+19                          Definição                                NaN
+20                            Fórmula                                NaN
+21        Unidade de Medida (símbolo)                          Ano (Ano)
+22                     Potência de 10                                  0
+23         Data da última atualização                        29-Mar-2017
+=== folha 'qx-parte1' (119, 255)
+                                   0     1        2                                  3   4      5   6        7   8      9   10     11  12     13  14             15  16     17
+0                                 NaN   NaN      NaN                                NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+1                                 NaN   NaN      NaN                                NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+2                   http://www.ine.pt   NaN      NaN                                NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+3                                 NaN   NaN      NaN                                NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+4                                 NaN   NaN      NaN                                NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+5   Local de residência (NUTS - 2013)   NaN    Idade  Quociente de mortalidade (proj... NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+6                                 NaN   NaN      NaN    Período de referência dos dados NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+7                                 NaN   NaN      NaN                               2080 NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+8                                 NaN   NaN      NaN                            Cenário NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+9                                 NaN   NaN      NaN                              Baixo NaN    NaN NaN  Central NaN    NaN NaN   Alto NaN    NaN NaN  Sem migrações NaN    NaN
+10                                NaN   NaN      NaN                               Sexo NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+11                                NaN   NaN      NaN                                  H NaN      M NaN        H NaN      M NaN      H NaN      M NaN              H NaN      M
+12                                NaN   NaN      NaN                                 -  NaN     -  NaN       -  NaN     -  NaN     -  NaN     -  NaN             -  NaN     - 
+13         Região Autónoma dos Açores  20.0   0 anos                              0.023 NaN  0.011 NaN    0.023 NaN  0.011 NaN  0.008 NaN  0.004 NaN          0.023 NaN  0.011
+14                                NaN   NaN    1 ano                              0.006 NaN  0.002 NaN    0.006 NaN  0.002 NaN  0.003 NaN  0.001 NaN          0.006 NaN  0.002
+15                                NaN   NaN   2 anos                              0.003 NaN  0.003 NaN    0.003 NaN  0.003 NaN  0.001 NaN  0.001 NaN          0.003 NaN  0.003
+16                                NaN   NaN   3 anos                              0.003 NaN  0.003 NaN    0.003 NaN  0.003 NaN  0.001 NaN  0.001 NaN          0.003 NaN  0.003
+17                                NaN   NaN   4 anos                              0.003 NaN  0.004 NaN    0.003 NaN  0.004 NaN  0.002 NaN  0.002 NaN          0.003 NaN  0.004
+18                                NaN   NaN   5 anos                              0.004 NaN  0.004 NaN    0.004 NaN  0.004 NaN  0.002 NaN  0.002 NaN          0.004 NaN  0.004
+19                                NaN   NaN   6 anos                              0.005 NaN  0.005 NaN    0.005 NaN  0.005 NaN  0.003 NaN  0.003 NaN          0.005 NaN  0.005
+20                                NaN   NaN   7 anos                              0.007 NaN  0.006 NaN    0.007 NaN  0.006 NaN  0.004 NaN  0.003 NaN          0.007 NaN  0.006
+21                                NaN   NaN   8 anos                              0.009 NaN  0.007 NaN    0.009 NaN  0.007 NaN  0.005 NaN  0.004 NaN          0.009 NaN  0.007
+22                                NaN   NaN   9 anos                              0.011 NaN  0.008 NaN    0.011 NaN  0.008 NaN  0.006 NaN  0.004 NaN          0.011 NaN  0.008
+23                                NaN   NaN  10 anos                              0.014 NaN  0.009 NaN    0.014 NaN  0.009 NaN  0.007 NaN  0.004 NaN          0.014 NaN  0.009
+24                                NaN   NaN  11 anos                              0.016 NaN  0.009 NaN    0.016 NaN  0.009 NaN  0.008 NaN  0.005 NaN          0.016 NaN  0.009
+25                                NaN   NaN  12 anos                              0.018 NaN  0.009 NaN    0.018 NaN  0.009 NaN  0.009 NaN  0.005 NaN          0.018 NaN  0.009
+26                                NaN   NaN  13 anos                               0.02 NaN   0.01 NaN     0.02 NaN   0.01 NaN  0.011 NaN  0.005 NaN           0.02 NaN   0.01
+27                                NaN   NaN  14 anos                              0.021 NaN  0.011 NaN    0.021 NaN  0.011 NaN  0.012 NaN  0.006 NaN          0.021 NaN  0.011
+28                                NaN   NaN  15 anos                              0.023 NaN  0.012 NaN    0.023 NaN  0.012 NaN  0.013 NaN  0.006 NaN          0.023 NaN  0.012
+29                                NaN   NaN  16 anos                              0.024 NaN  0.013 NaN    0.024 NaN  0.013 NaN  0.014 NaN  0.007 NaN          0.024 NaN  0.013
+30                                NaN   NaN  17 anos                              0.027 NaN  0.015 NaN    0.027 NaN  0.015 NaN  0.015 NaN  0.009 NaN          0.027 NaN  0.015
+31                                NaN   NaN  18 anos                               0.03 NaN  0.018 NaN     0.03 NaN  0.018 NaN  0.017 NaN  0.011 NaN           0.03 NaN  0.018
+32                                NaN   NaN  19 anos                              0.033 NaN  0.021 NaN    0.033 NaN  0.021 NaN   0.02 NaN  0.013 NaN          0.033 NaN  0.021
+33                                NaN   NaN  20 anos                              0.038 NaN  0.025 NaN    0.038 NaN  0.025 NaN  0.023 NaN  0.016 NaN          0.038 NaN  0.025
+34                                NaN   NaN  21 anos                              0.045 NaN  0.028 NaN    0.045 NaN  0.028 NaN  0.027 NaN  0.018 NaN          0.045 NaN  0.028
+35                                NaN   NaN  22 anos                              0.053 NaN  0.032 NaN    0.053 NaN  0.032 NaN  0.033 NaN  0.021 NaN          0.053 NaN  0.032
+36                                NaN   NaN  23 anos                              0.062 NaN  0.036 NaN    0.062 NaN  0.036 NaN   0.04 NaN  0.023 NaN          0.062 NaN  0.036
+37                                NaN   NaN  24 anos                              0.073 NaN   0.04 NaN    0.073 NaN   0.04 NaN  0.047 NaN  0.026 NaN          0.073 NaN   0.04
+38                                NaN   NaN  25 anos                              0.085 NaN  0.043 NaN    0.085 NaN  0.043 NaN  0.056 NaN  0.028 NaN          0.085 NaN  0.043
+39                                NaN   NaN  26 anos                              0.098 NaN  0.047 NaN    0.098 NaN  0.047 NaN  0.066 NaN  0.031 NaN          0.098 NaN  0.047
+40                                NaN   NaN  27 anos                              0.113 NaN  0.052 NaN    0.113 NaN  0.052 NaN  0.077 NaN  0.034 NaN          0.113 NaN  0.052
+41                                NaN   NaN  28 anos                              0.131 NaN  0.058 NaN    0.131 NaN  0.058 NaN   0.09 NaN  0.038 NaN          0.131 NaN  0.058
+42                                NaN   NaN  29 anos                              0.151 NaN  0.065 NaN    0.151 NaN  0.065 NaN  0.106 NaN  0.043 NaN          0.151 NaN  0.065
+43                                NaN   NaN  30 anos                              0.176 NaN  0.073 NaN    0.176 NaN  0.073 NaN  0.126 NaN  0.049 NaN          0.176 NaN  0.073
+44                                NaN   NaN  31 anos                              0.204 NaN  0.083 NaN    0.204 NaN  0.083 NaN  0.148 NaN  0.056 NaN          0.204 NaN  0.083
+45                                NaN   NaN  32 anos                              0.235 NaN  0.093 NaN    0.235 NaN  0.093 NaN  0.174 NaN  0.064 NaN          0.235 NaN  0.093
+46                                NaN   NaN  33 anos                              0.272 NaN  0.106 NaN    0.272 NaN  0.106 NaN  0.204 NaN  0.073 NaN          0.272 NaN  0.106
+47                                NaN   NaN  34 anos                              0.314 NaN   0.12 NaN    0.314 NaN   0.12 NaN  0.239 NaN  0.083 NaN          0.314 NaN   0.12
+48                                NaN   NaN  35 anos                              0.364 NaN  0.136 NaN    0.364 NaN  0.136 NaN   0.28 NaN  0.096 NaN          0.364 NaN  0.136
+49                                NaN   NaN  36 anos                              0.421 NaN  0.154 NaN    0.421 NaN  0.154 NaN  0.329 NaN   0.11 NaN          0.421 NaN  0.154
+... últimas linhas:
+                                    0   1         2        3   4        5   6        7   8        9   10       11  12       13  14       15  16       17
+111                                NaN NaN   98 anos  397.603 NaN   296.75 NaN  397.603 NaN   296.75 NaN  382.394 NaN  298.196 NaN  397.603 NaN   296.75
+112                                NaN NaN   99 anos   431.84 NaN  330.285 NaN   431.84 NaN  330.285 NaN  416.931 NaN  332.418 NaN   431.84 NaN  330.285
+113                                NaN NaN  100 anos  466.062 NaN  364.552 NaN  466.062 NaN  364.552 NaN  451.571 NaN  367.456 NaN  466.062 NaN  364.552
+114  Quociente de mortalidade (proj... NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+115                                NaN NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+116                                NaN NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+117                                NaN NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+118  Última atualização destes dado... NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+=== folha 'qx-parte2' (119, 255)
+                                   0     1        2                                  3   4      5   6      7   8      9   10       11  12     13  14     15  16     17
+0                                 NaN   NaN      NaN                                NaN NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN
+1                                 NaN   NaN      NaN                                NaN NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN
+2                   http://www.ine.pt   NaN      NaN                                NaN NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN
+3                                 NaN   NaN      NaN                                NaN NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN
+4                                 NaN   NaN      NaN                                NaN NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN
+5   Local de residência (NUTS - 2013)   NaN    Idade  Quociente de mortalidade (proj... NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN
+6                                 NaN   NaN      NaN    Período de referência dos dados NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN
+7                                 NaN   NaN      NaN                               2065 NaN    NaN NaN   2064 NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN
+8                                 NaN   NaN      NaN                            Cenário NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN
+9                                 NaN   NaN      NaN                      Sem migrações NaN    NaN NaN  Baixo NaN    NaN NaN  Central NaN    NaN NaN   Alto NaN    NaN
+10                                NaN   NaN      NaN                               Sexo NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN
+11                                NaN   NaN      NaN                                  H NaN      M NaN      H NaN      M NaN        H NaN      M NaN      H NaN      M
+12                                NaN   NaN      NaN                                 -  NaN     -  NaN     -  NaN     -  NaN       -  NaN     -  NaN     -  NaN     - 
+13         Região Autónoma dos Açores  20.0   0 anos                              0.085 NaN  0.036 NaN  0.092 NaN  0.039 NaN    0.092 NaN  0.039 NaN   0.04 NaN  0.017
+14                                NaN   NaN    1 ano                              0.017 NaN  0.007 NaN  0.018 NaN  0.007 NaN    0.018 NaN  0.007 NaN  0.009 NaN  0.003
+15                                NaN   NaN   2 anos                              0.009 NaN  0.007 NaN  0.009 NaN  0.007 NaN    0.009 NaN  0.007 NaN  0.005 NaN  0.003
+16                                NaN   NaN   3 anos                              0.007 NaN  0.007 NaN  0.008 NaN  0.008 NaN    0.008 NaN  0.008 NaN  0.004 NaN  0.004
+17                                NaN   NaN   4 anos                              0.008 NaN  0.008 NaN  0.009 NaN  0.009 NaN    0.009 NaN  0.009 NaN  0.004 NaN  0.004
+18                                NaN   NaN   5 anos                               0.01 NaN  0.009 NaN   0.01 NaN  0.009 NaN     0.01 NaN  0.009 NaN  0.005 NaN  0.005
+19                                NaN   NaN   6 anos                              0.013 NaN   0.01 NaN  0.013 NaN  0.011 NaN    0.013 NaN  0.011 NaN  0.007 NaN  0.006
+20                                NaN   NaN   7 anos                              0.016 NaN  0.011 NaN  0.017 NaN  0.012 NaN    0.017 NaN  0.012 NaN  0.009 NaN  0.006
+21                                NaN   NaN   8 anos                               0.02 NaN  0.012 NaN  0.021 NaN  0.013 NaN    0.021 NaN  0.013 NaN  0.012 NaN  0.007
+22                                NaN   NaN   9 anos                              0.024 NaN  0.014 NaN  0.026 NaN  0.014 NaN    0.026 NaN  0.014 NaN  0.014 NaN  0.008
+23                                NaN   NaN  10 anos                              0.029 NaN  0.015 NaN   0.03 NaN  0.015 NaN     0.03 NaN  0.015 NaN  0.017 NaN  0.009
+24                                NaN   NaN  11 anos                              0.033 NaN  0.015 NaN  0.034 NaN  0.016 NaN    0.034 NaN  0.016 NaN   0.02 NaN  0.009
+25                                NaN   NaN  12 anos                              0.036 NaN  0.016 NaN  0.038 NaN  0.017 NaN    0.038 NaN  0.017 NaN  0.022 NaN   0.01
+26                                NaN   NaN  13 anos                              0.039 NaN  0.017 NaN  0.041 NaN  0.018 NaN    0.041 NaN  0.018 NaN  0.024 NaN  0.011
+27                                NaN   NaN  14 anos                              0.043 NaN  0.018 NaN  0.044 NaN  0.019 NaN    0.044 NaN  0.019 NaN  0.026 NaN  0.011
+28                                NaN   NaN  15 anos                              0.045 NaN   0.02 NaN  0.047 NaN  0.021 NaN    0.047 NaN  0.021 NaN  0.029 NaN  0.013
+29                                NaN   NaN  16 anos                              0.048 NaN  0.022 NaN   0.05 NaN  0.023 NaN     0.05 NaN  0.023 NaN  0.031 NaN  0.014
+30                                NaN   NaN  17 anos                              0.052 NaN  0.025 NaN  0.054 NaN  0.025 NaN    0.054 NaN  0.025 NaN  0.034 NaN  0.016
+31                                NaN   NaN  18 anos                              0.057 NaN  0.028 NaN  0.059 NaN  0.029 NaN    0.059 NaN  0.029 NaN  0.037 NaN  0.019
+32                                NaN   NaN  19 anos                              0.063 NaN  0.032 NaN  0.066 NaN  0.033 NaN    0.066 NaN  0.033 NaN  0.042 NaN  0.022
+33                                NaN   NaN  20 anos                              0.072 NaN  0.037 NaN  0.075 NaN  0.038 NaN    0.075 NaN  0.038 NaN  0.048 NaN  0.026
+34                                NaN   NaN  21 anos                              0.082 NaN  0.041 NaN  0.086 NaN  0.043 NaN    0.086 NaN  0.043 NaN  0.056 NaN  0.029
+35                                NaN   NaN  22 anos                              0.095 NaN  0.047 NaN  0.099 NaN  0.048 NaN    0.099 NaN  0.048 NaN  0.066 NaN  0.033
+36                                NaN   NaN  23 anos                               0.11 NaN  0.052 NaN  0.114 NaN  0.054 NaN    0.114 NaN  0.054 NaN  0.077 NaN  0.037
+37                                NaN   NaN  24 anos                              0.126 NaN  0.058 NaN  0.131 NaN   0.06 NaN    0.131 NaN   0.06 NaN   0.09 NaN  0.042
+38                                NaN   NaN  25 anos                              0.144 NaN  0.064 NaN  0.149 NaN  0.066 NaN    0.149 NaN  0.066 NaN  0.104 NaN  0.046
+39                                NaN   NaN  26 anos                              0.162 NaN  0.071 NaN  0.168 NaN  0.073 NaN    0.168 NaN  0.073 NaN  0.119 NaN  0.051
+40                                NaN   NaN  27 anos                              0.183 NaN  0.078 NaN  0.189 NaN   0.08 NaN    0.189 NaN   0.08 NaN  0.135 NaN  0.056
+41                                NaN   NaN  28 anos                              0.206 NaN  0.087 NaN  0.212 NaN  0.089 NaN    0.212 NaN  0.089 NaN  0.155 NaN  0.063
+42                                NaN   NaN  29 anos                              0.233 NaN  0.096 NaN   0.24 NaN  0.099 NaN     0.24 NaN  0.099 NaN  0.177 NaN   0.07
+43                                NaN   NaN  30 anos                              0.264 NaN  0.108 NaN  0.271 NaN  0.111 NaN    0.271 NaN  0.111 NaN  0.203 NaN  0.079
+44                                NaN   NaN  31 anos                              0.299 NaN  0.121 NaN  0.306 NaN  0.124 NaN    0.306 NaN  0.124 NaN  0.233 NaN  0.089
+45                                NaN   NaN  32 anos                              0.338 NaN  0.136 NaN  0.346 NaN   0.14 NaN    0.346 NaN   0.14 NaN  0.267 NaN  0.101
+46                                NaN   NaN  33 anos                              0.382 NaN  0.152 NaN  0.391 NaN  0.156 NaN    0.391 NaN  0.156 NaN  0.306 NaN  0.114
+47                                NaN   NaN  34 anos                              0.432 NaN  0.171 NaN  0.441 NaN  0.175 NaN    0.441 NaN  0.175 NaN   0.35 NaN  0.129
+48                                NaN   NaN  35 anos                               0.49 NaN  0.192 NaN    0.5 NaN  0.197 NaN      0.5 NaN  0.197 NaN  0.401 NaN  0.146
+49                                NaN   NaN  36 anos                              0.557 NaN  0.216 NaN  0.567 NaN  0.221 NaN    0.567 NaN  0.221 NaN  0.461 NaN  0.166
+... últimas linhas:
+                                    0   1         2        3   4        5   6        7   8        9   10       11  12       13  14       15  16       17
+111                                NaN NaN   98 anos  444.211 NaN  344.549 NaN    445.8 NaN  346.339 NaN    445.8 NaN  346.339 NaN   432.16 NaN  346.986
+112                                NaN NaN   99 anos  479.609 NaN  380.401 NaN  481.165 NaN  382.193 NaN  481.165 NaN  382.193 NaN  468.005 NaN  383.548
+113                                NaN NaN  100 anos  514.951 NaN   416.93 NaN  516.464 NaN  418.712 NaN  516.464 NaN  418.712 NaN  503.888 NaN  420.858
+114  Quociente de mortalidade (proj... NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+115                                NaN NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+116                                NaN NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+117                                NaN NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+118  Última atualização destes dado... NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+=== folha 'qx-parte3' (119, 255)
+                                   0     1        2                                  3   4      5   6              7   8      9   10     11  12     13  14       15  16     17
+0                                 NaN   NaN      NaN                                NaN NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN
+1                                 NaN   NaN      NaN                                NaN NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN
+2                   http://www.ine.pt   NaN      NaN                                NaN NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN
+3                                 NaN   NaN      NaN                                NaN NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN
+4                                 NaN   NaN      NaN                                NaN NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN
+5   Local de residência (NUTS - 2013)   NaN    Idade  Quociente de mortalidade (proj... NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN
+6                                 NaN   NaN      NaN    Período de referência dos dados NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN
+7                                 NaN   NaN      NaN                               2049 NaN    NaN NaN            NaN NaN    NaN NaN   2048 NaN    NaN NaN      NaN NaN    NaN
+8                                 NaN   NaN      NaN                            Cenário NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN
+9                                 NaN   NaN      NaN                               Alto NaN    NaN NaN  Sem migrações NaN    NaN NaN  Baixo NaN    NaN NaN  Central NaN    NaN
+10                                NaN   NaN      NaN                               Sexo NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN NaN      NaN NaN    NaN
+11                                NaN   NaN      NaN                                  H NaN      M NaN              H NaN      M NaN      H NaN      M NaN        H NaN      M
+12                                NaN   NaN      NaN                                 -  NaN     -  NaN             -  NaN     -  NaN     -  NaN     -  NaN       -  NaN     - 
+13         Região Autónoma dos Açores  20.0   0 anos                              0.166 NaN  0.062 NaN          0.327 NaN  0.122 NaN  0.356 NaN  0.132 NaN    0.356 NaN  0.132
+14                                NaN   NaN    1 ano                              0.028 NaN   0.01 NaN           0.05 NaN  0.019 NaN  0.054 NaN   0.02 NaN    0.054 NaN   0.02
+15                                NaN   NaN   2 anos                              0.014 NaN   0.01 NaN          0.025 NaN  0.018 NaN  0.027 NaN  0.019 NaN    0.027 NaN  0.019
+16                                NaN   NaN   3 anos                              0.011 NaN   0.01 NaN           0.02 NaN  0.018 NaN  0.022 NaN  0.019 NaN    0.022 NaN  0.019
+17                                NaN   NaN   4 anos                              0.012 NaN  0.011 NaN          0.022 NaN  0.019 NaN  0.023 NaN   0.02 NaN    0.023 NaN   0.02
+18                                NaN   NaN   5 anos                              0.015 NaN  0.012 NaN          0.025 NaN   0.02 NaN  0.027 NaN  0.021 NaN    0.027 NaN  0.021
+19                                NaN   NaN   6 anos                              0.018 NaN  0.013 NaN          0.031 NaN  0.021 NaN  0.033 NaN  0.022 NaN    0.033 NaN  0.022
+20                                NaN   NaN   7 anos                              0.023 NaN  0.014 NaN          0.039 NaN  0.022 NaN  0.041 NaN  0.023 NaN    0.041 NaN  0.023
+21                                NaN   NaN   8 anos                              0.029 NaN  0.015 NaN          0.047 NaN  0.024 NaN   0.05 NaN  0.024 NaN     0.05 NaN  0.024
+22                                NaN   NaN   9 anos                              0.034 NaN  0.016 NaN          0.055 NaN  0.025 NaN  0.058 NaN  0.026 NaN    0.058 NaN  0.026
+23                                NaN   NaN  10 anos                               0.04 NaN  0.017 NaN          0.063 NaN  0.026 NaN  0.067 NaN  0.027 NaN    0.067 NaN  0.027
+24                                NaN   NaN  11 anos                              0.045 NaN  0.018 NaN          0.071 NaN  0.027 NaN  0.075 NaN  0.029 NaN    0.075 NaN  0.029
+25                                NaN   NaN  12 anos                               0.05 NaN  0.019 NaN          0.078 NaN  0.029 NaN  0.082 NaN   0.03 NaN    0.082 NaN   0.03
+26                                NaN   NaN  13 anos                              0.055 NaN   0.02 NaN          0.084 NaN   0.03 NaN  0.088 NaN  0.031 NaN    0.088 NaN  0.031
+27                                NaN   NaN  14 anos                              0.059 NaN  0.022 NaN           0.09 NaN  0.032 NaN  0.094 NaN  0.033 NaN    0.094 NaN  0.033
+28                                NaN   NaN  15 anos                              0.063 NaN  0.023 NaN          0.095 NaN  0.034 NaN  0.099 NaN  0.035 NaN    0.099 NaN  0.035
+29                                NaN   NaN  16 anos                              0.067 NaN  0.026 NaN            0.1 NaN  0.037 NaN  0.105 NaN  0.038 NaN    0.105 NaN  0.038
+30                                NaN   NaN  17 anos                              0.072 NaN  0.029 NaN          0.107 NaN  0.041 NaN  0.112 NaN  0.042 NaN    0.112 NaN  0.042
+31                                NaN   NaN  18 anos                              0.079 NaN  0.032 NaN          0.116 NaN  0.045 NaN  0.121 NaN  0.047 NaN    0.121 NaN  0.047
+32                                NaN   NaN  19 anos                              0.087 NaN  0.037 NaN          0.127 NaN  0.051 NaN  0.133 NaN  0.052 NaN    0.133 NaN  0.052
+33                                NaN   NaN  20 anos                              0.098 NaN  0.042 NaN          0.142 NaN  0.057 NaN  0.148 NaN  0.059 NaN    0.148 NaN  0.059
+34                                NaN   NaN  21 anos                              0.112 NaN  0.047 NaN          0.159 NaN  0.064 NaN  0.166 NaN  0.066 NaN    0.166 NaN  0.066
+35                                NaN   NaN  22 anos                              0.128 NaN  0.054 NaN           0.18 NaN  0.072 NaN  0.187 NaN  0.074 NaN    0.187 NaN  0.074
+36                                NaN   NaN  23 anos                              0.146 NaN   0.06 NaN          0.202 NaN   0.08 NaN   0.21 NaN  0.082 NaN     0.21 NaN  0.082
+37                                NaN   NaN  24 anos                              0.166 NaN  0.067 NaN          0.226 NaN  0.089 NaN  0.235 NaN  0.091 NaN    0.235 NaN  0.091
+38                                NaN   NaN  25 anos                              0.186 NaN  0.074 NaN          0.251 NaN  0.098 NaN   0.26 NaN  0.101 NaN     0.26 NaN  0.101
+39                                NaN   NaN  26 anos                              0.208 NaN  0.082 NaN          0.277 NaN  0.108 NaN  0.286 NaN  0.111 NaN    0.286 NaN  0.111
+40                                NaN   NaN  27 anos                              0.231 NaN   0.09 NaN          0.304 NaN  0.119 NaN  0.314 NaN  0.122 NaN    0.314 NaN  0.122
+41                                NaN   NaN  28 anos                              0.257 NaN    0.1 NaN          0.334 NaN  0.132 NaN  0.344 NaN  0.135 NaN    0.344 NaN  0.135
+42                                NaN   NaN  29 anos                              0.287 NaN  0.111 NaN          0.368 NaN  0.146 NaN  0.379 NaN   0.15 NaN    0.379 NaN   0.15
+43                                NaN   NaN  30 anos                              0.321 NaN  0.125 NaN          0.406 NaN  0.163 NaN  0.417 NaN  0.167 NaN    0.417 NaN  0.167
+44                                NaN   NaN  31 anos                              0.359 NaN  0.139 NaN          0.449 NaN  0.181 NaN   0.46 NaN  0.186 NaN     0.46 NaN  0.186
+45                                NaN   NaN  32 anos                              0.402 NaN  0.156 NaN          0.496 NaN  0.202 NaN  0.508 NaN  0.207 NaN    0.508 NaN  0.207
+46                                NaN   NaN  33 anos                              0.449 NaN  0.175 NaN          0.548 NaN  0.225 NaN   0.56 NaN   0.23 NaN     0.56 NaN   0.23
+47                                NaN   NaN  34 anos                              0.503 NaN  0.196 NaN          0.606 NaN  0.251 NaN  0.619 NaN  0.256 NaN    0.619 NaN  0.256
+48                                NaN   NaN  35 anos                              0.564 NaN   0.22 NaN          0.673 NaN  0.279 NaN  0.686 NaN  0.286 NaN    0.686 NaN  0.286
+49                                NaN   NaN  36 anos                              0.635 NaN  0.247 NaN           0.75 NaN  0.311 NaN  0.764 NaN  0.318 NaN    0.764 NaN  0.318
+... últimas linhas:
+                                    0   1         2        3   4        5   6        7   8        9   10       11  12       13  14       15  16       17
+111                                NaN NaN   98 anos  484.698 NaN  399.699 NaN  495.847 NaN  399.677 NaN  503.636 NaN  407.805 NaN  503.636 NaN  407.805
+112                                NaN NaN   99 anos  521.406 NaN  438.187 NaN  531.949 NaN  437.441 NaN  539.999 NaN  446.024 NaN  539.999 NaN  446.024
+113                                NaN NaN  100 anos  558.477 NaN  477.716 NaN  568.325 NaN  476.179 NaN  576.575 NaN  485.148 NaN  576.575 NaN  485.148
+114  Quociente de mortalidade (proj... NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+115                                NaN NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+116                                NaN NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+117                                NaN NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+118  Última atualização destes dado... NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+=== folha 'qx-parte4' (119, 255)
+                                   0     1        2                                  3   4      5   6      7   8      9   10             11  12     13  14     15  16     17
+0                                 NaN   NaN      NaN                                NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN
+1                                 NaN   NaN      NaN                                NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN
+2                   http://www.ine.pt   NaN      NaN                                NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN
+3                                 NaN   NaN      NaN                                NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN
+4                                 NaN   NaN      NaN                                NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN
+5   Local de residência (NUTS - 2013)   NaN    Idade  Quociente de mortalidade (proj... NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN
+6                                 NaN   NaN      NaN    Período de referência dos dados NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN
+7                                 NaN   NaN      NaN                               2033 NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN NaN   2032 NaN    NaN
+8                                 NaN   NaN      NaN                            Cenário NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN
+9                                 NaN   NaN      NaN                            Central NaN    NaN NaN   Alto NaN    NaN NaN  Sem migrações NaN    NaN NaN  Baixo NaN    NaN
+10                                NaN   NaN      NaN                               Sexo NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN NaN    NaN NaN    NaN
+11                                NaN   NaN      NaN                                  H NaN      M NaN      H NaN      M NaN              H NaN      M NaN      H NaN      M
+12                                NaN   NaN      NaN                                 -  NaN     -  NaN     -  NaN     -  NaN             -  NaN     -  NaN     -  NaN     - 
+13         Região Autónoma dos Açores  20.0   0 anos                              1.241 NaN  0.412 NaN  0.749 NaN  0.247 NaN          1.241 NaN  0.412 NaN  1.349 NaN  0.445
+14                                NaN   NaN    1 ano                              0.146 NaN  0.053 NaN  0.096 NaN  0.033 NaN          0.146 NaN  0.053 NaN  0.156 NaN  0.056
+15                                NaN   NaN   2 anos                              0.072 NaN  0.048 NaN  0.047 NaN  0.031 NaN          0.072 NaN  0.048 NaN  0.076 NaN  0.051
+16                                NaN   NaN   3 anos                              0.058 NaN  0.045 NaN  0.038 NaN   0.03 NaN          0.058 NaN  0.045 NaN  0.062 NaN  0.048
+17                                NaN   NaN   4 anos                               0.06 NaN  0.044 NaN   0.04 NaN   0.03 NaN           0.06 NaN  0.044 NaN  0.064 NaN  0.046
+18                                NaN   NaN   5 anos                              0.068 NaN  0.043 NaN  0.045 NaN   0.03 NaN          0.068 NaN  0.043 NaN  0.073 NaN  0.046
+19                                NaN   NaN   6 anos                              0.081 NaN  0.044 NaN  0.054 NaN  0.031 NaN          0.081 NaN  0.044 NaN  0.086 NaN  0.046
+20                                NaN   NaN   7 anos                              0.095 NaN  0.044 NaN  0.065 NaN  0.032 NaN          0.095 NaN  0.044 NaN  0.101 NaN  0.046
+21                                NaN   NaN   8 anos                              0.111 NaN  0.045 NaN  0.078 NaN  0.033 NaN          0.111 NaN  0.045 NaN  0.117 NaN  0.047
+22                                NaN   NaN   9 anos                              0.126 NaN  0.047 NaN   0.09 NaN  0.034 NaN          0.126 NaN  0.047 NaN  0.133 NaN  0.049
+23                                NaN   NaN  10 anos                               0.14 NaN  0.048 NaN  0.101 NaN  0.036 NaN           0.14 NaN  0.048 NaN  0.148 NaN   0.05
+24                                NaN   NaN  11 anos                              0.154 NaN  0.049 NaN  0.112 NaN  0.037 NaN          0.154 NaN  0.049 NaN  0.162 NaN  0.051
+25                                NaN   NaN  12 anos                              0.168 NaN  0.051 NaN  0.123 NaN  0.039 NaN          0.168 NaN  0.051 NaN  0.176 NaN  0.053
+26                                NaN   NaN  13 anos                              0.179 NaN  0.053 NaN  0.131 NaN   0.04 NaN          0.179 NaN  0.053 NaN  0.187 NaN  0.055
+27                                NaN   NaN  14 anos                               0.19 NaN  0.056 NaN   0.14 NaN  0.042 NaN           0.19 NaN  0.056 NaN  0.199 NaN  0.058
+28                                NaN   NaN  15 anos                                0.2 NaN  0.059 NaN  0.148 NaN  0.045 NaN            0.2 NaN  0.059 NaN   0.21 NaN  0.061
+29                                NaN   NaN  16 anos                              0.211 NaN  0.063 NaN  0.157 NaN  0.049 NaN          0.211 NaN  0.063 NaN  0.222 NaN  0.065
+30                                NaN   NaN  17 anos                              0.226 NaN  0.068 NaN  0.167 NaN  0.053 NaN          0.226 NaN  0.068 NaN  0.235 NaN  0.071
+31                                NaN   NaN  18 anos                              0.241 NaN  0.075 NaN   0.18 NaN  0.059 NaN          0.241 NaN  0.075 NaN  0.253 NaN  0.077
+32                                NaN   NaN  19 anos                              0.261 NaN  0.082 NaN  0.197 NaN  0.066 NaN          0.261 NaN  0.082 NaN  0.273 NaN  0.085
+33                                NaN   NaN  20 anos                              0.285 NaN  0.091 NaN  0.216 NaN  0.073 NaN          0.285 NaN  0.091 NaN  0.297 NaN  0.094
+34                                NaN   NaN  21 anos                              0.312 NaN  0.101 NaN   0.24 NaN  0.082 NaN          0.312 NaN  0.101 NaN  0.325 NaN  0.104
+35                                NaN   NaN  22 anos                              0.342 NaN  0.112 NaN  0.266 NaN  0.091 NaN          0.342 NaN  0.112 NaN  0.356 NaN  0.115
+36                                NaN   NaN  23 anos                              0.374 NaN  0.124 NaN  0.294 NaN  0.101 NaN          0.374 NaN  0.124 NaN  0.388 NaN  0.128
+37                                NaN   NaN  24 anos                              0.407 NaN  0.137 NaN  0.324 NaN  0.112 NaN          0.407 NaN  0.137 NaN  0.422 NaN  0.141
+38                                NaN   NaN  25 anos                              0.439 NaN  0.151 NaN  0.354 NaN  0.124 NaN          0.439 NaN  0.151 NaN  0.454 NaN  0.155
+39                                NaN   NaN  26 anos                              0.471 NaN  0.166 NaN  0.384 NaN  0.136 NaN          0.471 NaN  0.166 NaN  0.487 NaN   0.17
+40                                NaN   NaN  27 anos                              0.505 NaN  0.182 NaN  0.415 NaN   0.15 NaN          0.505 NaN  0.182 NaN  0.521 NaN  0.187
+41                                NaN   NaN  28 anos                              0.541 NaN  0.201 NaN  0.449 NaN  0.166 NaN          0.541 NaN  0.201 NaN  0.558 NaN  0.206
+42                                NaN   NaN  29 anos                              0.581 NaN  0.221 NaN  0.487 NaN  0.183 NaN          0.581 NaN  0.221 NaN  0.598 NaN  0.227
+43                                NaN   NaN  30 anos                              0.626 NaN  0.245 NaN  0.529 NaN  0.203 NaN          0.626 NaN  0.245 NaN  0.643 NaN  0.251
+44                                NaN   NaN  31 anos                              0.674 NaN  0.271 NaN  0.575 NaN  0.226 NaN          0.674 NaN  0.271 NaN  0.692 NaN  0.278
+45                                NaN   NaN  32 anos                              0.727 NaN  0.299 NaN  0.626 NaN  0.251 NaN          0.727 NaN  0.299 NaN  0.745 NaN  0.307
+46                                NaN   NaN  33 anos                              0.785 NaN  0.331 NaN  0.682 NaN  0.278 NaN          0.785 NaN  0.331 NaN  0.803 NaN  0.339
+47                                NaN   NaN  34 anos                               0.85 NaN  0.366 NaN  0.744 NaN  0.309 NaN           0.85 NaN  0.366 NaN  0.868 NaN  0.375
+48                                NaN   NaN  35 anos                              0.924 NaN  0.404 NaN  0.815 NaN  0.343 NaN          0.924 NaN  0.404 NaN  0.942 NaN  0.414
+49                                NaN   NaN  36 anos                              1.008 NaN  0.446 NaN  0.897 NaN  0.381 NaN          1.008 NaN  0.446 NaN  1.027 NaN  0.457
+... últimas linhas:
+                                    0   1         2        3   4        5   6        7   8        9   10       11  12       13  14       15  16       17
+111                                NaN NaN   98 anos  559.746 NaN  469.859 NaN  552.226 NaN  469.372 NaN  559.746 NaN  469.859 NaN  561.399 NaN  471.891
+112                                NaN NaN   99 anos  596.539 NaN  509.686 NaN  589.696 NaN  509.899 NaN  596.539 NaN  509.686 NaN   598.11 NaN  511.652
+113                                NaN NaN  100 anos  633.404 NaN  550.215 NaN  627.298 NaN  551.189 NaN  633.404 NaN  550.215 NaN  634.885 NaN  552.102
+114  Quociente de mortalidade (proj... NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+115                                NaN NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+116                                NaN NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+117                                NaN NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+118  Última atualização destes dado... NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+=== folha 'qx-parte5' (119, 19)
+                                   0     1        2                                  3   4      5   6        7   8      9   10     11  12     13  14             15  16     17
+0                                 NaN   NaN      NaN                                NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+1                                 NaN   NaN      NaN                                NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+2                   http://www.ine.pt   NaN      NaN                                NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+3                                 NaN   NaN      NaN                                NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+4                                 NaN   NaN      NaN                                NaN NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+5   Local de residência (NUTS - 2013)   NaN    Idade  Quociente de mortalidade (proj... NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+6                                 NaN   NaN      NaN    Período de referência dos dados NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+7                                 NaN   NaN      NaN                               2017 NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+8                                 NaN   NaN      NaN                            Cenário NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+9                                 NaN   NaN      NaN                              Baixo NaN    NaN NaN  Central NaN    NaN NaN   Alto NaN    NaN NaN  Sem migrações NaN    NaN
+10                                NaN   NaN      NaN                               Sexo NaN    NaN NaN      NaN NaN    NaN NaN    NaN NaN    NaN NaN            NaN NaN    NaN
+11                                NaN   NaN      NaN                                  H NaN      M NaN        H NaN      M NaN      H NaN      M NaN              H NaN      M
+12                                NaN   NaN      NaN                                 -  NaN     -  NaN       -  NaN     -  NaN     -  NaN     -  NaN             -  NaN     - 
+13         Região Autónoma dos Açores  20.0   0 anos                              4.676 NaN  1.387 NaN    4.676 NaN  1.387 NaN  3.828 NaN  1.142 NaN          4.676 NaN  1.387
+14                                NaN   NaN    1 ano                              0.417 NaN  0.152 NaN    0.417 NaN  0.152 NaN  0.354 NaN  0.128 NaN          0.417 NaN  0.152
+15                                NaN   NaN   2 anos                              0.207 NaN  0.132 NaN    0.207 NaN  0.132 NaN  0.176 NaN  0.112 NaN          0.207 NaN  0.132
+16                                NaN   NaN   3 anos                              0.171 NaN  0.117 NaN    0.171 NaN  0.117 NaN  0.145 NaN    0.1 NaN          0.171 NaN  0.117
+17                                NaN   NaN   4 anos                              0.176 NaN  0.107 NaN    0.176 NaN  0.107 NaN  0.149 NaN  0.092 NaN          0.176 NaN  0.107
+18                                NaN   NaN   5 anos                              0.191 NaN  0.099 NaN    0.191 NaN  0.099 NaN  0.163 NaN  0.087 NaN          0.191 NaN  0.099
+19                                NaN   NaN   6 anos                              0.212 NaN  0.094 NaN    0.212 NaN  0.094 NaN  0.183 NaN  0.083 NaN          0.212 NaN  0.094
+20                                NaN   NaN   7 anos                              0.235 NaN  0.091 NaN    0.235 NaN  0.091 NaN  0.205 NaN  0.081 NaN          0.235 NaN  0.091
+21                                NaN   NaN   8 anos                              0.259 NaN  0.089 NaN    0.259 NaN  0.089 NaN  0.228 NaN  0.079 NaN          0.259 NaN  0.089
+22                                NaN   NaN   9 anos                              0.283 NaN  0.088 NaN    0.283 NaN  0.088 NaN   0.25 NaN  0.079 NaN          0.283 NaN  0.088
+23                                NaN   NaN  10 anos                              0.308 NaN  0.088 NaN    0.308 NaN  0.088 NaN  0.273 NaN   0.08 NaN          0.308 NaN  0.088
+24                                NaN   NaN  11 anos                              0.332 NaN   0.09 NaN    0.332 NaN   0.09 NaN  0.296 NaN  0.081 NaN          0.332 NaN   0.09
+25                                NaN   NaN  12 anos                              0.358 NaN  0.092 NaN    0.358 NaN  0.092 NaN  0.319 NaN  0.083 NaN          0.358 NaN  0.092
+26                                NaN   NaN  13 anos                              0.382 NaN  0.095 NaN    0.382 NaN  0.095 NaN  0.341 NaN  0.086 NaN          0.382 NaN  0.095
+27                                NaN   NaN  14 anos                              0.407 NaN  0.099 NaN    0.407 NaN  0.099 NaN  0.362 NaN   0.09 NaN          0.407 NaN  0.099
+28                                NaN   NaN  15 anos                              0.432 NaN  0.104 NaN    0.432 NaN  0.104 NaN  0.384 NaN  0.095 NaN          0.432 NaN  0.104
+29                                NaN   NaN  16 anos                              0.458 NaN   0.11 NaN    0.458 NaN   0.11 NaN  0.407 NaN  0.101 NaN          0.458 NaN   0.11
+30                                NaN   NaN  17 anos                              0.486 NaN  0.117 NaN    0.486 NaN  0.117 NaN  0.432 NaN  0.108 NaN          0.486 NaN  0.117
+31                                NaN   NaN  18 anos                              0.515 NaN  0.126 NaN    0.515 NaN  0.126 NaN  0.459 NaN  0.116 NaN          0.515 NaN  0.126
+32                                NaN   NaN  19 anos                              0.546 NaN  0.137 NaN    0.546 NaN  0.137 NaN  0.489 NaN  0.126 NaN          0.546 NaN  0.137
+33                                NaN   NaN  20 anos                              0.579 NaN  0.148 NaN    0.579 NaN  0.148 NaN  0.521 NaN  0.137 NaN          0.579 NaN  0.148
+34                                NaN   NaN  21 anos                              0.613 NaN  0.162 NaN    0.613 NaN  0.162 NaN  0.555 NaN   0.15 NaN          0.613 NaN  0.162
+35                                NaN   NaN  22 anos                              0.649 NaN  0.177 NaN    0.649 NaN  0.177 NaN  0.591 NaN  0.165 NaN          0.649 NaN  0.177
+36                                NaN   NaN  23 anos                              0.685 NaN  0.193 NaN    0.685 NaN  0.193 NaN  0.627 NaN   0.18 NaN          0.685 NaN  0.193
+37                                NaN   NaN  24 anos                              0.722 NaN  0.212 NaN    0.722 NaN  0.212 NaN  0.664 NaN  0.198 NaN          0.722 NaN  0.212
+38                                NaN   NaN  25 anos                               0.76 NaN  0.232 NaN     0.76 NaN  0.232 NaN  0.701 NaN  0.217 NaN           0.76 NaN  0.232
+39                                NaN   NaN  26 anos                              0.797 NaN  0.254 NaN    0.797 NaN  0.254 NaN  0.739 NaN  0.238 NaN          0.797 NaN  0.254
+40                                NaN   NaN  27 anos                              0.836 NaN  0.279 NaN    0.836 NaN  0.279 NaN  0.777 NaN  0.261 NaN          0.836 NaN  0.279
+41                                NaN   NaN  28 anos                              0.877 NaN  0.306 NaN    0.877 NaN  0.306 NaN  0.817 NaN  0.287 NaN          0.877 NaN  0.306
+42                                NaN   NaN  29 anos                               0.92 NaN  0.336 NaN     0.92 NaN  0.336 NaN   0.86 NaN  0.315 NaN           0.92 NaN  0.336
+43                                NaN   NaN  30 anos                              0.966 NaN  0.369 NaN    0.966 NaN  0.369 NaN  0.907 NaN  0.347 NaN          0.966 NaN  0.369
+44                                NaN   NaN  31 anos                              1.015 NaN  0.405 NaN    1.015 NaN  0.405 NaN  0.956 NaN  0.381 NaN          1.015 NaN  0.405
+45                                NaN   NaN  32 anos                              1.069 NaN  0.444 NaN    1.069 NaN  0.444 NaN  1.011 NaN  0.419 NaN          1.069 NaN  0.444
+46                                NaN   NaN  33 anos                              1.128 NaN  0.488 NaN    1.128 NaN  0.488 NaN   1.07 NaN   0.46 NaN          1.128 NaN  0.488
+47                                NaN   NaN  34 anos                              1.194 NaN  0.534 NaN    1.194 NaN  0.534 NaN  1.137 NaN  0.505 NaN          1.194 NaN  0.534
+48                                NaN   NaN  35 anos                              1.269 NaN  0.585 NaN    1.269 NaN  0.585 NaN  1.213 NaN  0.554 NaN          1.269 NaN  0.585
+49                                NaN   NaN  36 anos                              1.357 NaN   0.64 NaN    1.357 NaN   0.64 NaN  1.301 NaN  0.607 NaN          1.357 NaN   0.64
+... últimas linhas:
+                                    0   1         2        3   4        5   6        7   8        9   10       11  12       13  14       15  16       17
+111                                NaN NaN   98 anos  608.556 NaN  526.675 NaN  608.556 NaN  526.675 NaN  607.421 NaN   528.16 NaN  608.556 NaN  526.675
+112                                NaN NaN   99 anos  644.797 NaN  566.681 NaN  644.797 NaN  566.681 NaN  644.094 NaN   568.74 NaN  644.797 NaN  566.681
+113                                NaN NaN  100 anos  680.801 NaN  607.005 NaN  680.801 NaN  607.005 NaN   680.55 NaN  609.671 NaN  680.801 NaN  607.005
+114  Quociente de mortalidade (proj... NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+115                                NaN NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+116                                NaN NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+117                                NaN NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+118  Última atualização destes dado... NaN       NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN NaN      NaN
+=== folha 'MetaInfo_qx' (24, 2)
+                                    0                                  1
+0                                 NaN                                NaN
+1   Metainformação associada ao qu...                                NaN
+2                                 NaN                                NaN
+3                                 NaN                                NaN
+4   Quociente de mortalidade (proj...                                NaN
+5                          Designação  Quociente de mortalidade (proj...
+6                       Periodicidade                              Anual
+7                               Fonte  INE, Projeções da população re...
+8         Primeiro período disponível                               2017
+9           Ultimo período disponível                               2080
+10                          Dimensões                                NaN
+11                         Dimensão 1    Período de referência dos dados
+12                         Dimensão 2  Local de residência (NUTS - 2013)
+13                         Dimensão 3                               Sexo
+14                         Dimensão 4                              Idade
+15                         Dimensão 5                            Cenário
+16                          Conceitos                                NaN
+17                              IDADE  Intervalo de tempo que decorre...
+18              PERÍODO DE REFERÊNCIA  Período de tempo a que a infor...
+19                          Definição  QUOCIENTE DE MORTALIDADE - Pro...
+20                            Fórmula                                NaN
+21        Unidade de Medida (símbolo)                  Não aplicável (-)
+22                     Potência de 10                                  0
+23         Data da última atualização                        29-Mar-2017
+=== folha 'ISF' (78, 11)
+                                   0     1                                2                                  3   4        5   6     7   8              9   10
+0                                 NaN   NaN                              NaN                                NaN NaN      NaN NaN   NaN NaN            NaN NaN
+1                                 NaN   NaN                              NaN                                NaN NaN      NaN NaN   NaN NaN            NaN NaN
+2                   http://www.ine.pt   NaN                              NaN                                NaN NaN      NaN NaN   NaN NaN            NaN NaN
+3                                 NaN   NaN                              NaN                                NaN NaN      NaN NaN   NaN NaN            NaN NaN
+4                                 NaN   NaN                              NaN                                NaN NaN      NaN NaN   NaN NaN            NaN NaN
+5   Local de residência (NUTS - 2013)   NaN  Período de referência dos dados  Índice sintético de fecundidad... NaN      NaN NaN   NaN NaN            NaN NaN
+6                                 NaN   NaN                              NaN                            Cenário NaN      NaN NaN   NaN NaN            NaN NaN
+7                                 NaN   NaN                              NaN                              Baixo NaN  Central NaN  Alto NaN  Sem migrações NaN
+8                                 NaN   NaN                              NaN                               N.º  NaN     N.º  NaN  N.º  NaN           N.º  NaN
+9          Região Autónoma dos Açores  20.0                             2080                               1.33 NaN     1.54 NaN  1.75 NaN           1.54 NaN
+10                                NaN   NaN                             2079                               1.32 NaN     1.54 NaN  1.74 NaN           1.54 NaN
+11                                NaN   NaN                             2078                               1.32 NaN     1.53 NaN  1.73 NaN           1.53 NaN
+12                                NaN   NaN                             2077                               1.32 NaN     1.53 NaN  1.72 NaN           1.53 NaN
+13                                NaN   NaN                             2076                               1.32 NaN     1.52 NaN  1.72 NaN           1.52 NaN
+14                                NaN   NaN                             2075                               1.32 NaN     1.52 NaN  1.71 NaN           1.52 NaN
+15                                NaN   NaN                             2074                               1.32 NaN     1.51 NaN   1.7 NaN           1.51 NaN
+16                                NaN   NaN                             2073                               1.32 NaN     1.51 NaN  1.69 NaN           1.51 NaN
+17                                NaN   NaN                             2072                               1.32 NaN      1.5 NaN  1.69 NaN            1.5 NaN
+18                                NaN   NaN                             2071                               1.32 NaN      1.5 NaN  1.68 NaN            1.5 NaN
+19                                NaN   NaN                             2070                               1.31 NaN      1.5 NaN  1.67 NaN            1.5 NaN
+20                                NaN   NaN                             2069                               1.31 NaN     1.49 NaN  1.66 NaN           1.49 NaN
+21                                NaN   NaN                             2068                               1.31 NaN     1.49 NaN  1.65 NaN           1.49 NaN
+22                                NaN   NaN                             2067                               1.31 NaN     1.48 NaN  1.65 NaN           1.48 NaN
+23                                NaN   NaN                             2066                               1.31 NaN     1.48 NaN  1.64 NaN           1.48 NaN
+24                                NaN   NaN                             2065                               1.31 NaN     1.47 NaN  1.63 NaN           1.47 NaN
+25                                NaN   NaN                             2064                               1.31 NaN     1.47 NaN  1.62 NaN           1.47 NaN
+26                                NaN   NaN                             2063                               1.31 NaN     1.46 NaN  1.62 NaN           1.46 NaN
+27                                NaN   NaN                             2062                                1.3 NaN     1.46 NaN  1.61 NaN           1.46 NaN
+28                                NaN   NaN                             2061                                1.3 NaN     1.46 NaN   1.6 NaN           1.46 NaN
+29                                NaN   NaN                             2060                                1.3 NaN     1.45 NaN  1.59 NaN           1.45 NaN
+30                                NaN   NaN                             2059                                1.3 NaN     1.45 NaN  1.59 NaN           1.45 NaN
+31                                NaN   NaN                             2058                                1.3 NaN     1.44 NaN  1.58 NaN           1.44 NaN
+32                                NaN   NaN                             2057                                1.3 NaN     1.44 NaN  1.57 NaN           1.44 NaN
+33                                NaN   NaN                             2056                                1.3 NaN     1.43 NaN  1.56 NaN           1.43 NaN
+34                                NaN   NaN                             2055                                1.3 NaN     1.43 NaN  1.56 NaN           1.43 NaN
+35                                NaN   NaN                             2054                                1.3 NaN     1.42 NaN  1.55 NaN           1.42 NaN
+36                                NaN   NaN                             2053                               1.29 NaN     1.42 NaN  1.54 NaN           1.42 NaN
+37                                NaN   NaN                             2052                               1.29 NaN     1.42 NaN  1.53 NaN           1.42 NaN
+38                                NaN   NaN                             2051                               1.29 NaN     1.41 NaN  1.53 NaN           1.41 NaN
+39                                NaN   NaN                             2050                               1.29 NaN     1.41 NaN  1.52 NaN           1.41 NaN
+40                                NaN   NaN                             2049                               1.29 NaN      1.4 NaN  1.51 NaN            1.4 NaN
+41                                NaN   NaN                             2048                               1.29 NaN      1.4 NaN   1.5 NaN            1.4 NaN
+42                                NaN   NaN                             2047                               1.29 NaN     1.39 NaN  1.49 NaN           1.39 NaN
+43                                NaN   NaN                             2046                               1.29 NaN     1.39 NaN  1.49 NaN           1.39 NaN
+44                                NaN   NaN                             2045                               1.29 NaN     1.38 NaN  1.48 NaN           1.38 NaN
+45                                NaN   NaN                             2044                               1.28 NaN     1.38 NaN  1.47 NaN           1.38 NaN
+46                                NaN   NaN                             2043                               1.28 NaN     1.38 NaN  1.46 NaN           1.38 NaN
+47                                NaN   NaN                             2042                               1.28 NaN     1.37 NaN  1.46 NaN           1.37 NaN
+48                                NaN   NaN                             2041                               1.28 NaN     1.37 NaN  1.45 NaN           1.37 NaN
+49                                NaN   NaN                             2040                               1.28 NaN     1.36 NaN  1.44 NaN           1.36 NaN
+... últimas linhas:
+                                   0   1     2     3   4     5   6     7   8     9   10
+70                                NaN NaN  2019  1.26 NaN  1.27 NaN  1.28 NaN  1.27 NaN
+71                                NaN NaN  2018  1.25 NaN  1.26 NaN  1.27 NaN  1.26 NaN
+72                                NaN NaN  2017  1.25 NaN  1.26 NaN  1.27 NaN  1.26 NaN
+73  Índice sintético de fecundidad... NaN   NaN   NaN NaN   NaN NaN   NaN NaN   NaN NaN
+74                                NaN NaN   NaN   NaN NaN   NaN NaN   NaN NaN   NaN NaN
+75                                NaN NaN   NaN   NaN NaN   NaN NaN   NaN NaN   NaN NaN
+76                                NaN NaN   NaN   NaN NaN   NaN NaN   NaN NaN   NaN NaN
+77  Última atualização destes dado... NaN   NaN   NaN NaN   NaN NaN   NaN NaN   NaN NaN
+=== folha 'MetaInfo_ISF' (23, 2)
+                                    0                                  1
+0                                 NaN                                NaN
+1   Metainformação associada ao qu...                                NaN
+2                                 NaN                                NaN
+3                                 NaN                                NaN
+4   Índice sintético de fecundidad...                                NaN
+5                          Designação  Índice sintético de fecundidad...
+6                       Periodicidade                              Anual
+7                               Fonte  INE, Projeções da população re...
+8         Primeiro período disponível                               2017
+9           Ultimo período disponível                               2080
+10                          Dimensões                                NaN
+11                         Dimensão 1    Período de referência dos dados
+12                         Dimensão 2  Local de residência (NUTS - 2013)
+13                         Dimensão 3                            Cenário
+14                          Conceitos                                NaN
+15                POPULAÇÃO RESIDENTE  Conjunto de pessoas que, indep...
+16       ÍNDICE SINTÉTICO DE FECUN...  Número médio de crianças vivas...
+17              PERÍODO DE REFERÊNCIA  Período de tempo a que a infor...
+18                          Definição                                NaN
+19                            Fórmula                                NaN
+20        Unidade de Medida (símbolo)                       Número (N.º)
+21                     Potência de 10                                  0
+22         Data da última atualização                        29-Mar-2017
+=== folha 'fx-parte1' (53, 255)
+                                   0     1        2                                  3   4        5   6        7   8              9   10      11  12       13  14       15  16             17
+0                                 NaN   NaN      NaN                                NaN NaN      NaN NaN      NaN NaN            NaN NaN     NaN NaN      NaN NaN      NaN NaN            NaN
+1                                 NaN   NaN      NaN                                NaN NaN      NaN NaN      NaN NaN            NaN NaN     NaN NaN      NaN NaN      NaN NaN            NaN
+2                   http://www.ine.pt   NaN      NaN                                NaN NaN      NaN NaN      NaN NaN            NaN NaN     NaN NaN      NaN NaN      NaN NaN            NaN
+3                                 NaN   NaN      NaN                                NaN NaN      NaN NaN      NaN NaN            NaN NaN     NaN NaN      NaN NaN      NaN NaN            NaN
+4                                 NaN   NaN      NaN                                NaN NaN      NaN NaN      NaN NaN            NaN NaN     NaN NaN      NaN NaN      NaN NaN            NaN
+5   Local de residência (NUTS - 2013)   NaN    Idade  Taxa de fecundidade (projeções... NaN      NaN NaN      NaN NaN            NaN NaN     NaN NaN      NaN NaN      NaN NaN            NaN
+6                                 NaN   NaN      NaN    Período de referência dos dados NaN      NaN NaN      NaN NaN            NaN NaN     NaN NaN      NaN NaN      NaN NaN            NaN
+7                                 NaN   NaN      NaN                               2080 NaN      NaN NaN      NaN NaN            NaN NaN    2079 NaN      NaN NaN      NaN NaN            NaN
+8                                 NaN   NaN      NaN                            Cenário NaN      NaN NaN      NaN NaN            NaN NaN     NaN NaN      NaN NaN      NaN NaN            NaN
+9                                 NaN   NaN      NaN                              Baixo NaN  Central NaN     Alto NaN  Sem migrações NaN   Baixo NaN  Central NaN     Alto NaN  Sem migrações
+10                                NaN   NaN      NaN                                 ‰  NaN       ‰  NaN       ‰  NaN             ‰  NaN      ‰  NaN       ‰  NaN       ‰  NaN             ‰ 
+11         Região Autónoma dos Açores  20.0  14 anos                                  0 NaN        0 NaN        0 NaN              0 NaN       0 NaN        0 NaN        0 NaN              0
+12                                NaN   NaN  15 anos                               0.78 NaN     0.78 NaN     0.78 NaN           0.78 NaN   0.819 NaN    0.819 NaN    0.819 NaN          0.819
+13                                NaN   NaN  16 anos                              1.386 NaN    1.386 NaN    1.386 NaN          1.386 NaN   1.455 NaN    1.455 NaN    1.455 NaN          1.455
+14                                NaN   NaN  17 anos                               2.58 NaN    2.611 NaN    2.674 NaN          2.611 NaN   2.682 NaN    2.713 NaN    2.774 NaN          2.713
+15                                NaN   NaN  18 anos                              4.775 NaN    4.901 NaN    5.152 NaN          4.901 NaN   4.906 NaN     5.03 NaN    5.276 NaN           5.03
+16                                NaN   NaN  19 anos                              7.972 NaN    8.256 NaN     8.82 NaN          8.256 NaN   8.127 NaN    8.406 NaN    8.962 NaN          8.406
+17                                NaN   NaN  20 anos                             12.171 NaN   12.675 NaN   13.678 NaN         12.675 NaN  12.346 NaN   12.842 NaN    13.83 NaN         12.842
+18                                NaN   NaN  21 anos                             17.371 NaN   18.159 NaN   19.725 NaN         18.159 NaN  17.563 NaN   18.338 NaN   19.881 NaN         18.338
+19                                NaN   NaN  22 anos                             23.573 NaN   24.707 NaN   26.963 NaN         24.707 NaN  23.777 NaN   24.893 NaN   27.115 NaN         24.893
+20                                NaN   NaN  23 anos                             30.777 NaN    32.32 NaN   35.391 NaN          32.32 NaN  30.989 NaN   32.508 NaN   35.532 NaN         32.508
+21                                NaN   NaN  24 anos                             38.982 NaN   40.998 NaN   45.009 NaN         40.998 NaN  39.198 NaN   41.183 NaN   45.132 NaN         41.183
+22                                NaN   NaN  25 anos                             48.143 NaN   50.694 NaN    55.77 NaN         50.694 NaN  48.356 NaN   50.868 NaN   55.866 NaN         50.868
+23                                NaN   NaN  26 anos                             57.831 NaN   60.981 NaN   67.248 NaN         60.981 NaN  58.015 NaN   61.116 NaN   67.286 NaN         61.116
+24                                NaN   NaN  27 anos                             67.944 NaN   71.756 NaN   79.338 NaN         71.756 NaN  68.065 NaN   71.817 NaN   79.283 NaN         71.817
+25                                NaN   NaN  28 anos                              78.13 NaN   83.017 NaN   92.041 NaN         83.017 NaN   78.16 NaN   82.972 NaN   91.857 NaN         82.972
+26                                NaN   NaN  29 anos                             86.479 NaN   94.528 NaN  105.085 NaN         94.528 NaN   86.42 NaN   94.345 NaN   104.74 NaN         94.345
+27                                NaN   NaN  30 anos                             92.703 NaN   104.09 NaN  115.963 NaN         104.09 NaN  92.561 NaN  103.773 NaN  115.464 NaN        103.773
+28                                NaN   NaN  31 anos                             96.684 NaN   111.05 NaN  123.947 NaN         111.05 NaN   96.46 NaN  110.605 NaN  123.303 NaN        110.605
+29                                NaN   NaN  32 anos                             98.306 NaN  115.291 NaN  128.918 NaN        115.291 NaN  97.994 NaN  114.718 NaN  128.136 NaN        114.718
+30                                NaN   NaN  33 anos                             97.567 NaN  116.812 NaN  130.878 NaN        116.812 NaN  97.163 NaN  116.111 NaN  129.961 NaN        116.111
+31                                NaN   NaN  34 anos                             92.883 NaN  115.715 NaN  129.928 NaN        115.715 NaN   92.41 NaN  114.891 NaN  128.885 NaN        114.891
+32                                NaN   NaN  35 anos                              83.17 NaN  109.083 NaN  123.843 NaN        109.083 NaN  82.712 NaN  108.226 NaN  122.759 NaN        108.226
+33                                NaN   NaN  36 anos                             69.333 NaN   93.494 NaN  109.895 NaN         93.494 NaN  68.964 NaN   92.753 NaN  108.901 NaN         92.753
+34                                NaN   NaN  37 anos                             56.187 NaN   74.564 NaN   89.379 NaN         74.564 NaN  55.907 NaN   74.001 NaN   88.588 NaN         74.001
+35                                NaN   NaN  38 anos                             44.535 NaN   57.909 NaN   70.064 NaN         57.909 NaN  44.331 NaN     57.5 NaN   69.468 NaN           57.5
+36                                NaN   NaN  39 anos                             34.375 NaN   43.528 NaN   53.244 NaN         43.528 NaN  34.237 NaN   43.249 NaN   52.816 NaN         43.249
+37                                NaN   NaN  40 anos                             25.709 NaN   31.422 NaN   38.921 NaN         31.422 NaN  25.624 NaN   31.249 NaN   38.632 NaN         31.249
+38                                NaN   NaN  41 anos                             18.536 NaN   21.591 NaN   27.093 NaN         21.591 NaN  18.492 NaN     21.5 NaN   26.917 NaN           21.5
+39                                NaN   NaN  42 anos                             12.856 NaN   14.035 NaN    17.76 NaN         14.035 NaN  12.842 NaN   14.002 NaN    17.67 NaN         14.002
+40                                NaN   NaN  43 anos                               8.67 NaN    8.753 NaN   10.924 NaN          8.753 NaN   8.673 NaN    8.755 NaN   10.892 NaN          8.755
+41                                NaN   NaN  44 anos                              5.966 NaN    5.735 NaN    6.572 NaN          5.735 NaN   5.974 NaN    5.747 NaN    6.571 NaN          5.747
+42                                NaN   NaN  45 anos                              4.143 NaN    3.983 NaN    4.385 NaN          3.983 NaN   4.148 NaN    3.991 NaN    4.387 NaN          3.991
+43                                NaN   NaN  46 anos                              2.652 NaN    2.549 NaN    2.806 NaN          2.549 NaN   2.655 NaN    2.554 NaN    2.808 NaN          2.554
+44                                NaN   NaN  47 anos                              1.491 NaN    1.434 NaN    1.579 NaN          1.434 NaN   1.493 NaN    1.437 NaN    1.579 NaN          1.437
+45                                NaN   NaN  48 anos                              0.663 NaN    0.637 NaN    0.702 NaN          0.637 NaN   0.664 NaN    0.639 NaN    0.702 NaN          0.639
+46                                NaN   NaN  49 anos                              0.166 NaN    0.159 NaN    0.175 NaN          0.159 NaN   0.166 NaN     0.16 NaN    0.175 NaN           0.16
+47                                NaN   NaN  50 anos                                  0 NaN        0 NaN        0 NaN              0 NaN       0 NaN        0 NaN        0 NaN              0
+48  Taxa de fecundidade (projeções...   NaN      NaN                                NaN NaN      NaN NaN      NaN NaN            NaN NaN     NaN NaN      NaN NaN      NaN NaN            NaN
+49                                NaN   NaN      NaN                                NaN NaN      NaN NaN      NaN NaN            NaN NaN     NaN NaN      NaN NaN      NaN NaN            NaN
+... últimas linhas:
+                                   0   1        2      3   4      5   6      7   8      9   10     11  12     13  14     15  16     17
+45                                NaN NaN  48 anos  0.663 NaN  0.637 NaN  0.702 NaN  0.637 NaN  0.664 NaN  0.639 NaN  0.702 NaN  0.639
+46                                NaN NaN  49 anos  0.166 NaN  0.159 NaN  0.175 NaN  0.159 NaN  0.166 NaN   0.16 NaN  0.175 NaN   0.16
+47                                NaN NaN  50 anos      0 NaN      0 NaN      0 NaN      0 NaN      0 NaN      0 NaN      0 NaN      0
+48  Taxa de fecundidade (projeções... NaN      NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN
+49                                NaN NaN      NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN
+50                                NaN NaN      NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN
+51                                NaN NaN      NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN
+52  Última atualização destes dado... NaN      NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN NaN    NaN

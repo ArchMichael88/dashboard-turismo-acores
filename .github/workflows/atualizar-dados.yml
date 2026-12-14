@@ -91,6 +91,17 @@ jobs:
         continue-on-error: true
         run: python scripts/load_supabase.py data/contexto.csv data/contexto_manifest.json
 
+      # Novos temas (habitação, população, exportações, custo de vida, contas públicas, conta satélite, visitação, clima).
+      - name: Novos temas (SREA)
+        id: temas
+        continue-on-error: true
+        run: python scripts/temas.py
+
+      - name: Gravar novos temas no Supabase
+        if: steps.temas.outcome == 'success' && env.INGEST_TOKEN != ''
+        continue-on-error: true
+        run: python scripts/load_supabase.py data/temas.csv data/temas_manifest.json
+
       - name: Guardar dados no repositório
         run: |
           git config user.name "github-actions[bot]"

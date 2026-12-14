@@ -1,0 +1,54 @@
+# https://srea.azores.gov.pt/wp-content/uploads/2026/11/CavidadesVulcanicas.xlsx (2026-11-16 12:12)
+=== folha 'Cavidades Vulcânicas' (39, 15)
+                                   0     1     2     3     4      5      6      7      8      9      10    11    12    13                  14
+0                                 NaN   NaN   NaN   NaN   NaN    NaN    NaN    NaN    NaN    NaN    NaN   NaN   NaN   NaN                 NaN
+1                                 NaN   NaN   NaN   NaN   NaN    NaN    NaN    NaN    NaN    NaN    NaN   NaN   NaN   NaN                 NaN
+2                                 NaN   NaN   NaN   NaN   NaN    NaN    NaN    NaN    NaN    NaN    NaN   NaN   NaN   NaN                 NaN
+3         Região Autónoma dos Açores    NaN   NaN   NaN   NaN    NaN    NaN    NaN    NaN    NaN    NaN   NaN   NaN   NaN                 NaN
+4                                 NaN   NaN   NaN   NaN   NaN    NaN    NaN    NaN    NaN    NaN    NaN   NaN   NaN   NaN                 NaN
+5                Cavidades Vulcânicas   NaN   NaN   NaN   NaN    NaN    NaN    NaN    NaN    NaN    NaN   NaN   NaN   NaN                 NaN
+6                                 NaN   NaN   NaN   NaN   NaN    NaN    NaN    NaN    NaN    NaN    NaN   NaN   NaN   NaN                 NaN
+7   Visitação às Cavidades Vulcâni...   NaN   NaN   NaN   NaN    NaN    NaN    NaN    NaN    NaN    NaN   NaN   NaN   NaN                 NaN
+8                                 NaN   NaN   NaN   NaN   NaN    NaN    NaN    NaN    NaN    NaN    NaN   NaN   NaN   NaN                 NaN
+9                                 NaN   Ano   jan   fev   mar    abr    mai    jun    jul    ago    set   out   nov   dez  Acumulado Homólogo
+10                                NaN   NaN   NaN   NaN   NaN    NaN    NaN    NaN    NaN    NaN    NaN   NaN   NaN   NaN                 NaN
+11                             Açores  2025  2629  3484  4844   9178   9029  10768  13326  14794  10921  6525  3096  1722               78973
+12                                NaN  2026  1144  2890  5022  10652  14453  14943  22276  25848  20489   NaN   NaN   NaN              117717
+13  Fonte: Secretaria Regional do ...   NaN   NaN   NaN   NaN    NaN    NaN    NaN    NaN    NaN    NaN   NaN   NaN   NaN                 NaN
+14                                NaN   NaN   NaN   NaN   NaN    NaN    NaN    NaN    NaN    NaN    NaN   NaN   NaN   NaN                 NaN
+15                                NaN   NaN   NaN   NaN   NaN    NaN    NaN    NaN    NaN    NaN    NaN   NaN   NaN   NaN                 NaN
+16  Visitação às Cavidades Vulcâni...   NaN   NaN   NaN   NaN    NaN    NaN    NaN    NaN    NaN    NaN   NaN   NaN   NaN                 NaN
+17                                NaN   NaN   NaN   NaN   NaN    NaN    NaN    NaN    NaN    NaN    NaN   NaN   NaN   NaN                 NaN
+18                                NaN   Ano   jan   fev   mar    abr    mai    jun    jul    ago    set   out   nov   dez  Acumulado Homólogo
+19                                NaN   NaN   NaN   NaN   NaN    NaN    NaN    NaN    NaN    NaN    NaN   NaN   NaN   NaN                 NaN
+20                              Total  2025  2629  3484  4844   9178   9029  10768  13326  14794  10921  6525  3096  1722               78973
+21                                NaN  2026  1144  2890  5022  10652  14453  14943  22276  25848  20489   NaN   NaN   NaN              117717
+22                           Portugal  2025  1114  1511  2110   3460   3364   4070   3145   4255   2953  1473   639   581               25982
+23                                NaN  2026   180  1133  1196   1539   1233   1589   2218   2616   1508   NaN   NaN   NaN               13212
+24                           Alemanha  2025   128   133   208    403    495    502    619    588    491   409   201    96                3567
+25                                NaN  2026    33   107   219    430   1041    562    753    767    955   NaN   NaN   NaN                4867
+26                            Espanha  2025   148   247   167   1546   1623   1859   1637   1601   1257   404   205   111               10085
+27                                NaN  2026    27    93   132    363    263    376    659    747    567   NaN   NaN   NaN                3227
+28                                EUA  2025    94   244   226   1033    790    795    789    743    538   283   131   160                5252
+29                                NaN  2026    16   192   190    441    359    539    578    566    401   NaN   NaN   NaN                3282
+30                             França  2025    69    98    86    349    459    380    551    711    339   283    95    30                3042
+31                                NaN  2026    12    99   182    284    321    350    490    549    298   NaN   NaN   NaN                2585
+32                        Reino Unido  2025    19   188   141    288    269     68    356    162    105   353    46     7                1596
+33                                NaN  2026     2    71   137    389    169    248    281    222    104   NaN   NaN   NaN                1623
+34                              Outra  2025  1057  1063  1904   2082   2029   3092   6223   6719   5237  3320  1779   737               29406
+35                                NaN  2026   874  1191   437   1086   1225   1132   1986   1631   1688   NaN   NaN   NaN               11250
+36                       Não responde  2025     0     0     2     17      0      2      6     15      1     0     0     0                  43
+37                                NaN  2026     0     4  2529   6120   9842  10147  15311  18750  14968   NaN   NaN   NaN               77671
+38  Fonte: Secretaria Regional do ...   NaN   NaN   NaN   NaN    NaN    NaN    NaN    NaN    NaN    NaN   NaN   NaN   NaN                 NaN
+=== folha 'MetaInformação_CV' (10, 2)
+                                   0                                 1
+0              Ambiente - Informação                               NaN
+1         Último período disponível:             3.º Trimestre de 2026
+2        Data da última atualização:            19 de novembro de 2026
+3                                NaN                               NaN
+4                         Designação                             Grupo
+5  Centro de Visitantes da Gruta ...  Visitação a Cavidades vulcânicas
+6  Centro de Visitantes da Furna ...  Visitação a Cavidades vulcânicas
+7                    Algar do Carvão  Visitação a Cavidades vulcânicas
+8                     Gruta do Natal  Visitação a Cavidades vulcânicas
+9                    Gruta do Carvão  Visitação a Cavidades vulcânicas

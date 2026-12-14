@@ -41,7 +41,7 @@
   (function () {
     const URL = 'https://blmxwnmxcvisrlkzjhlm.supabase.co/rest/v1/';
     const KEY = 'sb_publishable_IZNysbYZQ-aNLpdKjsMIJA_yqy1qKTo';
-    const VISTAS = { kpis: 'v_kpis', turismo_mensal: 'v_turismo_mensal', ilhas: 'v_ilhas', mercados: 'v_mercados', mercados_mensal: 'v_mercados_mensal', voos: 'v_voos', atualizacao: 'v_atualizacao', kpi: 'v_kpi_series', economia: 'v_contexto' };
+    const VISTAS = { kpis: 'v_kpis', turismo_mensal: 'v_turismo_mensal', ilhas: 'v_ilhas', mercados: 'v_mercados', mercados_mensal: 'v_mercados_mensal', voos: 'v_voos', atualizacao: 'v_atualizacao', kpi: 'v_kpi_series', economia: 'v_contexto', habitacao: 'v_habitacao', populacao: 'v_populacao', producao: 'v_producao', sociedade: 'v_sociedade', visitacao: 'v_visitacao' };
     const estado = {}; const draws = [];
     Object.keys(VISTAS).forEach((k) => { estado[k] = { status: 'loading', data: [] }; });
     async function ler(vista) {
@@ -151,7 +151,9 @@
     .ta-card { padding: var(--cds-pad-md); }
     .ta-kpi-value { font-size: var(--cds-font-size-heading); }
     .ta-lede { font-size: var(--cds-font-size-body); }
-    .ta-tab { padding: var(--cds-pad-sm); flex: 1; }
+    .ta-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; width: 100%; box-sizing: border-box; -webkit-overflow-scrolling: touch; }
+    .ta-tabs::-webkit-scrollbar { display: none; }
+    .ta-tab { padding: var(--cds-pad-sm) 12px; flex: 0 0 auto; }
     .ta-controls { gap: var(--cds-gap-sm); }
     .ta-controls label, .ta-controls select { width: 100%; }
     .ta-chart { min-height: 220px; }
@@ -180,6 +182,11 @@
     <button class="ta-tab" role="tab" data-tab="analise" aria-selected="false">Análise</button>
     <button class="ta-tab" role="tab" data-tab="kpi" aria-selected="false">KPI</button>
     <button class="ta-tab" role="tab" data-tab="economia" aria-selected="false">Economia</button>
+    <button class="ta-tab" role="tab" data-tab="habitacao" aria-selected="false">Habitação</button>
+    <button class="ta-tab" role="tab" data-tab="ilha" aria-selected="false">Ilhas</button>
+    <button class="ta-tab" role="tab" data-tab="producao" aria-selected="false">Produção</button>
+    <button class="ta-tab" role="tab" data-tab="sociedade" aria-selected="false">Sociedade</button>
+    <button class="ta-tab" role="tab" data-tab="natureza" aria-selected="false">Natureza</button>
   </nav>
 
   <!-- ============ TURISMO ============ -->
@@ -569,6 +576,245 @@
         </table>
       </div>
     </div>
+
+    <h2 class="ta-h2">Peso do turismo na economia</h2>
+    <div class="ta-card">
+      <p class="ta-sub" data-draw="cs-sub">Conta Satélite do Turismo dos Açores (SREA): quanto da riqueza criada na região se deve ao turismo.</p>
+      <div class="ta-grid">
+        <div><p class="ta-kpi-label">VAB gerado pelo turismo</p><p class="ta-kpi-value dash-skeleton" data-draw="cs-vab">—</p><p class="ta-kpi-line" data-draw="cs-vab-l">—</p></div>
+        <div><p class="ta-kpi-label">Consumo do turismo na região</p><p class="ta-kpi-value dash-skeleton" data-draw="cs-cons">—</p><p class="ta-kpi-line" data-draw="cs-cons-l">—</p></div>
+        <div><p class="ta-kpi-label">Peso do turismo na oferta da região</p><p class="ta-kpi-value dash-skeleton" data-draw="cs-peso">—</p><p class="ta-kpi-line" data-draw="cs-peso-l">—</p></div>
+      </div>
+      <h3 style="margin-top:var(--cds-gap-md)">VAB gerado pelo turismo, por atividade</h3>
+      <div class="ta-chart" data-draw="cs-g"></div>
+      <p class="ta-note">VAB: valor acrescentado bruto, a riqueza criada (produção menos consumos intermédios). A parte turística de cada atividade é a que serve visitantes. A conta é anual e sai com cerca de dois anos de atraso.</p>
+    </div>
+  </section>
+
+  <!-- ============ HABITAÇÃO ============ -->
+  <section class="ta-section" id="habitacao" data-panel="habitacao" hidden>
+    <p class="ta-source">Preço e financiamento da habitação nos Açores e o que se está a construir: avaliação bancária da habitação, transações de casas, crédito à habitação e licenças de construção, a partir das publicações do SREA (dados do INE e do Banco de Portugal). Recolha automática.</p>
+    <p class="ta-err" data-draw="hb-aviso" hidden></p>
+    <div class="ta-grid">
+      <div class="ta-card"><p class="ta-kpi-label">Avaliação bancária da habitação</p><p class="ta-kpi-value dash-skeleton" data-draw="hb-aval">—</p><p class="ta-kpi-line" data-draw="hb-aval-l">—</p><p class="ta-kpi-line" data-draw="hb-aval-d">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Casas vendidas (trimestre)</p><p class="ta-kpi-value dash-skeleton" data-draw="hb-trans">—</p><p class="ta-kpi-line" data-draw="hb-trans-l">—</p><p class="ta-kpi-line" data-draw="hb-trans-d">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Prestação média do crédito à habitação</p><p class="ta-kpi-value dash-skeleton" data-draw="hb-prest">—</p><p class="ta-kpi-line" data-draw="hb-prest-l">—</p><p class="ta-kpi-line" data-draw="hb-prest-d">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Fogos licenciados em construções novas (ano)</p><p class="ta-kpi-value dash-skeleton" data-draw="hb-fogos">—</p><p class="ta-kpi-line" data-draw="hb-fogos-l">—</p><p class="ta-kpi-line" data-draw="hb-fogos-d">—</p></div>
+    </div>
+
+    <div class="ta-card">
+      <h3>Valor mediano da avaliação bancária (€/m²)</h3>
+      <p class="ta-sub">Valor por metro quadrado atribuído pelos bancos nas avaliações para crédito à habitação, por mês. É a melhor medida mensal do preço das casas na região.</p>
+      <ul class="ta-legend" data-draw="hb-aval-legend"></ul>
+      <div class="ta-chart" data-draw="hb-aval-g"></div>
+    </div>
+
+    <div class="ta-grid2">
+      <div class="ta-card">
+        <h3>Avaliação bancária por concelho</h3>
+        <p class="ta-sub" data-draw="hb-conc-sub">—</p>
+        <div class="ta-tablewrap">
+          <table class="ta-table">
+            <thead><tr><th>Concelho</th><th>€/m²</th><th>Var. 1 ano</th><th>Var. 3 anos</th></tr></thead>
+            <tbody data-draw="hb-conc-tab"></tbody>
+          </table>
+        </div>
+        <p class="ta-note" data-hb-conc-nota>—</p>
+      </div>
+      <div class="ta-card">
+        <h3>Licenças de construção por ilha, acumulado do ano</h3>
+        <p class="ta-sub" data-draw="hb-lic-sub">—</p>
+        <div class="ta-tablewrap">
+          <table class="ta-table">
+            <thead><tr><th>Ilha</th><th>Fogos novos</th><th>Var.</th><th>Por mil hab.</th><th>Edifícios</th><th>Var.</th></tr></thead>
+            <tbody data-draw="hb-lic-tab"></tbody>
+          </table>
+        </div>
+        <p class="ta-note">Fogos: habitações licenciadas em construções novas. Edifícios: todos os edifícios licenciados (construção nova, ampliação, reconstrução). Por mil habitantes: com a população residente estimada mais recente.</p>
+      </div>
+    </div>
+
+    <div class="ta-card">
+      <h3>Transações de habitação por trimestre</h3>
+      <p class="ta-sub">Número e valor das casas vendidas nos Açores (INE). O valor médio é o valor total a dividir pelo número de transações.</p>
+      <div class="ta-tablewrap">
+        <table class="ta-table">
+          <thead><tr><th>Trimestre</th><th>Transações</th><th>Var.</th><th>Valor total</th><th>Var.</th><th>Valor médio</th></tr></thead>
+          <tbody data-draw="hb-trans-tab"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="ta-card">
+      <h3>Crédito à habitação: Açores, Madeira e país</h3>
+      <p class="ta-sub">Indicadores médios dos contratos de crédito à habitação em curso, por mês.</p>
+      <div class="ta-controls"><label>Indicador <select id="hb-cred-ind" data-draw="hb-cred-inds"></select></label></div>
+      <ul class="ta-legend" data-draw="hb-cred-legend"></ul>
+      <div class="ta-chart" data-draw="hb-cred-g"></div>
+    </div>
+  </section>
+
+  <!-- ============ ILHAS ============ -->
+  <section class="ta-section" id="ilha" data-panel="ilha" hidden>
+    <p class="ta-source">Retrato de cada ilha num só sítio: população, turismo, passageiros, gasto com cartões estrangeiros, construção, produção e visitação. Junta dados que o SREA publica em ficheiros separados.</p>
+    <div class="ta-controls"><label>Ilha <select id="il-ilha"><option>Santa Maria</option><option selected>São Miguel</option><option>Terceira</option><option>Graciosa</option><option>São Jorge</option><option>Pico</option><option>Faial</option><option>Flores</option><option>Corvo</option></select></label></div>
+    <div class="ta-grid" data-draw="il-cards"></div>
+    <div class="ta-card">
+      <h3>As nove ilhas lado a lado</h3>
+      <p class="ta-sub" data-draw="il-tab-sub">—</p>
+      <div class="ta-tablewrap">
+        <table class="ta-table">
+          <thead><tr><th>Ilha</th><th>População</th><th>Var. anual</th><th>Envelhecimento</th><th>Dormidas no ano</th><th>Dormidas por hab.</th><th>Passageiros desembarcados</th><th>Cartões estrangeiros por hab.</th><th>Fogos novos por mil hab.</th></tr></thead>
+          <tbody data-draw="il-tab"></tbody>
+        </table>
+      </div>
+      <p class="ta-note">População: estimativas do INE/SREA a 31 de dezembro. Envelhecimento: idosos (65 e mais anos) por cada 100 jovens (até 14 anos). Valores do ano: de janeiro ao último mês publicado de cada fonte, que pode não ser o mesmo.</p>
+    </div>
+    <div class="ta-card">
+      <h3>Concelhos da ilha</h3>
+      <p class="ta-sub">População residente estimada e valor mediano da avaliação bancária da habitação.</p>
+      <div class="ta-tablewrap">
+        <table class="ta-table">
+          <thead><tr><th>Concelho</th><th>População</th><th data-draw="il-conc-h">Variação</th><th>Avaliação (€/m²)</th></tr></thead>
+          <tbody data-draw="il-conc"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUÇÃO ============ -->
+  <section class="ta-section" id="producao" data-panel="producao" hidden>
+    <p class="ta-source">A economia que sai das ilhas: comércio internacional de bens, expedição de bovinos, peixe fresco exportado por via aérea e pesca descarregada nas lotas, a partir das publicações do SREA. Recolha automática.</p>
+    <p class="ta-err" data-draw="pr-aviso" hidden></p>
+    <div class="ta-grid">
+      <div class="ta-card"><p class="ta-kpi-label">Exportações de bens (ano)</p><p class="ta-kpi-value dash-skeleton" data-draw="pr-exp">—</p><p class="ta-kpi-line" data-draw="pr-exp-l">—</p><p class="ta-kpi-line" data-draw="pr-exp-d">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Bovinos expedidos (ano)</p><p class="ta-kpi-value dash-skeleton" data-draw="pr-bov">—</p><p class="ta-kpi-line" data-draw="pr-bov-l">—</p><p class="ta-kpi-line" data-draw="pr-bov-d">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Peixe fresco exportado por avião (ano)</p><p class="ta-kpi-value dash-skeleton" data-draw="pr-peixe">—</p><p class="ta-kpi-line" data-draw="pr-peixe-l">—</p><p class="ta-kpi-line" data-draw="pr-peixe-d">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Pesca descarregada em lota (ano)</p><p class="ta-kpi-value dash-skeleton" data-draw="pr-pesca">—</p><p class="ta-kpi-line" data-draw="pr-pesca-l">—</p><p class="ta-kpi-line" data-draw="pr-pesca-d">—</p></div>
+    </div>
+
+    <div class="ta-card">
+      <h3>Exportações e importações de bens, por mês</h3>
+      <p class="ta-sub">Comércio dos Açores com o estrangeiro (dentro e fora da UE). Não inclui as trocas com o Continente e a Madeira, que não são comércio internacional.</p>
+      <div class="ta-controls"><div class="ta-seg" role="group" aria-label="Fluxo"><button type="button" data-pr-fluxo="Exportações" aria-pressed="true">Exportações</button><button type="button" data-pr-fluxo="Importações" aria-pressed="false">Importações</button></div></div>
+      <ul class="ta-legend" data-draw="pr-com-legend"></ul>
+      <div class="ta-chart" data-draw="pr-com-g"></div>
+    </div>
+
+    <div class="ta-card">
+      <h3>O que os Açores exportam, acumulado do ano</h3>
+      <p class="ta-sub" data-draw="pr-prod-sub">—</p>
+      <div class="ta-chart" data-draw="pr-prod-g"></div>
+    </div>
+
+    <div class="ta-card">
+      <h3>Produção por ilha, acumulado do ano</h3>
+      <p class="ta-sub" data-draw="pr-ilha-sub">—</p>
+      <div class="ta-tablewrap">
+        <table class="ta-table">
+          <thead><tr><th>Ilha</th><th>Bovinos (cabeças)</th><th>Var.</th><th>Peixe fresco por avião (t)</th><th>Var.</th><th>Pesca em lota (€)</th><th>Var.</th></tr></thead>
+          <tbody data-draw="pr-ilha-tab"></tbody>
+        </table>
+      </div>
+      <p class="ta-note">Bovinos: animais expedidos para fora da região (IAMA). Peixe fresco: saídas por via aérea. Pesca: primeira venda em lota (Lotaçor).</p>
+    </div>
+
+    <div class="ta-card">
+      <h3>Valor da pesca descarregada, por mês</h3>
+      <p class="ta-sub" data-draw="pr-pesca-sub">—</p>
+      <ul class="ta-legend" data-draw="pr-pesca-legend"></ul>
+      <div class="ta-chart" data-draw="pr-pesca-g"></div>
+    </div>
+  </section>
+
+  <!-- ============ SOCIEDADE ============ -->
+  <section class="ta-section" id="sociedade" data-panel="sociedade" hidden>
+    <p class="ta-source">Salários, custo do trabalho, consumo e contas da Região, a partir das publicações do SREA (remunerações médias mensais, índice de custo do trabalho, vendas do comércio a retalho, combustíveis, receitas e despesas da administração pública regional). Recolha automática.</p>
+    <p class="ta-err" data-draw="so-aviso" hidden></p>
+    <h2 class="ta-h2">Custo de vida e salários</h2>
+    <div class="ta-grid">
+      <div class="ta-card"><p class="ta-kpi-label">Remuneração bruta média mensal</p><p class="ta-kpi-value dash-skeleton" data-draw="so-rem">—</p><p class="ta-kpi-line" data-draw="so-rem-l">—</p><p class="ta-kpi-line" data-draw="so-rem-d">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Salário real (base, descontada a inflação)</p><p class="ta-kpi-value dash-skeleton" data-draw="so-real">—</p><p class="ta-kpi-line" data-draw="so-real-l">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Vendas do comércio a retalho</p><p class="ta-kpi-value dash-skeleton" data-draw="so-ivcr">—</p><p class="ta-kpi-line" data-draw="so-ivcr-l">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Custo do trabalho (índice)</p><p class="ta-kpi-value dash-skeleton" data-draw="so-ict">—</p><p class="ta-kpi-line" data-draw="so-ict-l">—</p></div>
+    </div>
+    <div class="ta-card">
+      <h3>Salários contra preços: variação homóloga</h3>
+      <p class="ta-sub">Quando a remuneração base sobe mais do que a inflação, o poder de compra melhora. Remuneração: média dos 3 meses terminados no mês, trabalhadores por conta de outrem.</p>
+      <ul class="ta-legend" data-draw="so-pc-legend"></ul>
+      <div class="ta-chart" data-draw="so-pc-g"></div>
+    </div>
+    <div class="ta-grid2">
+      <div class="ta-card">
+        <h3>Vendas do comércio a retalho: variação homóloga</h3>
+        <p class="ta-sub">Índice de vendas a preços constantes (sem o efeito dos preços), por mês, últimos 4 anos.</p>
+        <div class="ta-chart" data-draw="so-ivcr-g"></div>
+      </div>
+      <div class="ta-card">
+        <h3>Combustível rodoviário vendido, por mês</h3>
+        <p class="ta-sub">Gasolina 95 e gasóleo rodoviário introduzidos no consumo (milhares de litros). Acompanha a atividade e o número de carros a circular, incluindo os de aluguer.</p>
+        <ul class="ta-legend" data-draw="so-comb-legend"></ul>
+        <div class="ta-chart" data-draw="so-comb-g"></div>
+      </div>
+    </div>
+
+    <h2 class="ta-h2">Contas públicas da Região</h2>
+    <div class="ta-grid">
+      <div class="ta-card"><p class="ta-kpi-label">Saldo orçamental</p><p class="ta-kpi-value dash-skeleton" data-draw="so-saldo">—</p><p class="ta-kpi-line" data-draw="so-saldo-l">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Dívida bruta</p><p class="ta-kpi-value dash-skeleton" data-draw="so-divida">—</p><p class="ta-kpi-line" data-draw="so-divida-l">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Despesa total</p><p class="ta-kpi-value dash-skeleton" data-draw="so-desp">—</p><p class="ta-kpi-line" data-draw="so-desp-l">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Investimento público</p><p class="ta-kpi-value dash-skeleton" data-draw="so-inv">—</p><p class="ta-kpi-line" data-draw="so-inv-l">—</p></div>
+    </div>
+    <div class="ta-card">
+      <h3>Receita, despesa e dívida, por ano</h3>
+      <p class="ta-sub">Administração pública regional (contas nacionais, SEC 2010). Milhões de euros.</p>
+      <ul class="ta-legend" data-draw="so-contas-legend"></ul>
+      <div class="ta-chart" data-draw="so-contas-g"></div>
+      <div class="ta-tablewrap" style="margin-top:var(--cds-gap-md)">
+        <table class="ta-table">
+          <thead><tr><th>Ano</th><th>Receita</th><th>Despesa</th><th>Saldo</th><th>Saldo / PIB</th><th>Pessoal</th><th>Investimento</th><th>Dívida</th><th>Dívida / PIB</th></tr></thead>
+          <tbody data-draw="so-contas-tab"></tbody>
+        </table>
+      </div>
+      <p class="ta-note">Os dois últimos anos são provisórios. A dívida bruta é consolidada (critério de Maastricht, Banco de Portugal).</p>
+    </div>
+  </section>
+
+  <!-- ============ NATUREZA ============ -->
+  <section class="ta-section" id="natureza" data-panel="natureza" hidden>
+    <p class="ta-source">Visitação dos centros ambientais, da Montanha do Pico e das grutas e algares, e o tempo que fez em cada ilha, a partir das publicações do SREA (dados da Secretaria Regional do Ambiente e do IPMA). Recolha automática.</p>
+    <p class="ta-err" data-draw="na-aviso" hidden></p>
+    <div class="ta-grid">
+      <div class="ta-card"><p class="ta-kpi-label">Visitantes dos centros ambientais (ano)</p><p class="ta-kpi-value dash-skeleton" data-draw="na-cen">—</p><p class="ta-kpi-line" data-draw="na-cen-l">—</p><p class="ta-kpi-line" data-draw="na-cen-d">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Subidas à Montanha do Pico (ano)</p><p class="ta-kpi-value dash-skeleton" data-draw="na-pico">—</p><p class="ta-kpi-line" data-draw="na-pico-l">—</p><p class="ta-kpi-line" data-draw="na-pico-d">—</p></div>
+      <div class="ta-card"><p class="ta-kpi-label">Visitantes de grutas e algares (ano)</p><p class="ta-kpi-value dash-skeleton" data-draw="na-gru">—</p><p class="ta-kpi-line" data-draw="na-gru-l">—</p><p class="ta-kpi-line" data-draw="na-gru-d">—</p></div>
+    </div>
+    <div class="ta-card">
+      <h3>Visitação por mês</h3>
+      <div class="ta-controls"><label>Local <select id="na-local"><option value="Centros">Centros ambientais</option><option value="Pico">Montanha do Pico (subidas)</option><option value="Grutas">Grutas e algares</option></select></label></div>
+      <ul class="ta-legend" data-draw="na-legend"></ul>
+      <div class="ta-chart" data-draw="na-g"></div>
+      <p class="ta-note">Centros ambientais: em janeiro e fevereiro de 2026 um dos centros esteve encerrado (nota do SREA), o que explica parte da descida no início do ano.</p>
+    </div>
+    <div class="ta-grid2">
+      <div class="ta-card">
+        <h3>Centros ambientais por ilha, acumulado do ano</h3>
+        <p class="ta-sub" data-draw="na-ilha-sub">—</p>
+        <div class="ta-tablewrap"><table class="ta-table"><thead><tr><th>Ilha</th><th>Visitantes</th><th>Var.</th><th>Quota</th></tr></thead><tbody data-draw="na-ilha-tab"></tbody></table></div>
+      </div>
+      <div class="ta-card">
+        <h3>De onde vêm os visitantes, acumulado do ano</h3>
+        <p class="ta-sub">Nacionalidade declarada, em percentagem do total de cada local.</p>
+        <div class="ta-tablewrap"><table class="ta-table"><thead><tr><th>Nacionalidade</th><th>Centros</th><th>Pico</th><th>Grutas</th></tr></thead><tbody data-draw="na-nac-tab"></tbody></table></div>
+      </div>
+    </div>
+    <div class="ta-card">
+      <h3>O tempo em cada ilha</h3>
+      <p class="ta-sub" data-draw="na-clima-sub">—</p>
+      <div class="ta-controls"><label>Mês <select id="na-mes" data-draw="na-meses"></select></label></div>
+      <div class="ta-tablewrap"><table class="ta-table"><thead><tr><th>Ilha</th><th>Temperatura média</th><th>Precipitação</th><th>Dias com chuva</th></tr></thead><tbody data-draw="na-clima-tab"></tbody></table></div>
+      <p class="ta-note">O SREA publica os dados do IPMA só para o ano corrente e com atraso; o painel guarda os meses à medida que saem, por isso o histórico vai crescendo.</p>
+    </div>
   </section>
 
   <section class="ta-card ta-text" id="atualizacoes" aria-labelledby="atualizacoes-t">
@@ -628,7 +874,7 @@
   };
   window.taDraws = {};
   let taRz; let taW = window.innerWidth;
-  window.addEventListener('resize', () => { if (Math.abs(window.innerWidth - taW) < 40) return; taW = window.innerWidth; clearTimeout(taRz); taRz = setTimeout(() => ta.redraw(['anos', 'homologa', 'mercados-var', 'mercado-evol', 'ilhas', 'voos-anos', 'voos-homologa', 'kc-anos', 'kr-anos', 'ks-anos', 'kn-yoy', 'ke-ativ', 'ke-ipc-g', 'ke-tpa-g']), 200); });
+  window.addEventListener('resize', () => { if (Math.abs(window.innerWidth - taW) < 40) return; taW = window.innerWidth; clearTimeout(taRz); taRz = setTimeout(() => ta.redraw(['anos', 'homologa', 'mercados-var', 'mercado-evol', 'ilhas', 'voos-anos', 'voos-homologa', 'kc-anos', 'kr-anos', 'ks-anos', 'kn-yoy', 'ke-ativ', 'ke-ipc-g', 'ke-tpa-g', 'hb-aval-g', 'hb-cred-g', 'pr-com-g', 'pr-pesca-g', 'so-pc-g', 'so-ivcr-g', 'so-comb-g', 'so-contas-g', 'na-g']), 200); });
   window.taDef = (key, fn) => { window.taDraws[key] = fn; dash.draw(key, fn); };
 
   // Tema claro / escuro / auto (guardado no browser quando é possível)
@@ -655,11 +901,11 @@
       tabs.forEach((t) => t.setAttribute('aria-selected', String(t.dataset.tab === name)));
       panels.forEach((p) => { p.hidden = p.dataset.panel !== name; });
       dash.setLink(name);
-      ta.redraw(name === 'transportes' ? ['voos-anos', 'voos-homologa'] : name === 'turismo' ? ['anos', 'homologa', 'mercados-var', 'mercado-evol', 'ilhas'] : name === 'kpi' ? ['kc-anos', 'kr-anos', 'ks-anos', 'kn-yoy'] : name === 'economia' ? ['ke-ativ', 'ke-ipc-g', 'ke-tpa-g'] : []);
+      ta.redraw(name === 'transportes' ? ['voos-anos', 'voos-homologa'] : name === 'turismo' ? ['anos', 'homologa', 'mercados-var', 'mercado-evol', 'ilhas'] : name === 'kpi' ? ['kc-anos', 'kr-anos', 'ks-anos', 'kn-yoy'] : ({ economia: ['ke-ativ', 'ke-ipc-g', 'ke-tpa-g', 'cs-g'], habitacao: ['hb-aval-g', 'hb-cred-g'], ilha: ['il-cards'], producao: ['pr-com-g', 'pr-prod-g', 'pr-pesca-g'], sociedade: ['so-pc-g', 'so-ivcr-g', 'so-comb-g', 'so-contas-g'], natureza: ['na-g'] }[name] || []));
     }
     tabs.forEach((t) => t.addEventListener('click', () => open(t.dataset.tab)));
     const h = (location.hash || '').slice(1);
-    if (['turismo', 'transportes', 'analise', 'kpi', 'economia'].includes(h)) open(h);
+    if (['turismo', 'transportes', 'analise', 'kpi', 'economia', 'habitacao', 'ilha', 'producao', 'sociedade', 'natureza'].includes(h)) open(h);
   })();
 </script>
 
@@ -675,7 +921,7 @@
     const tmp = d3.select(el).append('svg').attr('width', 10).attr('height', 10);
     const tw = tmp.append('text').text(yFmt(yMax)).style('font-size', 'var(--cds-font-size-caption)').node().getComputedTextLength() || 40;
     tmp.remove();
-    const m = { t: 10, r: 16, b: 26, l: Math.max(tw + 12, 34) };
+    const m = { t: 10, r: 16, b: 26, l: Math.max(tw + 20, 34) };
     const x = d3.scalePoint().domain(d3.range(12)).range([m.l, W - m.r]).padding(0.3);
     const lo = yMin < 0 ? yMin * 1.05 : yMin < yMax * 0.5 ? 0 : yMin * 0.95;
     const y = d3.scaleLinear().domain([lo, yMax * 1.05]).nice().range([H - m.b, m.t]);
@@ -1688,6 +1934,465 @@
       const cols = ['População empregada (milhares)', 'Taxa de desemprego (%)', 'Taxa de atividade (%)', 'Empregados no alojamento e restauração (milhares)'].map(emp);
       const pers = Array.from(new Set(cols.flatMap((c) => c.map((r) => r.p)))).sort().reverse().slice(0, 8);
       tb.replaceChildren(...pers.map((p) => { const tr = document.createElement('tr'); [trim(p), ...cols.map((c, k) => { const r = c.find((x) => x.p === p); return r == null ? '—' : k === 1 || k === 2 ? ta.dec1(r.v) + '%' : ta.dec1(r.v); })].forEach((c) => { const td = document.createElement('td'); td.textContent = c; tr.appendChild(td); }); return tr; }));
+    });
+  })();
+</script>
+
+<!-- NOVOS TEMAS: utilitários comuns -->
+<style>
+  .tx-bars { display: flex; flex-direction: column; gap: 10px; }
+  .tx-bar-l { display: flex; justify-content: space-between; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); margin-bottom: 3px; }
+  .tx-bar-l span:first-child { overflow: hidden; text-overflow: ellipsis; }
+  .tx-bar-l span:last-child { color: var(--color-fg-muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tx-bar-t { height: 10px; background: var(--cds-chart-grid); border-radius: 5px; overflow: hidden; }
+  .tx-bar-t div { height: 100%; background: #2f7fd1; border-radius: 5px; }
+</style>
+<script>
+  window.tx = (function () {
+    const ser = (id, fonte, folha, serie) => {
+      const d = dash.data(id); if (d.status !== 'ok') return [];
+      return d.data.filter((r) => r.fonte === fonte && (folha == null || r.folha === folha) && (serie == null || r.serie === serie)).map((r) => ({ p: r.periodo, v: r.valor })).sort((a, b) => (a.p < b.p ? -1 : 1));
+    };
+    const ult = (s) => (s.length ? s[s.length - 1] : null);
+    const em = (s, p) => { const r = s.find((x) => x.p === p); return r ? r.v : null; };
+    const acum = (s, p) => d3.sum(s.filter((r) => r.p.slice(0, 4) === p.slice(0, 4) && r.p <= p), (r) => r.v);
+    // acumulado do ano até ao último mês da série (ou até 'ate') e variação face ao mesmo período do ano anterior
+    const acumVar = (s, ate) => {
+      const u = ate || (ult(s) || {}).p; if (!u) return null;
+      const temAnt = s.some((r) => r.p.slice(0, 4) === String(+u.slice(0, 4) - 1));
+      const a = acum(s, u), a0 = temAnt ? acum(s, ta.prevYear(u)) : 0;
+      return { p: u, a, a0, v: a0 ? (a / a0 - 1) * 100 : null };
+    };
+    const yoy = (s) => { const u = ult(s); if (!u) return null; const a = em(s, ta.prevYear(u.p)); return { p: u.p, v: u.v, a, var: a ? (u.v / a - 1) * 100 : null }; };
+    const vh = (s) => { const m = new Map(s.map((r) => [r.p, r.v])); return s.filter((r) => m.get(ta.prevYear(r.p))).map((r) => ({ p: r.p, v: (r.v / m.get(ta.prevYear(r.p)) - 1) * 100 })); };
+    const perNome = (p) => (!p ? '—' : /T/.test(p) ? `${p.slice(6)}.º trimestre de ${p.slice(0, 4)}` : p.length === 4 ? p : ta.mesNome(p));
+    const desde = (n) => { const d = new Date(); return `${d.getFullYear() - n}-${String(d.getMonth() + 1).padStart(2, '0')}`; };
+    const jan = (p) => `De janeiro a ${ta.mesNome(p)}`;
+    const face = (p) => (/T/.test(p) ? `face ao ${perNome(ta.prevYear(p))}` : p.length === 4 ? `face a ${+p - 1}` : `face a ${ta.mesesC[+p.slice(5, 7) - 1]} ${+p.slice(0, 4) - 1}`);
+    const faceAc = (p) => `face ao mesmo período de ${+p.slice(0, 4) - 1}`;
+    const eur = (v) => ta.short(v) + ' €';
+    // estado das vistas: devolve true quando tudo está pronto; senão escreve '—' ou o erro
+    const pronto = (el, ids) => {
+      const st = ids.map((i) => dash.data(i).status);
+      if (st.includes('error')) { ta.err(el, 'Dados indisponíveis.'); return false; }
+      if (st.includes('loading')) { el.textContent = '—'; return false; }
+      return true;
+    };
+    const aviso = (key, id) => taDef(key, (el) => { const st = dash.data(id).status; el.hidden = st !== 'error'; el.textContent = st === 'error' ? 'Os dados deste separador ainda não estão disponíveis na base de dados. Os restantes separadores não são afetados.' : ''; });
+    // cartão: fn() -> { valor, v, u, linha, d, inv }
+    const cartao = (key, id, fn) => {
+      const safe = () => { try { return fn(); } catch (e) { console.error(key, e); return null; } };
+      taDef(key, (el) => { ta.unskel(el, dash.data(id).status); const r = safe(); el.textContent = r ? r.valor : '—'; });
+      taDef(key + '-l', (el) => { const r = safe(); if (!r) return ta.dash(el); if (r.v == null) { el.textContent = r.linha || ''; return; } const s = document.createElement('span'); s.className = r.neutro ? '' : r.inv ? ta.cls(-r.v) : ta.cls(r.v); s.textContent = ta.signed(r.v, r.u || '%'); el.replaceChildren(s, ` ${r.linha || ''}`); });
+      taDef(key + '-d', (el) => { const r = safe(); el.textContent = r && r.d ? r.d : ''; });
+    };
+    const td = (c) => { const t = document.createElement('td'); if (c && typeof c === 'object') { t.textContent = c.t; if (c.c) t.className = c.c; } else t.textContent = c == null ? '—' : c; return t; };
+    const tabela = (tb, linhas) => tb.replaceChildren(...linhas.map((l) => { const tr = document.createElement('tr'); l.forEach((c) => tr.appendChild(td(c))); return tr; }));
+    const sv = (v, u) => ({ t: ta.signed(v, u || '%'), c: ta.cls(v) });
+    // Linhas no tempo: períodos AAAA-MM ou AAAA no eixo x
+    function linhas(el, series, fmt, aria) {
+      el.replaceChildren();
+      const all = series.flatMap((s) => s.pontos); if (!all.length) { el.textContent = 'Sem dados.'; return; }
+      const W = el.clientWidth || 600, H = 260;
+      const pers = Array.from(new Set(all.map((p) => p.p))).sort();
+      const ext = d3.extent(all, (p) => p.v);
+      const zero = ext[0] <= 0 || ext[0] < ext[1] * 0.4;
+      const y = d3.scaleLinear().domain(zero ? [Math.min(0, ext[0]), Math.max(0, ext[1])] : [ext[0] * 0.95, ext[1] * 1.03]).nice().range([H - 26, 12]);
+      const tmp = d3.select(el).append('svg').attr('width', 10).attr('height', 10);
+      const tw = d3.max(y.ticks(5), (v) => tmp.append('text').text(fmt(v)).style('font-size', 'var(--cds-font-size-caption)').node().getComputedTextLength()) || 40;
+      tmp.remove();
+      const m = { t: 12, r: 16, b: 26, l: Math.max(tw + 12, 40) };
+      const x = d3.scalePoint().domain(pers).range([m.l, W - m.r]).padding(pers.length < 15 ? 0.3 : 0);
+      const tick = (p) => (p.length === 4 ? p : ta.mesCurto(p));
+      const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', aria);
+      svg.append('g').attr('class', 'ta-gridline').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat('')).select('.domain').remove();
+      svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(fmt)).select('.domain').remove();
+      const passo = Math.max(1, Math.ceil(pers.length / Math.max(2, Math.floor((W - m.l) / 62))));
+      svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(pers.filter((_, i) => i % passo === 0)).tickFormat(tick)).select('.domain').remove();
+      if (y.domain()[0] < 0) svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-axis)');
+      const ln = d3.line().x((p) => x(p.p)).y((p) => y(p.v));
+      series.forEach((s, i) => {
+        svg.append('path').datum(s.pontos).attr('fill', 'none').attr('stroke-width', i === 0 ? 2.5 : 2).style('stroke', s.cor).attr('d', ln);
+        if (pers.length < 15) svg.append('g').selectAll('circle').data(s.pontos).join('circle').attr('cx', (p) => x(p.p)).attr('cy', (p) => y(p.v)).attr('r', 3).style('fill', s.cor);
+      });
+      const tip = ta.tip(el);
+      const rule = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').attr('visibility', 'hidden');
+      svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+        .on('pointermove', (ev) => {
+          const [px] = d3.pointer(ev); const p = pers.reduce((a, b) => (Math.abs(x(b) - px) < Math.abs(x(a) - px) ? b : a));
+          rule.attr('x1', x(p)).attr('x2', x(p)).attr('visibility', 'visible');
+          const h = document.createElement('div'); h.textContent = perNome(p);
+          tip.replaceChildren(h, ...series.map((s) => { const q = s.pontos.find((z) => z.p === p); const dv = document.createElement('div'); dv.textContent = `${s.nome}: ${q ? fmt(q.v) : '—'}`; return dv; }));
+          tip.hidden = false; tip.style.left = `${Math.max(0, Math.min(x(p) + 10, W - tip.offsetWidth - 4))}px`; tip.style.top = '8px';
+        })
+        .on('pointerleave', () => { tip.hidden = true; rule.attr('visibility', 'hidden'); });
+    }
+    // Barras horizontais em HTML (o rótulo fica por cima da barra: lê-se bem no telemóvel)
+    function barras(el, itens, fmt) {
+      if (!itens.length) { el.textContent = 'Sem dados.'; return; }
+      const max = d3.max(itens, (i) => i.v) || 1;
+      const box = document.createElement('div'); box.className = 'tx-bars';
+      itens.forEach((i) => {
+        const row = document.createElement('div');
+        const l = document.createElement('div'); l.className = 'tx-bar-l';
+        const a = document.createElement('span'); a.textContent = i.nome; a.title = i.nome;
+        const b = document.createElement('span'); b.textContent = fmt(i);
+        l.append(a, b);
+        const t = document.createElement('div'); t.className = 'tx-bar-t'; const f = document.createElement('div'); f.style.width = `${Math.max(0.5, (i.v / max) * 100)}%`; t.appendChild(f);
+        row.append(l, t); box.appendChild(row);
+      });
+      el.replaceChildren(box);
+      el.style.minHeight = 'auto';
+    }
+    const ILHAS = ['Santa Maria', 'São Miguel', 'Terceira', 'Graciosa', 'São Jorge', 'Pico', 'Faial', 'Flores', 'Corvo'];
+    const popUlt = (serie) => { const s = ser('populacao', 'POP-Residentes', 'Total', serie); return ult(s); };
+    return { ser, ult, em, acum, acumVar, yoy, vh, perNome, desde, jan, face, faceAc, eur, pronto, aviso, cartao, tabela, sv, linhas, barras, ILHAS, popUlt };
+  })();
+</script>
+
+<!-- HABITAÇÃO -->
+<script>
+  (function () {
+    const H = 'habitacao';
+    const S = (fonte, folha, serie) => tx.ser(H, fonte, folha, serie);
+    const AV = (serie) => S('HAB-Avaliacao', 'Mediana (€/m²)', serie);
+    const LIC = (folha, serie) => S('HAB-Licencas', folha, serie);
+    const FOGOS = 'Fogos licenciados em construções novas', EDIF = 'Edifícios licenciados';
+    tx.aviso('hb-aviso', H);
+    tx.cartao('hb-aval', H, () => {
+      const r = tx.yoy(AV('Açores')); if (!r) return null;
+      const ap = tx.em(AV('Apartamentos'), r.p), mo = tx.em(AV('Moradias'), r.p);
+      return { valor: `${ta.int(r.v)} €/m²`, v: r.var, linha: tx.face(r.p), d: `${ta.mesNome(r.p)}${ap ? ` · apartamentos ${ta.int(ap)} €` : ''}${mo ? ` · moradias ${ta.int(mo)} €` : ''}` };
+    });
+    tx.cartao('hb-trans', H, () => {
+      const r = tx.yoy(S('HAB-Transacoes', 'Número', 'Açores')); if (!r) return null;
+      const val = tx.em(S('HAB-Transacoes', 'Valor (€)', 'Açores'), r.p);
+      return { valor: ta.int(r.v), v: r.var, linha: tx.face(r.p), d: `${tx.perNome(r.p)}${val ? ` · ${tx.eur(val)} no total` : ''}` };
+    });
+    tx.cartao('hb-prest', H, () => {
+      const r = tx.yoy(S('HAB-Credito', 'Prestação Total (€)', 'Açores')); if (!r) return null;
+      const tj = tx.em(S('HAB-Credito', 'Taxa de juro implícita (%)', 'Açores'), r.p), pt = tx.em(S('HAB-Credito', 'Prestação Total (€)', 'Portugal'), r.p);
+      return { valor: `${ta.int(r.v)} €`, v: r.var, inv: true, linha: tx.face(r.p), d: `${ta.mesNome(r.p)}${tj != null ? ` · juro ${ta.dec2(tj)}%` : ''}${pt ? ` · país ${ta.int(pt)} €` : ''}` };
+    });
+    tx.cartao('hb-fogos', H, () => {
+      const r = tx.acumVar(LIC(FOGOS, 'Açores')); if (!r) return null;
+      const e = tx.acumVar(LIC(EDIF, 'Açores'), r.p);
+      return { valor: ta.int(r.a), v: r.v, linha: tx.faceAc(r.p), d: `${tx.jan(r.p)}${e ? ` · ${ta.int(e.a)} edifícios licenciados` : ''}` };
+    });
+    const avS = () => [['Açores (todas)', 'Açores', dash.colors[0]], ['Apartamentos', 'Apartamentos', dash.colors[1]], ['Moradias', 'Moradias', dash.colors[3]]].map(([nome, s, cor]) => ({ nome, cor, pontos: AV(s).filter((r) => r.p >= tx.desde(6)) }));
+    taDef('hb-aval-g', (el) => { if (!tx.pronto(el, [H])) return; tx.linhas(el, avS(), (v) => ta.int(v) + ' €', 'Valor mediano da avaliação bancária da habitação nos Açores'); });
+    taDef('hb-aval-legend', (ul) => { if (dash.data(H).status !== 'ok') return ul.replaceChildren(); ta.legend(ul, avS().map((s) => [s.nome, s.cor])); });
+
+    const concelhos = () => { const d = dash.data(H); if (d.status !== 'ok') return []; return Array.from(new Set(d.data.filter((r) => r.fonte === 'HAB-Avaliacao' && !['Açores', 'Apartamentos', 'Moradias'].includes(r.serie)).map((r) => r.serie))); };
+    taDef('hb-conc-sub', (el) => { const u = tx.ult(AV('Açores')); el.textContent = u ? `Valor mediano em ${ta.mesNome(u.p)} e variação face ao mesmo mês de há 1 e 3 anos.` : '—'; });
+    taDef('hb-conc-tab', (tb) => {
+      if (!tx.pronto(tb, [H])) return;
+      const ref = (tx.ult(AV('Açores')) || {}).p;
+      const rows = concelhos().map((c) => {
+        const s = AV(c), u = tx.ult(s); if (!u) return null;
+        const a1 = tx.em(s, ta.prevYear(u.p)), a3 = tx.em(s, `${+u.p.slice(0, 4) - 3}${u.p.slice(4)}`);
+        return { c, u, v1: a1 ? (u.v / a1 - 1) * 100 : null, v3: a3 ? (u.v / a3 - 1) * 100 : null };
+      }).filter(Boolean).sort((a, b) => b.u.v - a.u.v);
+      const lim = `${+ref.slice(0, 4) - 1}${ref.slice(4)}`;
+      const fora = rows.filter((r) => r.u.p <= lim).map((r) => r.c).sort((a, b) => a.localeCompare(b, 'pt'));
+      const nota = document.querySelector('[data-hb-conc-nota]');
+      if (nota) nota.textContent = 'O INE só publica o valor de um concelho quando há avaliações suficientes no mês; usa-se o último mês com valor (entre parênteses quando não é o mais recente).' + (fora.length ? ` Sem valor publicado no último ano: ${fora.join(', ')}.` : '');
+      tx.tabela(tb, rows.filter((r) => r.u.p > lim).map((r) => [r.c + (r.u.p !== ref ? ` (${ta.mesCurto(r.u.p)})` : ''), ta.int(r.u.v) + ' €', tx.sv(r.v1), tx.sv(r.v3)]));
+    });
+    taDef('hb-lic-sub', (el) => { const u = tx.ult(LIC(FOGOS, 'Açores')); el.textContent = u ? `${tx.jan(u.p)}, face ao mesmo período do ano anterior.` : '—'; });
+    taDef('hb-lic-tab', (tb) => {
+      if (!tx.pronto(tb, [H])) return;
+      const u = tx.ult(LIC(FOGOS, 'Açores')); if (!u) return tb.replaceChildren();
+      tx.tabela(tb, ['Açores', ...tx.ILHAS].map((i) => {
+        const f = tx.acumVar(LIC(FOGOS, i), u.p), e = tx.acumVar(LIC(EDIF, i), u.p), pop = tx.popUlt(i);
+        return [i === 'Açores' ? { t: 'Açores', c: '' } : i, f ? ta.int(f.a) : '—', f ? tx.sv(f.v) : '—', f && pop ? ta.dec1((f.a / pop.v) * 1000) : '—', e ? ta.int(e.a) : '—', e ? tx.sv(e.v) : '—'];
+      }));
+    });
+    taDef('hb-trans-tab', (tb) => {
+      if (!tx.pronto(tb, [H])) return;
+      const n = S('HAB-Transacoes', 'Número', 'Açores'), v = S('HAB-Transacoes', 'Valor (€)', 'Açores');
+      tx.tabela(tb, n.slice(-8).reverse().map((r) => {
+        const n0 = tx.em(n, ta.prevYear(r.p)), val = tx.em(v, r.p), v0 = tx.em(v, ta.prevYear(r.p));
+        return [tx.perNome(r.p), ta.int(r.v), tx.sv(n0 ? (r.v / n0 - 1) * 100 : null), val ? tx.eur(val) : '—', tx.sv(val && v0 ? (val / v0 - 1) * 100 : null), val ? ta.int(val / r.v) + ' €' : '—'];
+      }));
+    });
+    const selC = document.getElementById('hb-cred-ind');
+    taDef('hb-cred-inds', (sel) => {
+      const d = dash.data(H); if (d.status !== 'ok') return;
+      const atual = sel.value;
+      const inds = Array.from(new Set(d.data.filter((r) => r.fonte === 'HAB-Credito').map((r) => r.folha)));
+      sel.replaceChildren(...inds.map((c) => { const o = document.createElement('option'); o.textContent = c; return o; }));
+      sel.value = inds.includes(atual) ? atual : inds.find((c) => /Prestação/.test(c)) || inds[0] || '';
+    });
+    selC.addEventListener('change', () => ta.redraw(['hb-cred-g', 'hb-cred-legend']));
+    const credS = () => [['Açores', dash.colors[0]], ['Madeira', dash.colors[1]], ['Portugal', 'var(--cds-chart-muted)']].map(([s, cor]) => ({ nome: s, cor, pontos: S('HAB-Credito', selC.value, s).filter((r) => r.p >= tx.desde(6)) }));
+    taDef('hb-cred-g', (el) => { if (!tx.pronto(el, [H])) return; const taxa = /Taxa/.test(selC.value); tx.linhas(el, credS(), taxa ? (v) => ta.dec1(v) + '%' : (v) => ta.int(v) + ' €', 'Crédito à habitação: Açores, Madeira e país'); });
+    taDef('hb-cred-legend', (ul) => { if (dash.data(H).status !== 'ok') return ul.replaceChildren(); ta.legend(ul, credS().map((s) => [s.nome, s.cor])); });
+  })();
+</script>
+
+<!-- ILHAS -->
+<script>
+  (function () {
+    const sel = document.getElementById('il-ilha');
+    const CONC = {
+      'Santa Maria': ['Vila do Porto'], 'São Miguel': ['Ponta Delgada', 'Ribeira Grande', 'Lagoa', 'Vila Franca do Campo', 'Povoação', 'Nordeste'],
+      Terceira: ['Angra do Heroísmo', 'Praia da Vitória'], Graciosa: ['Santa Cruz da Graciosa'], 'São Jorge': ['Velas', 'Calheta'],
+      Pico: ['Madalena', 'São Roque do Pico', 'Lajes do Pico'], Faial: ['Horta'], Flores: ['Santa Cruz das Flores', 'Lajes das Flores'], Corvo: ['Corvo'],
+    };
+    const AVAL_ALIAS = { 'Praia da Vitória': 'Vila da Praia da Vitória' };
+    const POP = (folha, serie) => tx.ser('populacao', 'POP-Residentes', folha, serie);
+    const IND = (folha, serie) => tx.ser('populacao', 'POP-Indicadores', folha, serie);
+    const dorm = (ilha) => { const d = dash.data('ilhas'); return d.status === 'ok' ? d.data.find((r) => r.ilha === ilha) : null; };
+    const desemb = (ilha) => { const d = dash.data('voos'); if (d.status !== 'ok') return []; return d.data.filter((r) => r.sentido === 'Desembarcados' && r.natureza === 'Total' && r.ilha === ilha).map((r) => ({ p: r.periodo, v: r.passageiros })).sort((a, b) => (a.p < b.p ? -1 : 1)); };
+    const tpa = (ilha) => tx.ser('economia', 'CTX-TPA-Ilha', 'Outro país', ilha);
+    const fogos = (ilha) => tx.ser('habitacao', 'HAB-Licencas', 'Fogos licenciados em construções novas', ilha);
+    const acAte = (s, ref) => (ref ? tx.acumVar(s, ref.p) : null);
+    // avaliação de um concelho, só se houver valor publicado nos últimos 12 meses
+    const avalC = (c) => {
+      const ref = tx.ult(tx.ser('habitacao', 'HAB-Avaliacao', 'Mediana (€/m²)', 'Açores')); if (!ref) return null;
+      const u = tx.ult(tx.ser('habitacao', 'HAB-Avaliacao', 'Mediana (€/m²)', AVAL_ALIAS[c] || c));
+      return u && u.p > ta.prevYear(ref.p) ? u : null;
+    };
+
+    function card(label, valor, v, linha, d, u) {
+      const c = document.createElement('div'); c.className = 'ta-card';
+      const p1 = document.createElement('p'); p1.className = 'ta-kpi-label'; p1.textContent = label;
+      const p2 = document.createElement('p'); p2.className = 'ta-kpi-value'; p2.textContent = valor;
+      const p3 = document.createElement('p'); p3.className = 'ta-kpi-line';
+      if (v != null && isFinite(v)) { const s = document.createElement('span'); s.className = ta.cls(v); s.textContent = ta.signed(v, u || '%'); p3.append(s, ` ${linha}`); } else p3.textContent = linha;
+      c.append(p1, p2, p3);
+      if (d) { const p4 = document.createElement('p'); p4.className = 'ta-kpi-line'; p4.textContent = d; c.appendChild(p4); }
+      return c;
+    }
+    taDef('il-cards', (el) => {
+      const i = sel.value, out = [];
+      const pop = POP('Total', i), pu = tx.ult(pop);
+      if (pu) { const pa = tx.em(pop, String(+pu.p - 1)); out.push(card('População residente', ta.int(pu.v), pa ? (pu.v / pa - 1) * 100 : null, `face a ${+pu.p - 1}`, `estimativa a 31 de dezembro de ${pu.p}`)); }
+      const env = tx.ult(IND('Índice de envelhecimento', i)), envA = tx.ult(IND('Índice de envelhecimento', 'Açores'));
+      if (env) out.push(card('Índice de envelhecimento', ta.dec1(env.v), null, `idosos por cada 100 jovens em ${env.p}`, envA ? `Açores: ${ta.dec1(envA.v)}` : ''));
+      const sn = tx.ult(IND('Saldo natural', i));
+      if (sn) out.push(card('Saldo natural', (sn.v > 0 ? '+' : sn.v < 0 ? '−' : '') + ta.int(Math.abs(sn.v)), null, `nascimentos menos óbitos em ${sn.p}`));
+      const dr = dorm(i);
+      if (dr) out.push(card('Dormidas no ano', ta.int(dr.acumulado), dr.variacao_acumulado, tx.faceAc(dr.periodo), `${tx.jan(dr.periodo)} · ${ta.dec1(dr.quota_acumulado)}% dos Açores${pu ? ` · ${ta.dec1(dr.acumulado / pu.v)} por habitante` : ''}`));
+      const de = tx.acumVar(desemb(i));
+      if (de) out.push(card('Passageiros desembarcados (ano)', ta.int(de.a), de.v, tx.faceAc(de.p), `${tx.jan(de.p)}, todos os voos`));
+      const tp = tx.acumVar(tpa(i));
+      if (tp) out.push(card('Compras com cartões estrangeiros (ano)', tx.eur(tp.a), tp.v, tx.faceAc(tp.p), tx.jan(tp.p)));
+      const fo = tx.acumVar(fogos(i));
+      if (fo) out.push(card('Fogos novos licenciados (ano)', ta.int(fo.a), fo.v, tx.faceAc(fo.p), `${tx.jan(fo.p)}${pu ? ` · ${ta.dec1((fo.a / pu.v) * 1000)} por mil habitantes` : ''}`));
+      const av = CONC[i].map(avalC).filter(Boolean);
+      if (av.length) { const m = av.reduce((a, b) => (b.v > a.v ? b : a)); out.push(card('Avaliação bancária da habitação', `${ta.int(m.v)} €/m²`, null, av.length > 1 ? 'no concelho mais caro da ilha' : ta.mesNome(m.p), av.length > 1 ? ta.mesNome(m.p) : '')); }
+      const pe = tx.acumVar(tx.ser('producao', 'EXP-Peixe', 'Peixe fresco (kg)', i));
+      if (pe && pe.a) out.push(card('Peixe fresco exportado por avião', `${ta.int(pe.a / 1000)} t`, pe.v, tx.faceAc(pe.p), tx.jan(pe.p)));
+      const bo = tx.acumVar(tx.ser('producao', 'EXP-Bovinos', 'Cabeças', i));
+      if (bo && bo.a) out.push(card('Bovinos expedidos', ta.int(bo.a), bo.v, tx.faceAc(bo.p), tx.jan(bo.p)));
+      const ps = tx.acumVar(tx.ser('producao', 'EXP-Pesca', 'Valor (€)', i));
+      if (ps && ps.a) out.push(card('Pesca descarregada em lota', tx.eur(ps.a), ps.v, tx.faceAc(ps.p), tx.jan(ps.p)));
+      const ce = tx.acumVar(tx.ser('visitacao', 'VIS-Centros', 'Por ilha', i));
+      if (ce && ce.a) out.push(card('Visitantes dos centros ambientais', ta.int(ce.a), ce.v, tx.faceAc(ce.p), tx.jan(ce.p)));
+      const te = tx.ult(tx.ser('visitacao', 'CLI-Meteo', 'Temperatura média (ºC)', i));
+      if (te) { const pr = tx.em(tx.ser('visitacao', 'CLI-Meteo', 'Precipitação (mm)', i), te.p); out.push(card('Temperatura média', `${ta.dec1(te.v)} ºC`, null, ta.mesNome(te.p), pr != null ? `${ta.int(pr)} mm de chuva` : '')); }
+      if (!out.length) { el.replaceChildren(); return; }
+      el.replaceChildren(...out);
+    });
+    sel.addEventListener('change', () => ta.redraw(['il-cards', 'il-conc', 'il-conc-h']));
+    taDef('il-tab-sub', (el) => { const u = tx.popUlt('Açores'); el.textContent = `População a 31 de dezembro de ${u ? u.p : '—'}. Restantes valores: acumulado do ano até ao último mês publicado.`; });
+    taDef('il-tab', (tb) => {
+      if (!tx.pronto(tb, ['populacao'])) return;
+      const refD = tx.ult(desemb('Açores')), refT = tx.ult(tpa('São Miguel')), refF = tx.ult(fogos('Açores'));
+      tx.tabela(tb, tx.ILHAS.map((i) => {
+        const pop = POP('Total', i), pu = tx.ult(pop), pa = pu ? tx.em(pop, String(+pu.p - 1)) : null;
+        const env = tx.ult(IND('Índice de envelhecimento', i)), dr = dorm(i), de = acAte(desemb(i), refD), tp = acAte(tpa(i), refT), fo = acAte(fogos(i), refF);
+        return [i, pu ? ta.int(pu.v) : '—', tx.sv(pu && pa ? (pu.v / pa - 1) * 100 : null), env ? ta.dec1(env.v) : '—', dr ? ta.int(dr.acumulado) : '—', dr && pu ? ta.dec1(dr.acumulado / pu.v) : '—', de ? ta.int(de.a) : '—', tp && pu ? ta.int(tp.a / pu.v) + ' €' : '—', fo && pu ? ta.dec1((fo.a / pu.v) * 1000) : '—'];
+      }));
+    });
+    taDef('il-conc-h', (th) => { const s = tx.ser('populacao', 'POP-Concelhos', 'Total', 'Ponta Delgada'); th.textContent = s.length ? `Var. desde ${s[0].p}` : 'Variação'; });
+    taDef('il-conc', (tb) => {
+      if (!tx.pronto(tb, ['populacao'])) return;
+      tx.tabela(tb, CONC[sel.value].map((c) => {
+        const s = tx.ser('populacao', 'POP-Concelhos', 'Total', c), u = tx.ult(s), a = s[0];
+        const av = avalC(c);
+        return [c, u ? ta.int(u.v) : '—', tx.sv(u && a && a !== u ? (u.v / a.v - 1) * 100 : null), av ? `${ta.int(av.v)} € (${ta.mesCurto(av.p)})` : 'sem dados recentes'];
+      }));
+    });
+  })();
+</script>
+
+<!-- PRODUÇÃO -->
+<script>
+  (function () {
+    const P = 'producao';
+    const S = (fonte, folha, serie) => tx.ser(P, fonte, folha, serie);
+    const COM = (fluxo, serie) => S('EXP-Comercio', fluxo, serie);
+    let fluxo = 'Exportações';
+    tx.aviso('pr-aviso', P);
+    tx.cartao('pr-exp', P, () => {
+      const r = tx.acumVar(COM('Exportações', 'Total')); if (!r) return null;
+      const im = tx.acumVar(COM('Importações', 'Total'), r.p);
+      return { valor: tx.eur(r.a), v: r.v, linha: tx.faceAc(r.p), d: `${tx.jan(r.p)}${im && im.a ? ` · importações ${tx.eur(im.a)} · cobertura ${ta.int((r.a / im.a) * 100)}%` : ''}` };
+    });
+    tx.cartao('pr-bov', P, () => {
+      const r = tx.acumVar(S('EXP-Bovinos', 'Cabeças', 'Açores')); if (!r) return null;
+      const kg = tx.acumVar(S('EXP-Bovinos', 'Peso (kg)', 'Açores'), r.p);
+      return { valor: ta.int(r.a), v: r.v, linha: tx.faceAc(r.p), d: `${tx.jan(r.p)}${kg && kg.a ? ` · ${ta.int(kg.a / 1000)} t` : ''}` };
+    });
+    tx.cartao('pr-peixe', P, () => { const r = tx.acumVar(S('EXP-Peixe', 'Peixe fresco (kg)', 'Açores')); if (!r) return null; return { valor: `${ta.int(r.a / 1000)} t`, v: r.v, linha: tx.faceAc(r.p), d: tx.jan(r.p) }; });
+    tx.cartao('pr-pesca', P, () => {
+      const r = tx.acumVar(S('EXP-Pesca', 'Valor (€)', 'Açores')); if (!r) return null;
+      const kg = tx.acumVar(S('EXP-Pesca', 'Quantidade (kg)', 'Açores'), r.p);
+      return { valor: tx.eur(r.a), v: r.v, linha: tx.faceAc(r.p), d: `${tx.jan(r.p)}${kg && kg.a ? ` · ${ta.int(kg.a / 1000)} t · ${ta.dec2(r.a / kg.a)} €/kg` : ''}` };
+    });
+    document.querySelectorAll('[data-pr-fluxo]').forEach((b) => b.addEventListener('click', () => {
+      fluxo = b.dataset.prFluxo; document.querySelectorAll('[data-pr-fluxo]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      ta.redraw(['pr-com-g', 'pr-com-legend']);
+    }));
+    taDef('pr-com-g', (el) => { if (!tx.pronto(el, [P])) return; taYears(el, taByYear(COM(fluxo, 'Total'), 3), tx.eur, `${fluxo} de bens dos Açores por mês, últimos 3 anos`); });
+    taDef('pr-com-legend', (ul) => { if (dash.data(P).status !== 'ok') return ul.replaceChildren(); ta.legend(ul, taByYear(COM(fluxo, 'Total'), 3).map((x) => [x.nome, x.cor])); });
+    taDef('pr-prod-sub', (el) => { const u = tx.ult(COM('Exportações', 'Total')); el.textContent = u ? `${tx.jan(u.p)}, por tipo de produto (classificação CPA), com a variação face ao mesmo período do ano anterior.` : '—'; });
+    taDef('pr-prod-g', (el) => {
+      if (!tx.pronto(el, [P])) return;
+      const u = tx.ult(COM('Exportações', 'Total')); if (!u) return el.replaceChildren();
+      const series = Array.from(new Set(dash.data(P).data.filter((r) => r.fonte === 'EXP-Comercio' && r.folha === 'Exportações' && r.serie !== 'Total').map((r) => r.serie)));
+      // secções de uma letra, exceto D (indústria), que se mostra pelas subsecções DA..DN
+      const usar = series.filter((s) => { const c = s.split(' – ')[0]; return (c.length === 1 && c !== 'D') || (c.length === 2 && c[0] === 'D'); });
+      const tot = tx.acumVar(COM('Exportações', 'Total'), u.p).a;
+      let itens = usar.map((s) => { const r = tx.acumVar(COM('Exportações', s), u.p); return { nome: s.split(' – ').slice(1).join(' – ') || s, v: r.a, var: r.v }; }).filter((i) => i.v > 0).sort((a, b) => b.v - a.v);
+      if (itens.length > 8) { const resto = itens.slice(8); itens = itens.slice(0, 8).concat([{ nome: 'Outros produtos', v: d3.sum(resto, (i) => i.v), var: null }]); }
+      tx.barras(el, itens, (i) => `${tx.eur(i.v)} · ${ta.dec1((i.v / tot) * 100)}%${i.var != null ? ` · ${ta.signed(i.var, '%')}` : ''}`);
+    });
+    taDef('pr-ilha-sub', (el) => { const u = tx.ult(S('EXP-Bovinos', 'Cabeças', 'Açores')); el.textContent = u ? `${tx.jan(u.p)} (pesca: até ao último mês publicado), face ao mesmo período do ano anterior.` : '—'; });
+    taDef('pr-ilha-tab', (tb) => {
+      if (!tx.pronto(tb, [P])) return;
+      const rB = tx.ult(S('EXP-Bovinos', 'Cabeças', 'Açores')), rP = tx.ult(S('EXP-Peixe', 'Peixe fresco (kg)', 'Açores')), rL = tx.ult(S('EXP-Pesca', 'Valor (€)', 'Açores'));
+      const f = (s, r) => (r ? tx.acumVar(s, r.p) : null);
+      tx.tabela(tb, ['Açores', ...tx.ILHAS].map((i) => {
+        const b = f(S('EXP-Bovinos', 'Cabeças', i), rB), p = f(S('EXP-Peixe', 'Peixe fresco (kg)', i), rP), l = f(S('EXP-Pesca', 'Valor (€)', i), rL);
+        return [i, b ? ta.int(b.a) : '—', b ? tx.sv(b.v) : '—', p ? ta.int(p.a / 1000) : '—', p ? tx.sv(p.v) : '—', l ? tx.eur(l.a) : '—', l ? tx.sv(l.v) : '—'];
+      }));
+    });
+    taDef('pr-pesca-sub', (el) => { el.textContent = 'Valor da primeira venda em lota nos Açores, por mês. A pesca do atum explica os picos do verão.'; });
+    taDef('pr-pesca-g', (el) => { if (!tx.pronto(el, [P])) return; taYears(el, taByYear(S('EXP-Pesca', 'Valor (€)', 'Açores'), 3), tx.eur, 'Valor da pesca descarregada nos Açores por mês'); });
+    taDef('pr-pesca-legend', (ul) => { if (dash.data(P).status !== 'ok') return ul.replaceChildren(); ta.legend(ul, taByYear(S('EXP-Pesca', 'Valor (€)', 'Açores'), 3).map((x) => [x.nome, x.cor])); });
+  })();
+</script>
+
+<!-- SOCIEDADE + CONTA SATÉLITE (no separador Economia) -->
+<script>
+  (function () {
+    const So = 'sociedade';
+    const S = (fonte, folha, serie) => tx.ser(So, fonte, folha, serie || 'Açores');
+    const IPC = () => tx.ser('economia', 'CTX-IPC', 'Índice', 'Total');
+    tx.aviso('so-aviso', So);
+    tx.cartao('so-rem', So, () => {
+      const r = tx.yoy(S('CUS-RMM', 'Remuneração bruta total média (€)')); if (!r) return null;
+      const t = tx.em(S('CUS-RMM', 'Trabalhadores (milhares)'), r.p);
+      return { valor: `${ta.int(r.v)} €`, v: r.var, linha: tx.face(r.p), d: `trimestre terminado em ${ta.mesNome(r.p)}${t ? ` · ${ta.dec1(t)} mil trabalhadores por conta de outrem` : ''}` };
+    });
+    const real = () => {
+      const w = tx.vh(S('CUS-RMM', 'Remuneração base média (€)')), pi = tx.vh(IPC());
+      const comuns = w.filter((r) => pi.some((q) => q.p === r.p)); const u = tx.ult(comuns); if (!u) return null;
+      const p = tx.em(pi, u.p); return { p: u.p, w: u.v, pi: p, real: ((1 + u.v / 100) / (1 + p / 100) - 1) * 100 };
+    };
+    tx.cartao('so-real', So, () => { const r = real(); if (!r) return null; return { valor: ta.signed(r.real, '%'), v: null, linha: `${ta.mesNome(r.p)}: remuneração base ${ta.signed(r.w, '%')}, inflação ${ta.signed(r.pi, '%')}` }; });
+    tx.cartao('so-ivcr', So, () => { const u = tx.ult(S('CUS-IVCR', 'Variação homóloga (%)')); if (!u) return null; return { valor: ta.signed(u.v, '%'), v: null, linha: `variação homóloga em ${ta.mesNome(u.p)}, a preços constantes` }; });
+    tx.cartao('so-ict', So, () => { const r = tx.yoy(S('CUS-ICT', 'Total')); if (!r || r.var == null) return null; return { valor: ta.signed(r.var, '%'), v: null, linha: `${tx.perNome(r.p)}, ${tx.face(r.p)}` }; });
+    const pcS = () => [
+      { nome: 'Remuneração base média', cor: dash.colors[0], pontos: tx.vh(S('CUS-RMM', 'Remuneração base média (€)')).filter((r) => r.p >= tx.desde(4)) },
+      { nome: 'Inflação (IPC)', cor: dash.colors[1], pontos: tx.vh(IPC()).filter((r) => r.p >= tx.desde(4)) },
+    ];
+    taDef('so-pc-g', (el) => { if (!tx.pronto(el, [So, 'economia'])) return; tx.linhas(el, pcS(), (v) => ta.signed(v, '%'), 'Variação homóloga da remuneração base média e dos preços'); });
+    taDef('so-pc-legend', (ul) => { if (dash.data(So).status !== 'ok') return ul.replaceChildren(); ta.legend(ul, pcS().map((s) => [s.nome, s.cor])); });
+    taDef('so-ivcr-g', (el) => { if (!tx.pronto(el, [So])) return; tx.linhas(el, [{ nome: 'Vendas a retalho', cor: dash.colors[0], pontos: S('CUS-IVCR', 'Variação homóloga (%)').filter((r) => r.p >= tx.desde(4)) }], (v) => ta.signed(v, '%'), 'Variação homóloga das vendas do comércio a retalho'); });
+    const combS = () => [['Gasóleo', 'Gasóleo', dash.colors[0]], ['Gasolina 95', 'Gasolina sem Chumbo (I.O.95)', dash.colors[1]]].map(([nome, f, cor]) => ({ nome, cor, pontos: S('CUS-Combustiveis', f).filter((r) => r.p >= tx.desde(3)) }));
+    taDef('so-comb-g', (el) => { if (!tx.pronto(el, [So])) return; tx.linhas(el, combS(), (v) => ta.int(v / 1000), 'Gasolina e gasóleo introduzidos no consumo, milhares de litros'); });
+    taDef('so-comb-legend', (ul) => { if (dash.data(So).status !== 'ok') return ul.replaceChildren(); ta.legend(ul, combS().map((s) => [s.nome, s.cor])); });
+
+    const C = (r) => S('PUB-Contas', r);
+    const me = (v) => `${ta.int(v)} M€`;
+    const pibDe = (ano) => { const s = C('PIB').filter((r) => r.p <= ano); return tx.ult(s); };
+    tx.cartao('so-saldo', So, () => { const u = tx.ult(C('Saldo total')); if (!u) return null; const pib = pibDe(u.p); return { valor: (u.v < 0 ? '−' : '+') + me(Math.abs(u.v)), v: null, linha: `${u.p}${pib ? ` · ${ta.dec1((Math.abs(u.v) / pib.v) * 100)}% do PIB${pib.p !== u.p ? ` de ${pib.p}` : ''}` : ''}` }; });
+    tx.cartao('so-divida', So, () => { const r = tx.yoy(C('Dívida bruta')); if (!r) return null; const pib = pibDe(r.p); return { valor: me(r.v), v: r.var, inv: true, linha: `${tx.face(r.p)}`, d: pib ? `${ta.int((r.v / pib.v) * 100)}% do PIB${pib.p !== r.p ? ` de ${pib.p}` : ''}` : '' }; });
+    cartaoAno('so-desp', 'Despesa total');
+    cartaoAno('so-inv', 'Investimento');
+    function cartaoAno(key, rub) { tx.cartao(key, So, () => { const r = tx.yoy(C(rub)); if (!r) return null; return { valor: me(r.v), v: r.var, neutro: true, linha: `em ${r.p}, ${tx.face(r.p)}` }; }); }
+    const contasS = () => [['Receita total', dash.colors[0]], ['Despesa total', dash.colors[1]], ['Dívida bruta', 'var(--cds-chart-muted)']].map(([r, cor]) => ({ nome: r, cor, pontos: C(r) }));
+    taDef('so-contas-g', (el) => { if (!tx.pronto(el, [So])) return; tx.linhas(el, contasS(), (v) => ta.int(v), 'Receita, despesa e dívida da administração pública regional, milhões de euros'); });
+    taDef('so-contas-legend', (ul) => { if (dash.data(So).status !== 'ok') return ul.replaceChildren(); ta.legend(ul, contasS().map((s) => [s.nome, s.cor])); });
+    taDef('so-contas-tab', (tb) => {
+      if (!tx.pronto(tb, [So])) return;
+      const anos = C('Receita total').map((r) => r.p).reverse();
+      tx.tabela(tb, anos.map((a) => {
+        const g = (r) => tx.em(C(r), a), pib = g('PIB'), sal = g('Saldo total'), div = g('Dívida bruta');
+        return [a, me(g('Receita total')), me(g('Despesa total')), { t: sal == null ? '—' : me(sal), c: ta.cls(sal) }, pib && sal != null ? ta.dec1((sal / pib) * 100) + '%' : '—', g('Despesas com pessoal') != null ? me(g('Despesas com pessoal')) : '—', g('Investimento') != null ? me(g('Investimento')) : '—', div != null ? me(div) : '—', pib && div ? ta.int((div / pib) * 100) + '%' : '—'];
+      }));
+    });
+
+    // Conta Satélite do Turismo (milhares de euros)
+    const CS = (folha, serie) => tx.ser(So, 'CST-Turismo', folha, serie || 'Economia');
+    tx.cartao('cs-vab', So, () => { const r = tx.yoy(CS('VAB turístico')); if (!r) return null; const t = tx.em(CS('VAB'), r.p); return { valor: tx.eur(r.v * 1000), v: null, linha: `${t ? `${ta.dec1((r.v / t) * 100)}% do VAB da região` : ''} em ${r.p}${r.var != null ? ` (${ta.signed(r.var, '%')} ${tx.face(r.p)})` : ''}` }; });
+    tx.cartao('cs-cons', So, () => { const r = tx.yoy(CS('Consumo do turismo no território')); if (!r) return null; return { valor: tx.eur(r.v * 1000), v: r.var, linha: `em ${r.p}, ${tx.face(r.p)}` }; });
+    tx.cartao('cs-peso', So, () => { const r = tx.yoy(CS('Peso do turismo na oferta (%)')); if (!r) return null; return { valor: ta.dec1(r.v) + '%', v: r.a != null ? r.v - r.a : null, u: 'p.p.', linha: `em ${r.p}, ${tx.face(r.p)}` }; });
+    taDef('cs-g', (el) => {
+      if (!tx.pronto(el, [So])) return;
+      const u = tx.ult(CS('VAB turístico')); if (!u) return el.replaceChildren();
+      const d = dash.data(So).data.filter((r) => r.fonte === 'CST-Turismo' && r.folha === 'VAB turístico' && r.periodo === u.p && !['Economia', 'Total atividades características'].includes(r.serie)).map((r) => (r.serie === 'Atividades não características' ? { ...r, serie: 'Outras atividades (parte turística)' } : r));
+      const tot = u.v;
+      tx.barras(el, d.map((r) => ({ nome: r.serie, v: r.valor })).filter((i) => i.v > 0).sort((a, b) => b.v - a.v), (i) => `${tx.eur(i.v * 1000)} · ${ta.dec1((i.v / tot) * 100)}%`);
+    });
+  })();
+</script>
+
+<!-- NATUREZA -->
+<script>
+  (function () {
+    const N = 'visitacao';
+    const S = (fonte, folha, serie) => tx.ser(N, fonte, folha, serie);
+    const somar = (rows) => { const m = new Map(); rows.forEach((r) => m.set(r.p, (m.get(r.p) || 0) + r.v)); return Array.from(m, ([p, v]) => ({ p, v })).sort((a, b) => (a.p < b.p ? -1 : 1)); };
+    const subidas = () => { const d = dash.data(N); if (d.status !== 'ok') return []; return somar(d.data.filter((r) => r.fonte === 'VIS-Pico' && r.folha === 'Total' && /^Subidas (?!&)/.test(r.serie)).map((r) => ({ p: r.periodo, v: r.valor }))); };
+    const TOT = { Centros: () => S('VIS-Centros', 'Por ilha', 'Açores'), Pico: subidas, Grutas: () => S('VIS-Grutas', 'Total', 'Açores') };
+    tx.aviso('na-aviso', N);
+    tx.cartao('na-cen', N, () => { const r = tx.acumVar(TOT.Centros()); if (!r) return null; return { valor: ta.int(r.a), v: r.v, linha: tx.faceAc(r.p), d: tx.jan(r.p) }; });
+    tx.cartao('na-pico', N, () => {
+      const r = tx.acumVar(subidas()); if (!r) return null;
+      const pq = tx.acumVar(S('VIS-Pico', 'Total', 'Subidas Piquinho'), r.p);
+      return { valor: ta.int(r.a), v: r.v, linha: tx.faceAc(r.p), d: `${tx.jan(r.p)}${pq ? ` · ${ta.int(pq.a)} até ao Piquinho` : ''}` };
+    });
+    tx.cartao('na-gru', N, () => { const r = tx.acumVar(TOT.Grutas()); if (!r) return null; return { valor: ta.int(r.a), v: r.v, linha: tx.faceAc(r.p), d: tx.jan(r.p) }; });
+    const selL = document.getElementById('na-local');
+    selL.addEventListener('change', () => ta.redraw(['na-g', 'na-legend']));
+    taDef('na-g', (el) => { if (!tx.pronto(el, [N])) return; taYears(el, taByYear(TOT[selL.value](), 3), ta.int, 'Visitantes por mês'); });
+    taDef('na-legend', (ul) => { if (dash.data(N).status !== 'ok') return ul.replaceChildren(); ta.legend(ul, taByYear(TOT[selL.value](), 3).map((x) => [x.nome, x.cor])); });
+    taDef('na-ilha-sub', (el) => { const u = tx.ult(TOT.Centros()); el.textContent = u ? `${tx.jan(u.p)}, face ao mesmo período do ano anterior.` : '—'; });
+    taDef('na-ilha-tab', (tb) => {
+      if (!tx.pronto(tb, [N])) return;
+      const t = tx.acumVar(TOT.Centros()); if (!t) return tb.replaceChildren();
+      const rows = tx.ILHAS.map((i) => ({ i, r: tx.acumVar(S('VIS-Centros', 'Por ilha', i), t.p) })).filter((x) => x.r).sort((a, b) => b.r.a - a.r.a);
+      tx.tabela(tb, rows.map((x) => [x.i, ta.int(x.r.a), tx.sv(x.r.v), ta.dec1((x.r.a / t.a) * 100) + '%']));
+    });
+    taDef('na-nac-tab', (tb) => {
+      if (!tx.pronto(tb, [N])) return;
+      const fontes = ['VIS-Centros', 'VIS-Pico', 'VIS-Grutas'];
+      const nac = Array.from(new Set(dash.data(N).data.filter((r) => fontes.includes(r.fonte) && r.folha === 'Por nacionalidade' && r.serie !== 'Total').map((r) => r.serie)));
+      const quota = (f, n) => { const t = tx.acumVar(S(f, 'Por nacionalidade', 'Total')); if (!t || !t.a) return null; const r = tx.acumVar(S(f, 'Por nacionalidade', n), t.p); return r ? (r.a / t.a) * 100 : null; };
+      const rows = nac.map((n) => ({ n, q: fontes.map((f) => quota(f, n)) })).sort((a, b) => (/Outra|Não responde/.test(a.n) ? 1 : 0) - (/Outra|Não responde/.test(b.n) ? 1 : 0) || (b.q[0] || 0) - (a.q[0] || 0));
+      tx.tabela(tb, rows.map((r) => [r.n, ...r.q.map((q) => (q == null ? '—' : ta.dec1(q) + '%'))]));
+    });
+    const selM = document.getElementById('na-mes');
+    taDef('na-meses', (sel) => {
+      const d = dash.data(N); if (d.status !== 'ok') return;
+      const atual = sel.value;
+      const ps = Array.from(new Set(d.data.filter((r) => r.fonte === 'CLI-Meteo').map((r) => r.periodo))).sort().reverse();
+      sel.replaceChildren(...ps.map((p) => { const o = document.createElement('option'); o.value = p; o.textContent = ta.mesNome(p); return o; }));
+      sel.value = ps.includes(atual) ? atual : ps[0] || '';
+    });
+    selM.addEventListener('change', () => ta.redraw(['na-clima-tab']));
+    taDef('na-clima-sub', (el) => { el.textContent = 'Temperatura média do ar, precipitação total e número de dias com precipitação, por ilha (estações do IPMA).'; });
+    taDef('na-clima-tab', (tb) => {
+      if (!tx.pronto(tb, [N])) return;
+      const p = selM.value; if (!p) { tb.replaceChildren(); return; }
+      const g = (f, i) => tx.em(S('CLI-Meteo', f, i), p);
+      tx.tabela(tb, tx.ILHAS.map((i) => { const t = g('Temperatura média (ºC)', i), pr = g('Precipitação (mm)', i), dd = g('Dias com precipitação', i); return [i, t == null ? '—' : `${ta.dec1(t)} ºC`, pr == null ? '—' : `${ta.dec1(pr)} mm`, dd == null ? '—' : ta.int(dd)]; }));
     });
   })();
 </script>

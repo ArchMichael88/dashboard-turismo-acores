@@ -1,0 +1,42 @@
+# https://srea.azores.gov.pt/wp-content/uploads/2026/09/Rec_Desp2025Po_.xlsx (2026-09-22 18:33)
+=== folha 'Q. Receita-Despesa' (39, 11)
+                                   0         1         2         3         4         5         6         7         8                          9            10
+0   Receitas e Despesas da Adminis...       NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN                        NaN          NaN
+1                                 NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN                        NaN          NaN
+2                                 NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN  Unidade: milhões de euros          NaN
+3                        Operação SEC      2016      2017      2018      2019      2020      2021      2022      2023                       2024         2025
+4                                 NaN     Final     Final     Final     Final     Final     Final     Final     Final                      Final   Provisório
+5                     Receitas totais  1228.604  1242.309  1289.434   1334.38  1320.912  1362.899  1390.898  1513.491                   1656.262  1877.358494
+6                    Receita corrente  1063.778  1098.273  1156.197  1174.048  1116.945  1207.723   1246.49  1270.168                   1393.588     1595.219
+7        Impostos sobre o rendimen...   191.602   206.616   204.079   211.523   227.435    237.66   239.918    285.67                    278.089      324.806
+8        Impostos sobre a produção...   426.902   438.724   492.121   508.222   460.217   500.368   527.866   526.176                    602.523      631.287
+9               Contribuições sociais    97.799    102.13    96.214    96.839   102.823   102.962   107.169   111.028                    117.666      106.599
+10                             Vendas    61.606    60.136    60.421    64.655    48.446    44.127    48.197    51.206                    119.494      131.989
+11          Outras receitas correntes   285.869   290.667   303.362   292.809   278.024   322.606    323.34   296.088                    275.816      400.538
+12                Receitas de capital   164.826   144.036   133.237   160.332   203.967   155.176   144.408   243.323                    262.674   282.139494
+13                    Despesas totais  1295.691  1312.306  1416.561  1409.063  1693.423  1747.249  1794.324  1645.925                   1937.823     2182.838
+14                   Despesa corrente  1119.444  1131.149  1161.042  1221.544  1275.008  1368.045  1375.516  1424.969                   1682.287     1781.224
+15                 Prestações sociais   194.714   205.781   211.542    216.42   218.561   239.856   264.858    274.06                    308.452      301.843
+16               Despesas com pessoal   511.588   522.735   536.892   580.076   596.821   618.635   648.314   694.839                    810.393      885.214
+17                              Juros     35.74     29.38    32.761    25.646    15.327    25.216    23.431    15.573                     37.978       44.192
+18                 Consumo intermédio   238.088   250.179   259.901    268.46   292.493   264.274   282.279   308.427                    378.037      421.852
+19                          Subsídios    60.869    46.421    56.099    59.618    71.278   125.008    71.125      52.6                     59.191       26.841
+20             Outra despesa corrente    78.445    76.653    63.847    71.324    80.528    95.056    85.509     79.47                     88.236      101.282
+21                 Despesa de capital   176.247   181.157   255.519   187.519   418.415   379.204   418.808   220.956                    255.536      401.614
+22                   Investimento (1)    75.918    84.292    74.985    81.476    70.527    70.223    81.933   102.158                    126.626      188.176
+23           Outra despesa de capital   100.329    96.865   180.534   106.043   347.888   308.981   336.875   118.798                     128.91      213.438
+24                        Saldo total   -67.087   -69.997  -127.127   -74.683  -372.511   -384.35  -403.426  -132.434                   -281.561  -305.479506
+25                                NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN                        NaN          NaN
+26                       Por Memória:       NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN                        NaN          NaN
+27  Produto Interno Bruto, a preço...  3917.847  4027.886   4173.38  4348.999  3997.095    4374.5    4859.1      5374                   5753.263            x
+28  Dívida Bruta consolidada da Ad...      1596    1690.4      1860    1956.6    2405.4    2708.9    3063.5    3203.6                     3394.4  3797.776194
+29                                NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN                        NaN          NaN
+30                             Fonte:       NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN                        NaN          NaN
+31                 INE/SREA; BdP/SREA       NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN                        NaN          NaN
+32                                NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN                        NaN          NaN
+33                             Notas:       NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN                        NaN          NaN
+34  (1) Inclui Formação bruta de c...       NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN                        NaN          NaN
+35            x - Dado não disponível       NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN                        NaN          NaN
+36                                NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN                        NaN          NaN
+37     Sistema Europeu de Contas 2010       NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN                        NaN          NaN
+38                          Base 2021       NaN       NaN       NaN       NaN       NaN       NaN       NaN       NaN                        NaN          NaN

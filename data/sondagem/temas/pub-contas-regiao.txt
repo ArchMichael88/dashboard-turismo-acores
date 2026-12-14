@@ -1,0 +1,139 @@
+# https://srea.azores.gov.pt/wp-content/uploads/2025/12/Contas-por-Regiao-2021-2023Pe-Base-2021-.xlsx (2025-12-14 12:32)
+=== folha 'Indice ' (20, 2)
+            0                                  1
+0      Índice                                NaN
+1    Quadro 1  Produto interno bruto - preços...
+2    Quadro 2  Valor acrescentado bruto - pre...
+3    Quadro 3                  Evolução real PIB
+4    Quadro 4        Remunerações dos empregados
+5    Quadro 5     Formação bruta de capital fixo
+6    Quadro 6  Rendimento primário bruto das ...
+7    Quadro 7  Rendimento disponível bruto da...
+8    Quadro 8        Emprego - indivíduos totais
+9    Quadro 9  Emprego - indivíduos remunerados 
+10  Quadro 10  Produtividade aparente do trab...
+11  Quadro 11  Produto interno bruto por habi...
+12  Quadro 12  Rendimento primário bruto das ...
+13  Quadro 13  Rendimento disponível bruto da...
+14  Quadro 14  Produto interno bruto por habi...
+15  Quadro 15               PIBpc PPC (UE27=100)
+16  Quadro 16  Rendimento primário bruto das ...
+17  Quadro 17  Rendimento disponível bruto da...
+18  Quadro 18  Produtividade aparente do trab...
+19      Notas      Sinais Convencionais e Siglas
+=== folha 'Quadro 1' (9, 13)
+                                  0           1           2          3          4                  5              6                  7          8          9             10             11                         12
+0                           Quadro 1         NaN         NaN        NaN        NaN                NaN            NaN                NaN        NaN        NaN           NaN            NaN                        NaN
+1       Contas Regionais (Base 2021)         NaN         NaN        NaN        NaN                NaN            NaN                NaN        NaN        NaN           NaN            NaN                        NaN
+2  Produto interno bruto - preços...         NaN         NaN        NaN        NaN                NaN            NaN                NaN        NaN        NaN           NaN            NaN                        NaN
+3                                NaN         NaN         NaN        NaN        NaN                NaN            NaN                NaN        NaN        NaN           NaN            NaN                        NaN
+4                                NaN         NaN         NaN        NaN        NaN                NaN            NaN                NaN        NaN        NaN           NaN            NaN  Unidade: milhões de euros
+5                               Anos    Portugal  Continente     Norte      Centro  Oeste e Vale Tejo  Grande Lisboa  Península Setúbal   Alentejo    Algarve  R. A. Açores  R. A. Madeira                Extra-Regio
+6                               2021  216493.745  206895.672  65622.124  31224.806          13889.434      65457.822          11976.162   9306.013   9419.312      4374.461       5073.165                    150.446
+7                               2022  243957.086  232661.337  72462.891  34113.875          14918.264      75526.356          13176.454  10479.328  11984.171      4859.149       6265.719                    170.881
+8                             2023Pe  267384.332  254837.948  78659.537   36631.12          16560.191      84363.398           14154.11  11326.559  13143.033      5376.008        6988.63                    181.746
+=== folha 'Quadro 2' (9, 13)
+                                  0           1           2          3          4                  5              6                  7         8          9             10             11                         12
+0                           Quadro 2         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN        NaN           NaN            NaN                        NaN
+1       Contas Regionais (Base 2021)         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN        NaN           NaN            NaN                        NaN
+2  Valor acrescentado bruto - pre...         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN        NaN           NaN            NaN                        NaN
+3                                NaN         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN        NaN           NaN            NaN                        NaN
+4                                NaN         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN        NaN           NaN            NaN  Unidade: milhões de euros
+5                               Anos    Portugal  Continente     Norte      Centro  Oeste e Vale Tejo  Grande Lisboa  Península Setúbal  Alentejo    Algarve  R. A. Açores  R. A. Madeira                Extra-Regio
+6                               2021  187361.458  179003.851  56775.538  27015.357          12016.985      56633.385          10361.643  8051.459   8149.484      3784.736       4442.706                    130.165
+7                               2022  211027.884  201183.237  62658.966  29498.411          12899.885      65307.958          11393.735  9061.519  10362.763      4201.726        5495.16                    147.761
+8                             2023Pe  232693.625   221701.45  68431.462  31867.987          14406.875      73393.652          12313.655   9853.77  11434.048      4676.968       6157.093                    158.113
+=== folha 'Quadro 3' (9, 13)
+                             0         1           2       3       4                  5              6                  7         8        9             10             11                    12
+0                      Quadro 3       NaN         NaN     NaN     NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN                   NaN
+1  Contas Regionais (Base 2021)       NaN         NaN     NaN     NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN                   NaN
+2             Evolução real PIB       NaN         NaN     NaN     NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN                   NaN
+3                           NaN       NaN         NaN     NaN     NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN                   NaN
+4                           NaN       NaN         NaN     NaN     NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN  Unidade: percentagem
+5                          Anos  Portugal  Continente  Norte   Centro  Oeste e Vale Tejo  Grande Lisboa  Península Setúbal  Alentejo  Algarve  R. A. Açores  R. A. Madeira           Extra-Regio
+6                          2021         x           x       x       x                  x              x                  x         x        x             x              x                     x
+7                          2022         7         6.8     5.2     4.1                4.1            9.1                5.6       1.7     20.7           6.3           16.5                   9.3
+8                        2023Pe       2.5         2.5     2.3     1.4                2.9            3.3                1.7       0.4      3.3           3.4            4.5                   2.3
+=== folha 'Quadro 4' (8, 13)
+                             0           1           2          3          4                  5              6                  7         8         9             10             11                         12
+0                      Quadro 4         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN                        NaN
+1  Contas Regionais (Base 2021)         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN                        NaN
+2   Remunerações dos empregados         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN                        NaN
+3                           NaN         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN                        NaN
+4                           NaN         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN  Unidade: milhões de euros
+5                          Anos    Portugal  Continente     Norte      Centro  Oeste e Vale Tejo  Grande Lisboa  Península Setúbal  Alentejo   Algarve  R. A. Açores  R. A. Madeira                Extra-Regio
+6                          2021  103756.209   99214.418  32072.251  14333.789           6164.999      33299.232           5417.306  3974.287  3952.555      2136.562       2313.624                     91.605
+7                          2022  113604.178  108658.224  35044.545  15352.112            6677.76      36884.924           5872.773  4266.038  4560.071      2282.397       2563.717                      99.84
+=== folha 'Quadro 5' (8, 13)
+                               0          1           2          3         4                  5              6                  7         8         9             10             11                         12
+0                        Quadro 5        NaN         NaN        NaN       NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN                        NaN
+1    Contas Regionais (Base 2021)        NaN         NaN        NaN       NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN                        NaN
+2  Formação bruta de capital fixo        NaN         NaN        NaN       NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN                        NaN
+3                             NaN        NaN         NaN        NaN       NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN                        NaN
+4                             NaN        NaN         NaN        NaN       NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN  Unidade: milhões de euros
+5                            Anos   Portugal  Continente     Norte     Centro  Oeste e Vale Tejo  Grande Lisboa  Península Setúbal  Alentejo   Algarve  R. A. Açores  R. A. Madeira                Extra-Regio
+6                            2021  44387.665   42636.202  14413.419  6285.798           2575.374      13136.429           1962.357  2402.611  1860.213        776.29        961.263                     13.911
+7                            2022   50189.88   48265.296  16143.544  6879.014           2685.195      15433.655           2328.321  2617.451  2178.115       864.008       1045.541                     15.036
+=== folha 'Quadro 6' (8, 13)
+                                  0           1           2          3          4                  5              6                  7         8         9             10             11                         12
+0                           Quadro 6         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN                        NaN
+1       Contas Regionais (Base 2021)         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN                        NaN
+2  Rendimento primário bruto das ...         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN                        NaN
+3                                NaN         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN                        NaN
+4                                NaN         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN  Unidade: milhões de euros
+5                               Anos    Portugal  Continente     Norte      Centro  Oeste e Vale Tejo  Grande Lisboa  Península Setúbal  Alentejo   Algarve  R. A. Açores  R. A. Madeira                Extra-Regio
+6                               2021  149421.565  142641.915  46174.574  21805.227          11333.806      36948.347           12298.15  6769.354  7312.457      3394.798       3384.852                         //
+7                               2022  163831.507  156330.738  50267.589  23490.592          12207.613      41025.932          13453.964  7293.109   8591.94      3637.503       3863.266                         //
+=== folha 'Quadro 7' (8, 13)
+                                  0           1           2          3          4                  5              6                  7         8         9             10             11                         12
+0                           Quadro 7         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN                        NaN
+1       Contas Regionais (Base 2021)         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN                        NaN
+2  Rendimento disponível bruto da...         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN                        NaN
+3                                NaN         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN                        NaN
+4                                NaN         NaN         NaN        NaN        NaN                NaN            NaN                NaN       NaN       NaN           NaN            NaN  Unidade: milhões de euros
+5                               Anos    Portugal  Continente     Norte      Centro  Oeste e Vale Tejo  Grande Lisboa  Península Setúbal  Alentejo   Algarve  R. A. Açores  R. A. Madeira                Extra-Regio
+6                               2021   149570.22  142648.105  46220.463  22851.138          11391.545      35693.477          11631.246  6849.743  8010.492      3417.372       3504.743                         //
+7                               2022  162671.286   155077.27  50314.827   24646.96          12248.645      38825.948          12599.415   7389.07  9052.405      3689.839       3904.178                         //
+=== folha 'Quadro 8' (9, 13)
+                             0         1           2         3        4                  5              6                  7         8        9             10             11                               12
+0                      Quadro 8       NaN         NaN       NaN      NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN                              NaN
+1  Contas Regionais (Base 2021)       NaN         NaN       NaN      NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN                              NaN
+2   Emprego - indivíduos totais       NaN         NaN       NaN      NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN                              NaN
+3                           NaN       NaN         NaN       NaN      NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN                              NaN
+4                           NaN       NaN         NaN       NaN      NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN  Unidade: milhares de indivíduos
+5                          Anos  Portugal  Continente    Norte    Centro  Oeste e Vale Tejo  Grande Lisboa  Península Setúbal  Alentejo  Algarve  R. A. Açores  R. A. Madeira                      Extra-Regio
+6                          2021  4952.928     4710.99  1680.408  736.058            340.773       1236.242             264.62   221.215  231.674       117.875        122.464                              1.6
+7                          2022  5137.904    4890.387  1731.768  755.409            347.943       1295.581            274.607   230.293  254.785       119.374        126.563                             1.58
+8                        2023Pe   5191.78    4941.755  1737.176  754.043            350.525       1338.339            278.213   227.649  255.808       119.315        129.122                            1.589
+=== folha 'Quadro 9' (8, 13)
+                                  0         1           2         3        4                  5              6                  7         8        9             10             11                               12
+0                           Quadro 9       NaN         NaN       NaN      NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN                              NaN
+1       Contas Regionais (Base 2021)       NaN         NaN       NaN      NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN                              NaN
+2  Emprego - indivíduos remunerados        NaN         NaN       NaN      NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN                              NaN
+3                                NaN       NaN         NaN       NaN      NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN                              NaN
+4                                NaN       NaN         NaN       NaN      NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN  Unidade: milhares de indivíduos
+5                               Anos  Portugal  Continente    Norte    Centro  Oeste e Vale Tejo  Grande Lisboa  Península Setúbal  Alentejo  Algarve  R. A. Açores  R. A. Madeira                      Extra-Regio
+6                               2021  4176.799    3983.386  1411.755  611.376            278.582       1104.039            221.119    176.91  179.606        94.314         97.498                              1.6
+7                               2022  4331.777    4131.524  1455.098  626.628             288.17       1152.235            228.644   183.998  196.751        96.229        102.444                             1.58
+=== folha 'Quadro 10' (9, 13)
+                                  0         1           2       3       4                  5              6                  7         8        9             10             11                          12
+0                          Quadro 10       NaN         NaN     NaN     NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN                         NaN
+1       Contas Regionais (Base 2021)       NaN         NaN     NaN     NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN                         NaN
+2  Produtividade aparente do trab...       NaN         NaN     NaN     NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN                         NaN
+3                                NaN       NaN         NaN     NaN     NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN                         NaN
+4                                NaN       NaN         NaN     NaN     NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN  Unidade: milhares de euros
+5                               Anos  Portugal  Continente  Norte   Centro  Oeste e Vale Tejo  Grande Lisboa  Península Setúbal  Alentejo  Algarve  R. A. Açores  R. A. Madeira                 Extra-Regio
+6                               2021    37.828      37.997  33.787  36.703             35.264         45.811             39.157    36.397   35.177        32.108         36.278                      81.344
+7                               2022    41.073      41.139  36.182   39.05             37.075         50.408             41.491    39.348   40.673        35.198         43.418                      93.535
+8                             2023Pe     44.82      44.863  39.392  42.263             41.101         54.839              44.26    43.285   44.698        39.199         47.684                      99.531
+=== folha 'Quadro 11' (9, 13)
+                                  0             1           2       3       4                  5              6                  7         8        9             10             11              12
+0                          Quadro 11           NaN         NaN     NaN     NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN             NaN
+1       Contas Regionais (Base 2021)           NaN         NaN     NaN     NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN             NaN
+2  Produto interno bruto por habi...           NaN         NaN     NaN     NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN             NaN
+3                                NaN           NaN         NaN     NaN     NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN             NaN
+4                                NaN           NaN         NaN     NaN     NaN                NaN            NaN                NaN       NaN      NaN           NaN            NaN  Unidade: euros
+5                               Anos      Portugal  Continente  Norte   Centro  Oeste e Vale Tejo  Grande Lisboa  Península Setúbal  Alentejo  Algarve  R. A. Açores  R. A. Madeira     Extra-Regio
+6                               2021  20801.291293       20862   18200   18755              16930          31618              14714     19709    20044         18364          20108              //
+7                               2022  23303.098549       23322   19989   20429              17942          36255              16081     22173    25267         20292          24728              //
+8                             2023Pe  25276.984916       25276   21509   21753              19603          39942              17069     23910    27303         22346          27369              //

@@ -1,0 +1,55 @@
+# https://srea.azores.gov.pt/wp-content/uploads/2026/11/Saida-de-carne-bovina-para-o-exterior-Portal.xlsx (2026-11-11 16:22)
+=== folha 'Expedição Bovinos (Número)' (25, 15)
+                                   0     1     2     3     4     5     6     7     8     9     10    11    12    13                  14
+0   Saída de carne bovina para o e...   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+1                    Unidade: cabeças   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+2                                 NaN   Ano   Jan   Fev   Mar   Abr   Mai   Jun   Jul   Ago   Set   Out   Nov   Dez  Acumulado Homólogo
+3                                 NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+4                              Açores  2025  4787  4062  4175  4810  5112  3797  5464  4086  4131  4527  4306  3549               40424
+5                                 NaN  2026  3694  3528  3690  2612  3560  3911  3859  3456  4037   NaN   NaN   NaN               32347
+6                         Santa Maria  2025    21    52     -    27    86    55    24    14     -    24     -    21                 324
+7                                 NaN  2026    28     -    16     -    66    29    46     -    21   NaN   NaN   NaN                 206
+8                          São Miguel  2025  2257  1816  2231  2287  2229  1557  2422  1891  1783  2313  2262  1675               18473
+9                                 NaN  2026  2061  1958  1893  1552  1473  1836  1827  1802  1974   NaN   NaN   NaN               16376
+10                           Terceira  2025  1458  1258  1105  1363  1433  1175  1765  1253  1290  1363  1258  1318               12100
+11                                NaN  2026   941   930  1062   529  1031  1155  1162  1025  1161   NaN   NaN   NaN                8996
+12                           Graciosa  2025    65   105    67    37   136    98    62    94    31    66    62     -                 695
+13                                NaN  2026    65    68    35    36   129    67    67    66    35   NaN   NaN   NaN                 568
+14                          São Jorge  2025   153   224    88   241   174   180   216   179   270   140   249   133                1725
+15                                NaN  2026   162   103   186   142   148   189   135   137   171   NaN   NaN   NaN                1373
+16                               Pico  2025   423   308   347   506   579   383   553   411   382   289   231   125                3892
+17                                NaN  2026   173   176   250   200   355   250   386   298   357   NaN   NaN   NaN                2445
+18                              Faial  2025   410   279   337   319   410   349   422   213   317   302   189   277                3056
+19                                NaN  2026   264   293   219   153   328   355   203    98   288   NaN   NaN   NaN                2201
+20                             Flores  2025     -    20     -    30    65     -     -    31    58    30    55     -                 289
+21                                NaN  2026     -     -    29     -    30    30    33    30    30   NaN   NaN   NaN                 182
+22                              Corvo  2025     -     -     -     -     -     -     -     -     -     -     -     -                   0
+23                                NaN  2026     -     -     -     -     -     -     -     -     -   NaN   NaN   NaN                   0
+24                        Fonte: IAMA   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN                 NaN
+=== folha 'Expedição Bovinos (Peso)' (25, 15)
+                                   0     1       2       3       4        5        6        7        8       9        10       11      12      13                  14
+0   Saída de carne bovina para o e...   NaN     NaN     NaN     NaN      NaN      NaN      NaN      NaN     NaN      NaN      NaN     NaN     NaN                 NaN
+1                         Unidade: kg   NaN     NaN     NaN     NaN      NaN      NaN      NaN      NaN     NaN      NaN      NaN     NaN     NaN                 NaN
+2                                 NaN   Ano     Jan     Fev     Mar      Abr      Mai      Jun      Jul     Ago      Set      Out     Nov     Dez  Acumulado Homólogo
+3                                 NaN   NaN     NaN     NaN     NaN      NaN      NaN      NaN      NaN     NaN      NaN      NaN     NaN     NaN                 NaN
+4                              Açores  2025  607259  517263  952916  1108365  1259867   938783  1304525  983673   986843  1074375  997932  843121             8659494
+5                                 NaN  2026  908452  838779  895602   642513   921559  1003858   994750  874848  1015690      NaN     NaN     NaN             8096051
+6                         Santa Maria  2025    6900    7311       -     8739    27195    19236     8531    5216        -     7173       -    6114               96415
+7                                 NaN  2026    9458       -    5235        -    21688    11039    15648       -     7530      NaN     NaN     NaN               70598
+8                          São Miguel  2025  217277  207917  485312   489474   503339   355098   532711  411128   404264   524795  490151  385334             3606520
+9                                 NaN  2026  489110  445521  434085   362951   354943   432311   442320  435694   463624      NaN     NaN     NaN             3860559
+10                           Terceira  2025  199095  151177  266339   329950   360166   298067   433580  322876   313440   332875  312003  316399             2674690
+11                                NaN  2026  242655  229830  269245   144328   273892   314970   305502  271405   304300      NaN     NaN     NaN             2356127
+12                           Graciosa  2025    5391    5734   16891     8185    36869    26566    15427   23558     7224    16657   15400       -              145845
+13                                NaN  2026   16114   17699    8408     9363    35218    17880    17742   16845     9251      NaN     NaN     NaN              148520
+14                          São Jorge  2025   15830   13790   19287    54825    43509    46795    56948   45702    63864    32817   59185   32753              360550
+15                                NaN  2026   36329   23875   45997    35604    36769    49798    40336   35419    44153      NaN     NaN     NaN              348280
+16                               Pico  2025   75112   65419   78869   124049   151196    96960   143495  107235    95465    72792   54131   29008              937800
+17                                NaN  2026   41757   43943   61858    48290    95577    69571   105727   78153    95389      NaN     NaN     NaN              640265
+18                              Faial  2025   84475   60909   86218    83106   121275    96061   113833   59426    85393    77338   50043   73513              790696
+19                                NaN  2026   73029   77911   63264    41977    93180    99258    58207   28169    81207      NaN     NaN     NaN              616202
+20                             Flores  2025    3179    4668       -    10037    16318        -        -    8532    17193     9928   17019       -               86874
+21                                NaN  2026       -       -    7510        -    10292     9031     9268    9163    10236      NaN     NaN     NaN               55500
+22                              Corvo  2025       -     338       -        -        -        -        -       -        -        -       -       -                 338
+23                                NaN  2026       -       -       -        -        -        -        -       -        -      NaN     NaN     NaN                   0
+24                        Fonte: IAMA   NaN     NaN     NaN     NaN      NaN      NaN      NaN      NaN     NaN      NaN      NaN     NaN     NaN                 NaN
