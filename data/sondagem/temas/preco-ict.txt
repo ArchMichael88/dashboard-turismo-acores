@@ -1,0 +1,86 @@
+# https://srea.azores.gov.pt/wp-content/uploads/2026/11/ICT_Acores_Trimestral_a_partir_de_2019.xlsx (2026-11-13 00:39)
+=== folha 'Índice' (5, 2)
+    0                                  1
+0 NaN                                NaN
+1 NaN  Índice de Custo do Trabalho (T...
+2 NaN                                NaN
+3 NaN  Quadro 1 - Índice de Custo do ...
+4 NaN  Quadro 2 - Índice de Custo do ...
+=== folha 'Quadro 1' (37, 5)
+     0                                  1                           2                  3              4
+0  NaN  Quadro 1 - Índice de Custo do ...                         NaN                NaN            NaN
+1  NaN                            Período  Região Autónoma dos Açores                NaN            NaN
+2  NaN                                NaN                       Total  Custos salariais   Outros custos
+3  NaN                 1.º trimestre 2019                   76.608784          76.185047      78.367516
+4  NaN                 2.º trimestre 2019                   96.648082          96.164787      98.653501
+5  NaN                 3.º trimestre 2019                   90.577838          90.137888      92.403252
+6  NaN                 4.º trimestre 2019                  101.390883          100.86462     103.574808
+7  NaN                 1.º trimestre 2020                   82.791963          82.324369      84.732357
+8  NaN                 2.º trimestre 2020                  116.512443         117.799898     111.169835
+9  NaN                 3.º trimestre 2020                   94.981241          94.747477      95.951302
+10 NaN                 4.º trimestre 2020                  105.714353         105.128257     108.146505
+11 NaN                 1.º trimestre 2021                   83.424581          82.975738      85.293659
+12 NaN                 2.º trimestre 2021                  107.969288         107.412572      110.28757
+13 NaN                 3.º trimestre 2021                   98.284822          97.782675      100.37587
+14 NaN                 4.º trimestre 2021                  108.234484         107.654897     110.648008
+15 NaN                 1.º trimestre 2022                   89.901836          89.418112      91.916156
+16 NaN                 2.º trimestre 2022                  116.583886         116.016392     118.947071
+17 NaN                 3.º trimestre 2022                    108.4823          108.02186     110.399719
+18 NaN                 4.º trimestre 2022                  122.649581         122.001866     125.346804
+19 NaN                 1.º trimestre 2023                   98.962298          98.239593     101.971076
+20 NaN                 2.º trimestre 2023                  122.292469         121.438076     125.849572
+21 NaN                 3.º trimestre 2023                  112.566745         111.779587     115.843928
+22 NaN                 4.º trimestre 2023                      123.29              122.4            127
+23 NaN                 1.º trimestre 2024                  104.326283         103.586393     107.406664
+24 NaN                 2.º trimestre 2024                  133.982236         133.060658     137.819216
+25 NaN                 3.º trimestre 2024                  119.272871         118.448112     122.706716
+26 NaN                 4.º trimestre 2024                  135.118201         134.135643      139.20873
+27 NaN                 1.º trimestre 2025                  108.563729         107.750267     111.949889
+28 NaN                 2.º trimestre 2025                  140.759962         139.866125     144.482416
+29 NaN                 3.º trimestre 2025                  121.187931         120.285221     124.945656
+30 NaN                 4.º trimestre 2025                   144.98295         143.875861     149.591155
+31 NaN                 1.º trimestre 2026                  114.786814         113.925149     118.373639
+32 NaN                 2.º trimestre 2026                  146.391092          145.31779     150.859142
+33 NaN                 3.º trimestre 2026                  132.231735         131.172939     136.638482
+34 NaN                                NaN                         NaN                NaN            NaN
+35 NaN               Base 2020 (2020=100)                         NaN                NaN            NaN
+36 NaN  Nota: Inclui a Administração P...                         NaN                NaN            NaN
+=== folha 'Quadro 2' (37, 5)
+     0                                  1                           2                  3              4
+0  NaN  Quadro 2 - Índice de Custo do ...                         NaN                NaN            NaN
+1  NaN                            Período  Região Autónoma dos Açores                NaN            NaN
+2  NaN                                NaN                       Total  Custos salariais   Outros custos
+3  NaN                 1.º trimestre 2019                         NaN                NaN            NaN
+4  NaN                 2.º trimestre 2019                         NaN                NaN            NaN
+5  NaN                 3.º trimestre 2019                         NaN                NaN            NaN
+6  NaN                 4.º trimestre 2019                         NaN                NaN            NaN
+7  NaN                 1.º trimestre 2020                    8.071109           8.058435       8.121785
+8  NaN                 2.º trimestre 2020                   20.553291          22.497956      12.687167
+9  NaN                 3.º trimestre 2020                    4.861457            5.11393       3.839746
+10 NaN                 4.º trimestre 2020                     4.26416           4.227088       4.413908
+11 NaN                 1.º trimestre 2021                    0.764107           0.791223       0.662441
+12 NaN                 2.º trimestre 2021                   -7.332397          -8.817771      -0.793619
+13 NaN                 3.º trimestre 2021                    3.478141           3.203461       4.611264
+14 NaN                 4.º trimestre 2021                    2.383906           2.403389       2.313068
+15 NaN                 1.º trimestre 2022                    7.764203           7.764166       7.764349
+16 NaN                 2.º trimestre 2022                    7.978749           8.010068       7.851747
+17 NaN                 3.º trimestre 2022                   10.375435          10.471369       9.986313
+18 NaN                 4.º trimestre 2022                   13.318396          13.326815      13.284285
+19 NaN                 1.º trimestre 2023                   10.078173           9.865429       10.93923
+20 NaN                 2.º trimestre 2023                    4.896545           4.673206       5.803002
+21 NaN                 3.º trimestre 2023                    3.765079           3.478673       4.931361
+22 NaN                 4.º trimestre 2023                    0.522153           0.326334       1.318898
+23 NaN                 1.º trimestre 2024                         5.4                5.4            5.3
+24 NaN                 2.º trimestre 2024                    9.558861           9.570789       9.511073
+25 NaN                 3.º trimestre 2024                    5.957466           5.965781       5.924168
+26 NaN                 4.º trimestre 2024                    9.593804           9.587944       9.613173
+27 NaN                 1.º trimestre 2025                    4.061724           4.019711       4.229928
+28 NaN                 2.º trimestre 2025                    5.058675            5.11456       4.834739
+29 NaN                 3.º trimestre 2025                    1.605612           1.550982       1.824627
+30 NaN                 4.º trimestre 2025                    7.300829           7.261469       7.458171
+31 NaN                 1.º trimestre 2026                    5.732196           5.730735       5.738058
+32 NaN                 2.º trimestre 2026                           4                3.9            4.4
+33 NaN                 3.º trimestre 2026                         9.1                9.1            9.4
+34 NaN                                NaN                         NaN                NaN            NaN
+35 NaN               Base 2020 (2020=100)                         NaN                NaN            NaN
+36 NaN  Nota: Inclui a Administração P...                         NaN                NaN            NaN

@@ -1,0 +1,217 @@
+# https://srea.azores.gov.pt/wp-content/uploads/2026/11/Sinistralidade-Rodoviaria-RAA.xlsx (2026-11-27 12:29)
+=== folha 'Índice' (11, 1)
+                                    0
+0                                 NaN
+1                                 NaN
+2                                 NaN
+3         Região Autónoma dos Açores 
+4                                 NaN
+5   Sinistralidade rodoviária sem ...
+6   Q1- Acidentes rodoviários sem ...
+7   Q2- Vítimas rodoviárias (vítim...
+8   Q2.1- Vítimas rodoviárias mortais
+9    Q2.2- Feridos rodoviários graves
+10    Q2.3- Feridos rodoviários leves
+=== folha 'Q1' (28, 17)
+                                   0       1                                  2    3    4    5    6    7    8    9    10   11   12   13                  14  15                  16
+0                                 NaN     NaN                                NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+1                                 NaN     NaN                                NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+2                                 NaN     NaN                                NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+3                            Quadro 1     NaN  Acidentes rodoviários sem víti...  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN  (voltar ao índice)
+4                                 NaN     NaN                                NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN              Número NaN                 NaN
+5                                 NaN     NaN                                Jan  Fev  Mar  Abr  Mai  Jun  Jul  Ago  Set  Out  Nov  Dez  Acumulado homólogo NaN                 NaN
+6                              Açores  2025.0                                253  250  267  263  301  322  332  303  317  296  287  261                3452 NaN                 NaN
+7                                 NaN  2026.0                                283  234  287  279  269  291  308  338  321  NaN  NaN  NaN                2610 NaN                 NaN
+8                         Santa Maria  2025.0                                  3    0    6    5    3    3    3    1    5    4    3    4                  40 NaN                 NaN
+9                                 NaN  2026.0                                  3    4    4    4    2    3    4    3    3  NaN  NaN  NaN                  30 NaN                 NaN
+10                         São Miguel  2025.0                                174  178  187  192  213  236  227  202  218  210  197  169                2403 NaN                 NaN
+11                                NaN  2026.0                                191  168  191  201  196  204  233  242  229  NaN  NaN  NaN                1855 NaN                 NaN
+12                           Terceira  2025.0                                 43   43   39   41   47   47   49   59   50   53   45   49                 565 NaN                 NaN
+13                                NaN  2026.0                                 57   36   55   43   36   47   35   50   58  NaN  NaN  NaN                 417 NaN                 NaN
+14                           Graciosa  2025.0                                  2    3    2    3    3    2    4    4    3    1    2    3                  32 NaN                 NaN
+15                                NaN  2026.0                                  2    2    3    1    1    3    1    4    2  NaN  NaN  NaN                  19 NaN                 NaN
+16                          São Jorge  2025.0                                  3    2    7    4    2    5    4    5    5    3    4    5                  49 NaN                 NaN
+17                                NaN  2026.0                                  6    3    6    2    2    4    0    3    2  NaN  NaN  NaN                  28 NaN                 NaN
+18                               Pico  2025.0                                 12   12   13    7   14   14   17   13   12   11   19   11                 155 NaN                 NaN
+19                                NaN  2026.0                                 14    6    6   12   17   13   19   18   12  NaN  NaN  NaN                 117 NaN                 NaN
+20                              Faial  2025.0                                 14   10   13   10   16   12   22   15   23   12   15   16                 178 NaN                 NaN
+21                                NaN  2026.0                                  7   13   20   11   13   14   13   13   11  NaN  NaN  NaN                 115 NaN                 NaN
+22                             Flores  2025.0                                  2    2    0    1    3    3    5    4    1    2    2    4                  29 NaN                 NaN
+23                                NaN  2026.0                                  3    2    2    5    2    3    3    5    4  NaN  NaN  NaN                  29 NaN                 NaN
+24                              Corvo  2025.0                                  0    0    0    0    0    0    1    0    0    0    0    0                   1 NaN                 NaN
+25                                NaN  2026.0                                  0    0    0    0    0    0    0    0    0  NaN  NaN  NaN                   0 NaN                 NaN
+26  Fonte: Autoridade Nacional de ...     NaN                                NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+27  Nota: Dados definitivos de 202...     NaN                                NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+=== folha 'Q2' (28, 17)
+                                   0       1                                  2    3    4    5    6    7    8    9    10   11   12   13                  14  15                  16
+0                                 NaN     NaN                                NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+1                                 NaN     NaN                                NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+2                                 NaN     NaN                                NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+3                            Quadro 2     NaN  Vítimas rodoviárias (vítimas m...  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN  (voltar ao índice)
+4                                 NaN     NaN                                NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN              Número NaN                 NaN
+5                                 NaN     NaN                                Jan  Fev  Mar  Abr  Mai  Jun  Jul  Ago  Set  Out  Nov  Dez  Acumulado homólogo NaN                 NaN
+6                              Açores  2025.0                                 52   62   69   67   62   88   98  115   92   85   90   51                 931 NaN                 NaN
+7                                 NaN  2026.0                                 50   37   85   53   57   93   96   97  103  NaN  NaN  NaN                 671 NaN                 NaN
+8                         Santa Maria  2025.0                                  0    4    1    1    2    0    1    0    1    2    1    2                  15 NaN                 NaN
+9                                 NaN  2026.0                                  0    0    4    3    3    1    0    2    2  NaN  NaN  NaN                  15 NaN                 NaN
+10                         São Miguel  2025.0                                 24   30   37   33   26   42   56   65   49   41   47   22                 472 NaN                 NaN
+11                                NaN  2026.0                                 24   29   39   35   30   58   49   63   71  NaN  NaN  NaN                 398 NaN                 NaN
+12                           Terceira  2025.0                                 16   22   15   17   20   30   13   18   27   23   24   13                 238 NaN                 NaN
+13                                NaN  2026.0                                 16    6   26    9   15   21   22   18   18  NaN  NaN  NaN                 151 NaN                 NaN
+14                           Graciosa  2025.0                                  0    1    1    0    2    3    0    3    1    0    0    1                  12 NaN                 NaN
+15                                NaN  2026.0                                  2    0    1    0    0    1    0    0    1  NaN  NaN  NaN                   5 NaN                 NaN
+16                          São Jorge  2025.0                                  2    0    1    0    2    2    3    3    4    2    2    1                  22 NaN                 NaN
+17                                NaN  2026.0                                  2    1    4    0    0    3    4    3    1  NaN  NaN  NaN                  18 NaN                 NaN
+18                               Pico  2025.0                                  6    2    6    8    2    2   14   10    6   10    5    4                  75 NaN                 NaN
+19                                NaN  2026.0                                  1    1    9    4    5    7   13    5    3  NaN  NaN  NaN                  48 NaN                 NaN
+20                              Faial  2025.0                                  4    3    7    7    7    9    5   13    4    7   11    5                  82 NaN                 NaN
+21                                NaN  2026.0                                  5    0    2    1    2    2    7    5    7  NaN  NaN  NaN                  31 NaN                 NaN
+22                             Flores  2025.0                                  0    0    1    1    1    0    6    3    0    0    0    3                  15 NaN                 NaN
+23                                NaN  2026.0                                  0    0    0    1    2    0    1    1    0  NaN  NaN  NaN                   5 NaN                 NaN
+24                              Corvo  2025.0                                  0    0    0    0    0    0    0    0    0    0    0    0                   0 NaN                 NaN
+25                                NaN  2026.0                                  0    0    0    0    0    0    0    0    0  NaN  NaN  NaN                   0 NaN                 NaN
+26  Fonte: Autoridade Nacional de ...     NaN                                NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+27  Nota: Dados definitivos de 202...     NaN                                NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+=== folha 'Q2.1' (28, 17)
+                                   0       1                            2    3    4    5    6    7    8    9    10   11   12   13                  14  15                  16
+0                                 NaN     NaN                          NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+1                                 NaN     NaN                          NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+2                                 NaN     NaN                          NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+3                          Quadro 2.1     NaN  Vítimas rodoviárias mortais  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN  (voltar ao índice)
+4                                 NaN     NaN                          NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN              Número NaN                 NaN
+5                                 NaN     NaN                          Jan  Fev  Mar  Abr  Mai  Jun  Jul  Ago  Set  Out  Nov  Dez  Acumulado homólogo NaN                 NaN
+6                              Açores  2025.0                            0    2    1    0    1    0    2    2    3    1    1    0                  13 NaN                 NaN
+7                                 NaN  2026.0                            0    0    1    0    1    1    0    1    0  NaN  NaN  NaN                   4 NaN                 NaN
+8                         Santa Maria  2025.0                            0    0    0    0    0    0    0    0    0    0    0    0                   0 NaN                 NaN
+9                                 NaN  2026.0                            0    0    0    0    0    0    0    0    0  NaN  NaN  NaN                   0 NaN                 NaN
+10                         São Miguel  2025.0                            0    2    0    0    1    0    1    2    0    0    0    0                   6 NaN                 NaN
+11                                NaN  2026.0                            0    0    0    0    0    1    0    0    0  NaN  NaN  NaN                   1 NaN                 NaN
+12                           Terceira  2025.0                            0    0    0    0    0    0    1    0    3    1    1    0                   6 NaN                 NaN
+13                                NaN  2026.0                            0    0    1    0    1    0    0    0    0  NaN  NaN  NaN                   2 NaN                 NaN
+14                           Graciosa  2025.0                            0    0    1    0    0    0    0    0    0    0    0    0                   1 NaN                 NaN
+15                                NaN  2026.0                            0    0    0    0    0    0    0    0    0  NaN  NaN  NaN                   0 NaN                 NaN
+16                          São Jorge  2025.0                            0    0    0    0    0    0    0    0    0    0    0    0                   0 NaN                 NaN
+17                                NaN  2026.0                            0    0    0    0    0    0    0    0    0  NaN  NaN  NaN                   0 NaN                 NaN
+18                               Pico  2025.0                            0    0    0    0    0    0    0    0    0    0    0    0                   0 NaN                 NaN
+19                                NaN  2026.0                            0    0    0    0    0    0    0    0    0  NaN  NaN  NaN                   0 NaN                 NaN
+20                              Faial  2025.0                            0    0    0    0    0    0    0    0    0    0    0    0                   0 NaN                 NaN
+21                                NaN  2026.0                            0    0    0    0    0    0    0    0    0  NaN  NaN  NaN                   0 NaN                 NaN
+22                             Flores  2025.0                            0    0    0    0    0    0    0    0    0    0    0    0                   0 NaN                 NaN
+23                                NaN  2026.0                            0    0    0    0    0    0    0    1    0  NaN  NaN  NaN                   1 NaN                 NaN
+24                              Corvo  2025.0                            0    0    0    0    0    0    0    0    0    0    0    0                   0 NaN                 NaN
+25                                NaN  2026.0                            0    0    0    0    0    0    0    0    0  NaN  NaN  NaN                   0 NaN                 NaN
+26  Fonte: Autoridade Nacional de ...     NaN                          NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+27  Nota: Dados definitivos de 202...     NaN                          NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+=== folha 'Q2.2' (28, 17)
+                                   0       1                           2    3    4    5    6    7    8    9    10   11   12   13                  14  15                  16
+0                                 NaN     NaN                         NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+1                                 NaN     NaN                         NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+2                                 NaN     NaN                         NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+3                          Quadro 2.2     NaN  Feridos rodoviários graves  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN  (voltar ao índice)
+4                                 NaN     NaN                         NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN              Número NaN                 NaN
+5                                 NaN     NaN                         Jan  Fev  Mar  Abr  Mai  Jun  Jul  Ago  Set  Out  Nov  Dez  Acumulado homólogo NaN                 NaN
+6                              Açores  2025.0                           6    8    4   12   11    9   10   18   15   11   11    6                 121 NaN                 NaN
+7                                 NaN  2026.0                           5   11   19   10   12   10   17    6   18  NaN  NaN  NaN                 108 NaN                 NaN
+8                         Santa Maria  2025.0                           0    0    0    1    0    0    0    0    0    0    0    0                   1 NaN                 NaN
+9                                 NaN  2026.0                           0    0    0    1    0    0    0    0    0  NaN  NaN  NaN                   1 NaN                 NaN
+10                         São Miguel  2025.0                           3    3    1    4    3    2    3   12   10    5    7    1                  54 NaN                 NaN
+11                                NaN  2026.0                           2    9    6    8    7    3    5    3   15  NaN  NaN  NaN                  58 NaN                 NaN
+12                           Terceira  2025.0                           1    3    1    5    3    4    1    3    2    3    0    1                  27 NaN                 NaN
+13                                NaN  2026.0                           1    2    7    0    4    2    6    1    2  NaN  NaN  NaN                  25 NaN                 NaN
+14                           Graciosa  2025.0                           0    1    0    0    2    0    0    0    0    0    0    1                   4 NaN                 NaN
+15                                NaN  2026.0                           0    0    1    0    0    0    0    0    0  NaN  NaN  NaN                   1 NaN                 NaN
+16                          São Jorge  2025.0                           0    0    1    0    1    0    1    0    0    0    1    0                   4 NaN                 NaN
+17                                NaN  2026.0                           0    0    3    0    0    2    0    1    0  NaN  NaN  NaN                   6 NaN                 NaN
+18                               Pico  2025.0                           1    0    1    0    0    0    3    1    2    3    2    2                  15 NaN                 NaN
+19                                NaN  2026.0                           0    0    1    0    0    3    3    0    0  NaN  NaN  NaN                   7 NaN                 NaN
+20                              Faial  2025.0                           1    1    0    2    2    3    2    2    1    0    1    1                  16 NaN                 NaN
+21                                NaN  2026.0                           2    0    1    1    1    0    3    1    1  NaN  NaN  NaN                  10 NaN                 NaN
+22                             Flores  2025.0                           0    0    0    0    0    0    0    0    0    0    0    0                   0 NaN                 NaN
+23                                NaN  2026.0                           0    0    0    0    0    0    0    0    0  NaN  NaN  NaN                   0 NaN                 NaN
+24                              Corvo  2025.0                           0    0    0    0    0    0    0    0    0    0    0    0                   0 NaN                 NaN
+25                                NaN  2026.0                           0    0    0    0    0    0    0    0    0  NaN  NaN  NaN                   0 NaN                 NaN
+26  Fonte: Autoridade Nacional de ...     NaN                         NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+27  Nota: Dados definitivos de 202...     NaN                         NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+=== folha 'Q2.3' (28, 17)
+                                   0       1                          2    3    4    5    6    7    8    9    10   11   12   13                  14  15                  16
+0                                 NaN     NaN                        NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+1                                 NaN     NaN                        NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+2                                 NaN     NaN                        NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+3                          Quadro 2.3     NaN  Feridos rodoviários leves  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN  (voltar ao índice)
+4                                 NaN     NaN                        NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN              Número NaN                 NaN
+5                                 NaN     NaN                        Jan  Fev  Mar  Abr  Mai  Jun  Jul  Ago  Set  Out  Nov  Dez  Acumulado homólogo NaN                 NaN
+6                              Açores  2025.0                         46   52   64   55   50   79   86   95   74   73   78   45                 797 NaN                 NaN
+7                                 NaN  2026.0                         45   26   65   43   44   82   79   90   85  NaN  NaN  NaN                 559 NaN                 NaN
+8                         Santa Maria  2025.0                          0    4    1    0    2    0    1    0    1    2    1    2                  14 NaN                 NaN
+9                                 NaN  2026.0                          0    0    4    2    3    1    0    2    2  NaN  NaN  NaN                  14 NaN                 NaN
+10                         São Miguel  2025.0                         21   25   36   29   22   40   52   51   39   36   40   21                 412 NaN                 NaN
+11                                NaN  2026.0                         22   20   33   27   23   54   44   60   56  NaN  NaN  NaN                 339 NaN                 NaN
+12                           Terceira  2025.0                         15   19   14   12   17   26   11   15   22   19   23   12                 205 NaN                 NaN
+13                                NaN  2026.0                         15    4   18    9   10   19   16   17   16  NaN  NaN  NaN                 124 NaN                 NaN
+14                           Graciosa  2025.0                          0    0    0    0    0    3    0    3    1    0    0    0                   7 NaN                 NaN
+15                                NaN  2026.0                          2    0    0    0    0    1    0    0    1  NaN  NaN  NaN                   4 NaN                 NaN
+16                          São Jorge  2025.0                          2    0    0    0    1    2    2    3    4    2    1    1                  18 NaN                 NaN
+17                                NaN  2026.0                          2    1    1    0    0    1    4    2    1  NaN  NaN  NaN                  12 NaN                 NaN
+18                               Pico  2025.0                          5    2    5    8    2    2   11    9    4    7    3    2                  60 NaN                 NaN
+19                                NaN  2026.0                          1    1    8    4    5    4   10    5    3  NaN  NaN  NaN                  41 NaN                 NaN
+20                              Faial  2025.0                          3    2    7    5    5    6    3   11    3    7   10    4                  66 NaN                 NaN
+21                                NaN  2026.0                          3    0    1    0    1    2    4    4    6  NaN  NaN  NaN                  21 NaN                 NaN
+22                             Flores  2025.0                          0    0    1    1    1    0    6    3    0    0    0    3                  15 NaN                 NaN
+23                                NaN  2026.0                          0    0    0    1    2    0    1    0    0  NaN  NaN  NaN                   4 NaN                 NaN
+24                              Corvo  2025.0                          0    0    0    0    0    0    0    0    0    0    0    0                   0 NaN                 NaN
+25                                NaN  2026.0                          0    0    0    0    0    0    0    0    0  NaN  NaN  NaN                   0 NaN                 NaN
+26  Fonte: Autoridade Nacional de ...     NaN                        NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+27  Nota: Dados definitivos de 202...     NaN                        NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN                 NaN NaN                 NaN
+=== folha 'Metainfo' (22, 2)
+                                    0                                  1
+0                      Metainformação                                NaN
+1           Unidade(s) de Medida(s):   Sinistralidade rodoviária sem ...
+2                                 NaN                             Número
+3                                 NaN                                NaN
+4                       Periodicidade      Mensal/Anual (ano N, ano N-1)
+5                                 NaN                                NaN
+6                               Fonte  Autoridade Nacional de Seguran...
+7                                 NaN                                NaN
+8                       Dimensões                                    NaN
+9                          Dimensão 1  Período de referência dos dado...
+10                         Dimensão 2  Localização geográfica (Açores...
+11                         Dimensão 3  Acidentes rodoviários sem víti...
+12                                NaN                                NaN
+13                          Conceitos                                NaN
+14   Acidente só com danos materiais:  Ocorrência na via pública ou q...
+15              Acidente com vítimas:  Ocorrência na via pública ou q...
+16                     Vítima mortal:  Vítima cujo óbito ocorra no pe...
+17                      Ferido grave:  Vítima de acidente cujos danos...
+18                       Ferido leve:  Vítima de acidente que não sej...
+19                                NaN                                NaN
+20  Primeiro período disponível da...                    janeiro de 2025
+21  Último período disponível da s...                     agosto de 2026
+=== folha 'Sinais Convencionais' (27, 2)
+                                    0                                  1
+0   Sinais convencionais por ausên...                                NaN
+1                                   …                  Dado confidencial
+2                                   -         Dado nulo ou não aplicável
+3                                   x                Dado não disponível
+4                                   o  Dado inferior a metade do módu...
+5                                   ∞                           Infinito
+6   Sinais convencionais adicionai...                                NaN
+7                                  //                    Dado preliminar
+8                                   &                    Dado provisório
+9                                   »                      Dado previsto
+10                                  *                   Dado rectificado
+11                                  §  Desvio do padrão de qualidade/...
+12                                  “                         Estimativa
+13                                 “E        Dado estimado pelo Eurostat
+14                                  ┴    Quebra de série/comparabilidade
+15                                  i           Mais informação em anexo
+16      Sinais convencionais diversos                                NaN
+17                                  µ                              Média
+18                                  =                              Igual
+19                                  >                          Maior que
+20                                  ≥                     Maior ou igual
+21                                  <                          Menor que
+22                                  ≤                     Menor ou igual
+23                                  %                        Percentagem
+24                                  ‰                         Permilagem
+25                                  ∑                            Soma de
+26                                  ≠                          Diferente

@@ -1,0 +1,58 @@
+# https://srea.azores.gov.pt/wp-content/uploads/2026/11/MontanhaPico.xlsx (2026-11-16 12:14)
+=== folha 'MontanhaPico' (47, 15)
+                                   0     1    2    3     4     5     6     7      8      9     10    11   12   13                  14
+0                                 NaN   NaN  NaN  NaN   NaN   NaN   NaN   NaN    NaN    NaN   NaN   NaN  NaN  NaN                 NaN
+1                                 NaN   NaN  NaN  NaN   NaN   NaN   NaN   NaN    NaN    NaN   NaN   NaN  NaN  NaN                 NaN
+2                                 NaN   NaN  NaN  NaN   NaN   NaN   NaN   NaN    NaN    NaN   NaN   NaN  NaN  NaN                 NaN
+3         Região Autónoma dos Açores    NaN  NaN  NaN   NaN   NaN   NaN   NaN    NaN    NaN   NaN   NaN  NaN  NaN                 NaN
+4                                 NaN   NaN  NaN  NaN   NaN   NaN   NaN   NaN    NaN    NaN   NaN   NaN  NaN  NaN                 NaN
+5                    Montanha do Pico   NaN  NaN  NaN   NaN   NaN   NaN   NaN    NaN    NaN   NaN   NaN  NaN  NaN                 NaN
+6                                 NaN   NaN  NaN  NaN   NaN   NaN   NaN   NaN    NaN    NaN   NaN   NaN  NaN  NaN                 NaN
+7   Montanha do Pico - subidas e v...   NaN  NaN  NaN   NaN   NaN   NaN   NaN    NaN    NaN   NaN   NaN  NaN  NaN                 NaN
+8                                 NaN   NaN  NaN  NaN   NaN   NaN   NaN   NaN    NaN    NaN   NaN   NaN  NaN  NaN                 NaN
+9                                 NaN   Ano  jan  fev   mar   abr   mai   jun    jul    ago   set   out  nov  dez  Acumulado Homólogo
+10                                NaN   NaN  NaN  NaN   NaN   NaN   NaN   NaN    NaN    NaN   NaN   NaN  NaN  NaN                 NaN
+11         Subidas & Casa da Montanha  2025  196  305  1102  1950  3935  6270   9075  10451  5905  3094  962  273               39189
+12                                NaN  2026  280  265   910  2414  4946  6624  10299  11023  7294   NaN  NaN  NaN               44055
+13                     Subidas Furna   2025    5   11    56    99    95   137    196    331    93    73   36   12                1023
+14                                NaN  2026    9   14    34    71   110   152    222    272   185   NaN  NaN  NaN                1069
+15                    Subidas Cratera  2025   13   24   117   147   326   541    756    859   417   202   72   16                3200
+16                                NaN  2026   25   11    79   290   437   827   1856   2511  1119   NaN  NaN  NaN                7155
+17                   Subidas Piquinho  2025   99  179   513  1262  2504  4386   6158   7112  4238  2081  482  105               26451
+18                                NaN  2026  103  120   523  1557  3312  4423   5947   6387  4481   NaN  NaN  NaN               26853
+19         Visitas à Casa da Montanha  2025   79   91   416   442  1010  1206   1965   2149  1157   738  372  140                8515
+20                                NaN  2026  143  120   274   496  1087  1222   2274   1853  1509   NaN  NaN  NaN                8978
+21  Fonte: Secretaria Regional do ...   NaN  NaN  NaN   NaN   NaN   NaN   NaN    NaN    NaN   NaN   NaN  NaN  NaN                 NaN
+22                                NaN   NaN  NaN  NaN   NaN   NaN   NaN   NaN    NaN    NaN   NaN   NaN  NaN  NaN                 NaN
+23                                NaN   NaN  NaN  NaN   NaN   NaN   NaN   NaN    NaN    NaN   NaN   NaN  NaN  NaN                 NaN
+24  Montanha do Pico - subidas e v...   NaN  NaN  NaN   NaN   NaN   NaN   NaN    NaN    NaN   NaN   NaN  NaN  NaN                 NaN
+25                                NaN   NaN  NaN  NaN   NaN   NaN   NaN   NaN    NaN    NaN   NaN   NaN  NaN  NaN                 NaN
+26                                NaN   Ano  jan  fev   mar   abr   mai   jun    jul    ago   set   out  nov  dez  Acumulado Homólogo
+27                                NaN   NaN  NaN  NaN   NaN   NaN   NaN   NaN    NaN    NaN   NaN   NaN  NaN  NaN                 NaN
+28                              Total  2025  196  305  1102  1950  3935  6270   9075  10451  5905  3094  962  273               39189
+29                                NaN  2026  280  265   910  2414  4946  6624  10299  11023  7294   NaN  NaN  NaN               44055
+30                           Portugal  2025   62   89   311   537   878  2057   2180   2751  1577   795  179   57               10442
+31                                NaN  2026   49   69   253   669  1254  2031   2655   3006  1928   NaN  NaN  NaN               11914
+32                           Alemanha  2025    7   22   101   181   438   638    830    829   744   380   59   13                3790
+33                                NaN  2026    6   26    89   230   563   661    817    866   841   NaN  NaN  NaN                4099
+34                            Espanha  2025    1    6     7    58    84   106    139    338   131    39   11    2                 870
+35                                NaN  2026    5    0    21    68    48   154    172    346   183   NaN  NaN  NaN                 997
+36                                EUA  2025    5   12    41    67   190   282    352    229   142    95   26   10                1320
+37                                NaN  2026    5    2    32   108   271   338    371    368   283   NaN  NaN  NaN                1778
+38                             França  2025    0    5    23    48   215   345    587    824   380   141   25    4                2427
+39                                NaN  2026    8   12    26   128   315   319    647    865   390   NaN  NaN  NaN                2710
+40                        Reino Unido  2025    0    4     9    26    41    52     64     94    63    37    3    1                 353
+41                                NaN  2026    4    2    11    32    87    53     78    115    72   NaN  NaN  NaN                 454
+42                              Outra  2025   42   76   194   591  1074  1582   2946   3233  1706   869  287   46               11444
+43                                NaN  2026   60   34   203   683  1320  1844   3284   3597  2088   NaN  NaN  NaN               13113
+44                       Não responde  2025   79   91   416   442  1015  1208   1977   2153  1162   738  372  140                8543
+45                                NaN  2026  143  120   275   496  1088  1224   2275   1860  1509   NaN  NaN  NaN                8990
+46  Fonte: Secretaria Regional do ...   NaN  NaN  NaN   NaN   NaN   NaN   NaN    NaN    NaN   NaN   NaN  NaN  NaN                 NaN
+=== folha 'MetaInformação_MPico' (6, 2)
+                             0                           1
+0        Ambiente - Informação                         NaN
+1   Último período disponível:       3.º Trimestre de 2026
+2  Data da última atualização:      19 de novembro de 2026
+3                          NaN                         NaN
+4                   Designação                       Grupo
+5             Casa da Montanha  Subidas & Casa da Montanha

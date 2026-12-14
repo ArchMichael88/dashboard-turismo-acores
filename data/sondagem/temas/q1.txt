@@ -1,0 +1,19 @@
+# https://srea.azores.gov.pt/wp-content/uploads/2026/11/Q1_out_26.xlsx (2026-11-12 10:07)
+=== folha 'Q1' (16, 13)
+                                   0                                  1           2         3          4           5       6                7    8      9    10         11          12
+0                                  Q1  Total de pesca descarregada no...         NaN       NaN        NaN         NaN     NaN              NaN  NaN    NaN  NaN        NaN         NaN
+1                                 NaN                                NaN         NaN       NaN        NaN         NaN     NaN              NaN  NaN    NaN  NaN        NaN         NaN
+2                               Ilhas                             Peixes         NaN  Moluscos        NaN  Crustáceos     NaN  Outras Espécies  NaN  Algas  NaN      Total         NaN
+3                                 NaN                                 Kg           €        Kg          €          Kg       €               Kg    €     Kg    €         Kg           €
+4                                 NaN                                NaN         NaN       NaN        NaN         NaN     NaN              NaN  NaN    NaN  NaN        NaN         NaN
+5                              Açores                          375769.19  2065135.56  54668.45  420259.06        20.1  468.83                0    0      0    0  430457.74  2485863.45
+6                         Santa Maria                           17900.65    73803.83   2566.45   14839.29           0       0                0    0      0    0    20467.1    88643.12
+7                          São Miguel                           203339.2   946057.04  38060.35  311242.48           0       0                0    0      0    0  241399.55  1257299.52
+8                            Terceira                           71671.32   491837.54    1577.7   10329.53         6.1   42.64                0    0      0    0   73255.12   502209.71
+9                            Graciosa                             5941.9    94173.62    5731.3   34716.49           0       0                0    0      0    0    11673.2   128890.11
+10                          São Jorge                             8050.3    46266.03    2833.4   20141.43           0       0                0    0      0    0    10883.7    66407.46
+11                               Pico                           54094.85   180873.23   2720.15   20662.11          14  426.19                0    0      0    0      56829   201961.53
+12                              Faial                           11572.17   174302.61    1179.1    8327.73           0       0                0    0      0    0   12751.27   182630.34
+13                             Flores                               2758    51724.82         0          0           0       0                0    0      0    0       2758    51724.82
+14                              Corvo                              440.8     6096.84         0          0           0       0                0    0      0    0      440.8     6096.84
+15  Nota: Não inclui pescado rejei...                                NaN         NaN       NaN        NaN         NaN     NaN              NaN  NaN    NaN  NaN        NaN         NaN

@@ -1,0 +1,226 @@
+{
+ "hab-avaliacao": {
+  "folder": "2026/11/",
+  "name": "Valor-Mediano-da-Avaliacao-Bancario-da-Habitacao-por-Natureza-de-Alojamento-e-Municipio.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/Valor-Mediano-da-Avaliacao-Bancario-da-Habitacao-por-Natureza-de-Alojamento-e-Municipio.xlsx",
+  "modified": "2026-11-25 11:08",
+  "size": "455K"
+ },
+ "hab-credito": {
+  "folder": "2026/11/",
+  "name": "Indicadores-do-credito-a-habitacao-por-localizacao-geografica-NUTS1.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/Indicadores-do-credito-a-habitacao-por-localizacao-geografica-NUTS1.xlsx",
+  "modified": "2026-11-19 11:02",
+  "size": "50K"
+ },
+ "hab-transacoes": {
+  "folder": "2026/09/",
+  "name": "Valor-e-Transacoes-de-Alojamentos-Familiares-NUTS2024-2.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/09/Valor-e-Transacoes-de-Alojamentos-Familiares-NUTS2024-2.xlsx",
+  "modified": "2026-09-22 10:32",
+  "size": "292K"
+ },
+ "hab-edificios": {
+  "folder": "2026/11/",
+  "name": "2026_10_Edificios_Licenciados.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/2026_10_Edificios_Licenciados.xlsx",
+  "modified": "2026-12-10 11:10",
+  "size": "13K"
+ },
+ "hab-fogos": {
+  "folder": "2026/11/",
+  "name": "2026_10_Total_Novos_Fogos.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/2026_10_Total_Novos_Fogos.xlsx",
+  "modified": "2026-12-10 11:12",
+  "size": "13K"
+ },
+ "hab-construcoes": {
+  "folder": "2026/11/",
+  "name": "2026_10_Total_Construcoes_Novas_Habitacao.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/2026_10_Total_Construcoes_Novas_Habitacao.xlsx",
+  "modified": "2026-12-10 11:11",
+  "size": "13K"
+ },
+ "pop-estimativas": {
+  "folder": "2026/07/",
+  "name": "Estimativas_Populacao_Residente_2021-2025_RAA.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/07/Estimativas_Populacao_Residente_2021-2025_RAA.xlsx",
+  "modified": "2026-07-28 22:19",
+  "size": "204K"
+ },
+ "pop-projecoes": {
+  "folder": "2025/11/",
+  "name": "Projeccoes-de-Populacao-Residente-2015-2080.xls",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2025/11/Projeccoes-de-Populacao-Residente-2015-2080.xls",
+  "modified": "2025-11-05 11:44",
+  "size": "4.4M"
+ },
+ "exp-internacional": {
+  "folder": "2026/12/",
+  "name": "Comercio-Internacional-de-Bens-RAA-2026-2005.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/12/Comercio-Internacional-de-Bens-RAA-2026-2005.xlsx",
+  "modified": "2026-12-10 11:59",
+  "size": "336K"
+ },
+ "exp-carne": {
+  "folder": "2026/11/",
+  "name": "Saida-de-carne-bovina-para-o-exterior-Portal.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/Saida-de-carne-bovina-para-o-exterior-Portal.xlsx",
+  "modified": "2026-11-11 16:22",
+  "size": "15K"
+ },
+ "exp-peixe": {
+  "folder": "2026/11/",
+  "name": "Peixe-Fresco-Via-Aerea-PORTAL.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/Peixe-Fresco-Via-Aerea-PORTAL.xlsx",
+  "modified": "2026-11-11 16:43",
+  "size": "13K"
+ },
+ "q1": {
+  "folder": "2026/11/",
+  "name": "Q1_out_26.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/Q1_out_26.xlsx",
+  "modified": "2026-11-12 10:07",
+  "size": "11K"
+ },
+ "q2": {
+  "folder": "2026/11/",
+  "name": "Q2_out_26.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/Q2_out_26.xlsx",
+  "modified": "2026-11-12 10:09",
+  "size": "16K"
+ },
+ "q3": {
+  "folder": "2026/11/",
+  "name": "Q3_out_26.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/Q3_out_26.xlsx",
+  "modified": "2026-11-12 10:10",
+  "size": "15K"
+ },
+ "q4": {
+  "folder": "2026/11/",
+  "name": "Q4_out_26.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/Q4_out_26.xlsx",
+  "modified": "2026-11-12 10:11",
+  "size": "67K"
+ },
+ "q5": {
+  "folder": "2026/11/",
+  "name": "Q5_set_26.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/Q5_set_26.xlsx",
+  "modified": "2026-11-12 10:13",
+  "size": "20K"
+ },
+ "pesca-csv": {
+  "folder": "2025/12/",
+  "name": "pesca_csv.csv",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2025/12/pesca_csv.csv",
+  "modified": "2025-12-14 23:52",
+  "size": "651"
+ },
+ "preco-combustiveis": {
+  "folder": "2026/10/",
+  "name": "Combustiveis_jan2000_a_junho2026.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/10/Combustiveis_jan2000_a_junho2026.xlsx",
+  "modified": "2026-10-12 09:51",
+  "size": "778K"
+ },
+ "preco-ivcr": {
+  "folder": "2026/11/",
+  "name": "Serie-Longa-IVCR-PA-Base2021100-1.xls",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/Serie-Longa-IVCR-PA-Base2021100-1.xls",
+  "modified": "2026-11-20 10:13",
+  "size": "315K"
+ },
+ "preco-ict": {
+  "folder": "2026/11/",
+  "name": "ICT_Acores_Trimestral_a_partir_de_2019.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/ICT_Acores_Trimestral_a_partir_de_2019.xlsx",
+  "modified": "2026-11-13 00:39",
+  "size": "53K"
+ },
+ "pub-recdesp": {
+  "folder": "2026/09/",
+  "name": "Rec_Desp2025Po_.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/09/Rec_Desp2025Po_.xlsx",
+  "modified": "2026-09-22 18:33",
+  "size": "15K"
+ },
+ "pub-quadro": {
+  "folder": "2026/03/",
+  "name": "Quadro_Receita-e-Despesa_2025Prel_Publicacao.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/03/Quadro_Receita-e-Despesa_2025Prel_Publicacao.xlsx",
+  "modified": "2026-03-26 01:59",
+  "size": "15K"
+ },
+ "pub-apraa": {
+  "folder": "2025/09/",
+  "name": "Receitas-e-Despesas-APRAA-.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2025/09/Receitas-e-Despesas-APRAA-.xlsx",
+  "modified": "2025-12-14 11:40",
+  "size": "14K"
+ },
+ "pub-contas-regiao": {
+  "folder": "2025/12/",
+  "name": "Contas-por-Regiao-2021-2023Pe-Base-2021-.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2025/12/Contas-por-Regiao-2021-2023Pe-Base-2021-.xlsx",
+  "modified": "2025-12-14 12:32",
+  "size": "73K"
+ },
+ "ins": {
+  "folder": "2026/09/",
+  "name": "INS_2025_RAA_.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/09/INS_2025_RAA_.xlsx",
+  "modified": "2026-09-28 11:25",
+  "size": "136K"
+ },
+ "rmm": {
+  "folder": "2026/11/",
+  "name": "RMM-set_26.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/RMM-set_26.xlsx",
+  "modified": "2026-11-12 13:29",
+  "size": "70K"
+ },
+ "clima": {
+  "folder": "2026/04/",
+  "name": "Temperatura_Precipitacao_2026_nversao.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/04/Temperatura_Precipitacao_2026_nversao.xlsx",
+  "modified": "2026-04-23 15:54",
+  "size": "249K"
+ },
+ "vis-centros": {
+  "folder": "2026/11/",
+  "name": "CentrosAmbientais.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/CentrosAmbientais.xlsx",
+  "modified": "2026-11-16 12:08",
+  "size": "55K"
+ },
+ "vis-pico": {
+  "folder": "2026/11/",
+  "name": "MontanhaPico.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/MontanhaPico.xlsx",
+  "modified": "2026-11-16 12:14",
+  "size": "53K"
+ },
+ "vis-grutas": {
+  "folder": "2026/11/",
+  "name": "CavidadesVulcanicas.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/CavidadesVulcanicas.xlsx",
+  "modified": "2026-11-16 12:12",
+  "size": "53K"
+ },
+ "cst": {
+  "folder": "2026/12/",
+  "name": "CST_RAA_2021_2023_B21.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/12/CST_RAA_2021_2023_B21.xlsx",
+  "modified": "2026-12-10 16:07",
+  "size": "91K"
+ },
+ "sinistralidade": {
+  "folder": "2026/11/",
+  "name": "Sinistralidade-Rodoviaria-RAA.xlsx",
+  "url": "https://srea.azores.gov.pt/wp-content/uploads/2026/11/Sinistralidade-Rodoviaria-RAA.xlsx",
+  "modified": "2026-11-27 12:29",
+  "size": "106K"
+ }
+}
