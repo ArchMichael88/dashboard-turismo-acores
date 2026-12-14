@@ -1,0 +1,28 @@
+name: Testar site público (browser real)
+
+on:
+  # Só à mão (Actions > "Testar site público" > Run workflow); o resultado fica em diag/ no ramo escolhido.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm i --no-save playwright@1 && npx playwright install --with-deps chromium
+      - run: node scripts/teste_site.mjs
+      - name: Guardar resultado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f diag
+          git commit -m "Resultado do teste do site [skip ci]" || exit 0
+          git pull --rebase
+          git push
