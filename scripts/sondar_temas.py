@@ -32,6 +32,7 @@ TEMAS = {
     "preco-ivcr": r"Serie-Longa-IVCR",
     "preco-ict": r"ICT_Acores_Trimestral",
     "pub-recdesp": r"Rec_Desp",
+    "hab-transacoes-antigo": r"Valor-e-Vendas-de-Alojamentos-Familiares-Nuts-2024",
     "pub-quadro": r"Quadro_Receita-e-Despesa",
     "pub-apraa": r"Receitas-e-Despesas-APRAA",
     "pub-contas-regiao": r"Contas-por-Regiao",
@@ -76,6 +77,9 @@ def main() -> int:
         escolhidos[k] = f
         try:
             r = s.get(f["url"], timeout=120)
+            if r.ok:
+                (OUT / "raw").mkdir(exist_ok=True)
+                (OUT / "raw" / f"{k}.{f['name'].rsplit('.', 1)[1].lower()}").write_bytes(r.content)
             txt = f"# {f['url']} ({f['modified']})\n" + (dump(r.content, f["name"].rsplit('.', 1)[1].lower()) if r.ok else f"HTTP {r.status_code}")
         except Exception as e:  # noqa: BLE001
             txt = f"ERRO {e}"
