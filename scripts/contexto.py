@@ -53,7 +53,8 @@ def num(x) -> float | None:
         return None
 
 
-def ficheiros() -> dict[str, dict]:
+def ficheiros() -> dict[str, list[dict]]:
+    """Para cada tema, os ficheiros encontrados, do mais recente para o mais antigo."""
     hoje = dt.date.today()
     cat = []
     y, m = hoje.year, hoje.month
@@ -66,9 +67,9 @@ def ficheiros() -> dict[str, dict]:
     cat.sort(key=lambda f: (f["modified"], f["name"]), reverse=True)
     out = {}
     for k, p in PADROES.items():
-        f = next((f for f in cat if re.search(p, f["name"], re.I)), None)
-        if f:
-            out[k] = f
+        fs = [f for f in cat if re.search(p, f["name"], re.I)]
+        if fs:
+            out[k] = fs
     return out
 
 
@@ -163,7 +164,7 @@ def emprego(folhas: dict[str, pd.DataFrame]) -> list[dict]:
 
 def main() -> int:
     fs = ficheiros()
-    print("ficheiros:", {k: f["name"] for k, f in fs.items()})
+    print("ficheiros:", {k: f[0]["name"] for k, f in fs.items()})
     linhas, manifest = [], {}
     partes = {
         "IAE": lambda d: serie_mensal(next(v for k, v in d.items() if "IAE" in k.upper()), "CTX-IAE", "IAE"),
@@ -175,11 +176,22 @@ def main() -> int:
             print("AVISO: sem ficheiro para", k, file=sys.stderr)
             continue
         try:
-            rows = fn(ler(fs[k]))
+            # o emprego só traz 5 trimestres por ficheiro: lê também as publicações anteriores (a mais recente prevalece)
+            rows = fn(ler(fs[k][0]))
+            if k == "Emprego":
+                vistos = {(r["folha"], r["periodo"]) for r in rows}
+                for f in fs[k][1:6]:
+                    try:
+                        for r in fn(ler(f)):
+                            if (r["folha"], r["periodo"]) not in vistos:
+                                vistos.add((r["folha"], r["periodo"]))
+                                rows.append(r)
+                    except Exception as e:  # noqa: BLE001
+                        print("AVISO emprego", f["name"], e, file=sys.stderr)
             print(k, len(rows), "linhas", rows[-1] if rows else "")
             linhas += rows
             fonte = rows[0]["fonte"] if rows else f"CTX-{k}"
-            manifest[fonte] = {"name": fs[k]["name"], "url": fs[k]["url"], "modified": fs[k]["modified"]}
+            manifest[fonte] = {"name": fs[k][0]["name"], "url": fs[k][0]["url"], "modified": fs[k][0]["modified"]}
             if k == "TPA":
                 manifest["CTX-TPA-Ilha"] = manifest[fonte]
         except Exception:  # noqa: BLE001
