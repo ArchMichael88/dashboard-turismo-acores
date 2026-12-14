@@ -2,6 +2,8 @@
 
   0012088  Dormidas (N.º) por NUTS 2024 e segmento (hotelaria, AL, TER)
   0012089  Hóspedes (N.º) idem
+  0012090  Proveitos totais (milhares de €) por NUTS 2024 e tipo -> gravados em €
+  0012091  Proveitos de aposento (milhares de €) idem
 Só o total dos segmentos. Escreve data/ine_nuts.csv (fonte INE-NUTS-Dormidas | INE-NUTS-Hospedes,
 folha Total, serie Açores | Madeira | Portugal) e data/ine_nuts_manifest.json. Serve o separador KPI.
 """
@@ -17,7 +19,9 @@ import requests
 from ine_voos import API, meses_a_pedir, pedir, periodo
 
 ROOT = Path(__file__).resolve().parent.parent
-INDICADORES = {"0012088": "INE-NUTS-Dormidas", "0012089": "INE-NUTS-Hospedes"}
+INDICADORES = {"0012088": "INE-NUTS-Dormidas", "0012089": "INE-NUTS-Hospedes",
+               "0012090": "INE-NUTS-Proveitos", "0012091": "INE-NUTS-Proveitos-Aposento"}
+FATOR = {"0012090": 1000, "0012091": 1000}  # o INE publica os proveitos em milhares de euros
 REGIOES = {"PT": "Portugal", "20": "Açores", "30": "Madeira"}
 DESDE = 2023
 
@@ -43,7 +47,8 @@ def main() -> int:
                 for x in regs:
                     reg = REGIOES.get(x.get("geocod"))
                     if reg and x.get("dim_3") == "T" and x.get("valor") not in (None, ""):
-                        linhas.append({"fonte": fonte, "folha": "Total", "serie": reg, "periodo": per, "valor": float(x["valor"])})
+                        linhas.append({"fonte": fonte, "folha": "Total", "serie": reg, "periodo": per,
+                                       "valor": float(x["valor"]) * FATOR.get(varcd, 1)})
                         n += 1
         print(fonte, n, "linhas")
     if not linhas:

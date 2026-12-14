@@ -1,0 +1,12 @@
+{
+ "INE-NUTS-Dormidas": {
+  "name": "Dormidas (N.º) nos estabelecimentos de alojamento turístico por Localização geográfica (NUTS - 2024) e Segmento (alojamento turístico); Mensal - INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos",
+  "url": "https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012088&lang=PT",
+  "modified": "2026-11-17"
+ },
+ "INE-NUTS-Hospedes": {
+  "name": "Hóspedes (N.º) nos estabelecimentos de alojamento turístico por Localização geográfica (NUTS - 2024) e Segmento (alojamento turístico); Mensal - INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos",
+  "url": "https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012089&lang=PT",
+  "modified": "2026-11-17"
+ }
+}

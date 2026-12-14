@@ -80,6 +80,17 @@ jobs:
         continue-on-error: true
         run: python scripts/load_supabase.py data/ine_nuts.csv data/ine_nuts_manifest.json
 
+      # Contexto económico (IAE, ICP, IPC, pagamentos com cartão, emprego): ficheiros do SREA. Leve, todos os dias.
+      - name: Contexto económico (SREA)
+        id: ctx
+        continue-on-error: true
+        run: python scripts/contexto.py
+
+      - name: Gravar contexto económico no Supabase
+        if: steps.ctx.outcome == 'success' && env.INGEST_TOKEN != ''
+        continue-on-error: true
+        run: python scripts/load_supabase.py data/contexto.csv data/contexto_manifest.json
+
       - name: Guardar dados no repositório
         run: |
           git config user.name "github-actions[bot]"
