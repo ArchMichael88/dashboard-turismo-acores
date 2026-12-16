@@ -1928,7 +1928,7 @@
  {
   "data": "2026-12-17",
   "titulo": "Contas Regionais - principais indicadores",
-  "descricao": "2025 (provisório)",
+  "descricao": "2025 (provisório) e 2024(final)",
   "relevante": false
  },
  {
@@ -2400,9 +2400,21 @@
   "relevante": false
  },
  {
+  "data": "2027-03-18",
+  "titulo": "Estatísticas das Pescas",
+  "descricao": "fevereiro de 2027",
+  "relevante": false
+ },
+ {
   "data": "2027-03-19",
   "titulo": "Índice de Vendas do Comércio a Retalho - Produtos Alimentares",
   "descricao": "fevereiro de 2026",
+  "relevante": false
+ },
+ {
+  "data": "2027-03-22",
+  "titulo": "Estatísticas da Energia Elétrica",
+  "descricao": "fevereiro de 2027",
   "relevante": false
  },
  {
