@@ -2106,6 +2106,12 @@
   "relevante": false
  },
  {
+  "data": "2027-01-25",
+  "titulo": "Estatísticas TPA e CA",
+  "descricao": "dezembro de 2026",
+  "relevante": false
+ },
+ {
   "data": "2027-01-27",
   "titulo": "Movimento de Passageiros Marítimos, Embarcações de Recreio e Navios de Cruzeiro",
   "descricao": "dezembro de 2026",
@@ -2114,12 +2120,6 @@
  {
   "data": "2027-01-27",
   "titulo": "Valor Mediano da Avaliação Bancário da Habitação",
-  "descricao": "dezembro de 2026",
-  "relevante": false
- },
- {
-  "data": "2027-01-28",
-  "titulo": "Estatísticas TPA e CA",
   "descricao": "dezembro de 2026",
   "relevante": false
  },
@@ -2414,6 +2414,12 @@
  {
   "data": "2027-03-22",
   "titulo": "Estatísticas da Energia Elétrica",
+  "descricao": "fevereiro de 2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-03-25",
+  "titulo": "Estatísticas TPA e CA",
   "descricao": "fevereiro de 2027",
   "relevante": false
  },
