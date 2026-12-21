@@ -2406,6 +2406,12 @@
   "relevante": false
  },
  {
+  "data": "2027-03-18",
+  "titulo": "Indicador de Taxas de Juro Implícitas no Crédito à Habitação",
+  "descricao": "fevereiro de 2027",
+  "relevante": false
+ },
+ {
   "data": "2027-03-19",
   "titulo": "Índice de Vendas do Comércio a Retalho - Produtos Alimentares",
   "descricao": "fevereiro de 2026",
@@ -2541,6 +2547,12 @@
   "data": "2027-12-10",
   "titulo": "Rendimento e Condições de Vida",
   "descricao": "2027",
+  "relevante": false
+ },
+ {
+  "data": "2027-12-16",
+  "titulo": "Contas Regionais - principais indicadores",
+  "descricao": "2026 (provisório) e 2025 (final)",
   "relevante": false
  }
 ]

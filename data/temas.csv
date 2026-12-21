@@ -2929,6 +2929,21 @@ HAB-Credito,Capital em Dívida (€),Madeira,2026-10,74344.0
 HAB-Credito,Prestação Total (€),Madeira,2026-10,418.0
 HAB-Credito,Capital Amortizado (€),Madeira,2026-10,214.0
 HAB-Credito,Juros Totais (€),Madeira,2026-10,204.0
+HAB-Credito,Taxa de juro implícita (%),Portugal,2026-11,3.278
+HAB-Credito,Capital em Dívida (€),Portugal,2026-11,82129.0
+HAB-Credito,Prestação Total (€),Portugal,2026-11,432.0
+HAB-Credito,Capital Amortizado (€),Portugal,2026-11,210.0
+HAB-Credito,Juros Totais (€),Portugal,2026-11,222.0
+HAB-Credito,Taxa de juro implícita (%),Açores,2026-11,3.37
+HAB-Credito,Capital em Dívida (€),Açores,2026-11,63486.0
+HAB-Credito,Prestação Total (€),Açores,2026-11,345.0
+HAB-Credito,Capital Amortizado (€),Açores,2026-11,169.0
+HAB-Credito,Juros Totais (€),Açores,2026-11,176.0
+HAB-Credito,Taxa de juro implícita (%),Madeira,2026-11,3.396
+HAB-Credito,Capital em Dívida (€),Madeira,2026-11,74829.0
+HAB-Credito,Prestação Total (€),Madeira,2026-11,423.0
+HAB-Credito,Capital Amortizado (€),Madeira,2026-11,214.0
+HAB-Credito,Juros Totais (€),Madeira,2026-11,209.0
 HAB-Transacoes,Valor (€),Portugal,2016-T1,3001077000.0
 HAB-Transacoes,Número,Portugal,2016-T1,24926.0
 HAB-Transacoes,Valor (€),Açores,2016-T1,32783000.0
