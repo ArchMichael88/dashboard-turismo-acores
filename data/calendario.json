@@ -2112,7 +2112,7 @@
   "relevante": false
  },
  {
-  "data": "2027-01-27",
+  "data": "2027-01-26",
   "titulo": "Movimento de Passageiros Marítimos, Embarcações de Recreio e Navios de Cruzeiro",
   "descricao": "dezembro de 2026",
   "relevante": true
@@ -2328,7 +2328,7 @@
   "relevante": false
  },
  {
-  "data": "2027-02-26",
+  "data": "2027-02-25",
   "titulo": "Movimento de Passageiros Marítimos, Embarcações de Recreio e Navios de Cruzeiro",
   "descricao": "janeiro de 2027",
   "relevante": true
@@ -2442,6 +2442,12 @@
   "relevante": false
  },
  {
+  "data": "2027-03-25",
+  "titulo": "Movimento de Passageiros Marítimos, Embarcações de Recreio e Navios de Cruzeiro",
+  "descricao": "fevereiro de 2027",
+  "relevante": true
+ },
+ {
   "data": "2027-03-26",
   "titulo": "Procedimento dos Défices Excessivos (PDE) - 1.ª notificação",
   "descricao": "2026",
@@ -2452,6 +2458,18 @@
   "titulo": "Venda de Cimento",
   "descricao": "fevereiro de 2027",
   "relevante": false
+ },
+ {
+  "data": "2027-03-31",
+  "titulo": "Movimento de Passageiros Terrestres",
+  "descricao": "fevereiro de 2027",
+  "relevante": true
+ },
+ {
+  "data": "2027-04-01",
+  "titulo": "Estatísticas da Atividade Turística",
+  "descricao": "fevereiro de 2027",
+  "relevante": true
  },
  {
   "data": "2027-04-09",
