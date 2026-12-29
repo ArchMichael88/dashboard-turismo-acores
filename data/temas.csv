@@ -389,6 +389,9 @@ HAB-Avaliacao,Mediana (€/m²),Moradias,2026-09,1524.0
 HAB-Avaliacao,Mediana (€/m²),Açores,2026-10,1613.0
 HAB-Avaliacao,Mediana (€/m²),Apartamentos,2026-10,2355.0
 HAB-Avaliacao,Mediana (€/m²),Moradias,2026-10,1518.0
+HAB-Avaliacao,Mediana (€/m²),Açores,2026-11,1643.0
+HAB-Avaliacao,Mediana (€/m²),Apartamentos,2026-11,2350.0
+HAB-Avaliacao,Mediana (€/m²),Moradias,2026-11,1529.0
 HAB-Avaliacao,Mediana (€/m²),Angra do Heroísmo,2016-01,774.0
 HAB-Avaliacao,Mediana (€/m²),Ponta Delgada,2016-01,800.0
 HAB-Avaliacao,Mediana (€/m²),Ribeira Grande,2016-01,678.0
@@ -979,6 +982,11 @@ HAB-Avaliacao,Mediana (€/m²),Horta,2026-10,1562.0
 HAB-Avaliacao,Mediana (€/m²),Ponta Delgada,2026-10,2208.0
 HAB-Avaliacao,Mediana (€/m²),Ribeira Grande,2026-10,1722.0
 HAB-Avaliacao,Mediana (€/m²),Vila da Praia da Vitória,2026-10,1384.0
+HAB-Avaliacao,Mediana (€/m²),Angra do Heroísmo,2026-11,1463.0
+HAB-Avaliacao,Mediana (€/m²),Horta,2026-11,1532.0
+HAB-Avaliacao,Mediana (€/m²),Ponta Delgada,2026-11,2174.0
+HAB-Avaliacao,Mediana (€/m²),Ribeira Grande,2026-11,1784.0
+HAB-Avaliacao,Mediana (€/m²),Vila da Praia da Vitória,2026-11,1448.0
 HAB-Credito,Taxa de juro implícita (%),Portugal,2016-01,1.197
 HAB-Credito,Capital em Dívida (€),Portugal,2016-01,52096.0
 HAB-Credito,Prestação Total (€),Portugal,2016-01,240.0
