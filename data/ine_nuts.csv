@@ -1,5 +1,4 @@
 fonte,folha,serie,periodo,valor
-INE-NUTS-Dormidas,Total,Açores,2025-09,361397.0
 INE-NUTS-Dormidas,Total,Açores,2025-10,269707.0
 INE-NUTS-Dormidas,Total,Açores,2025-11,147045.0
 INE-NUTS-Dormidas,Total,Açores,2025-12,94168.0
@@ -13,7 +12,6 @@ INE-NUTS-Dormidas,Total,Açores,2026-07,419934.0
 INE-NUTS-Dormidas,Total,Açores,2026-08,449130.0
 INE-NUTS-Dormidas,Total,Açores,2026-09,355594.0
 INE-NUTS-Dormidas,Total,Açores,2026-10,258702.0
-INE-NUTS-Dormidas,Total,Madeira,2025-09,912583.0
 INE-NUTS-Dormidas,Total,Madeira,2025-10,903361.0
 INE-NUTS-Dormidas,Total,Madeira,2025-11,733461.0
 INE-NUTS-Dormidas,Total,Madeira,2025-12,623029.0
@@ -27,7 +25,6 @@ INE-NUTS-Dormidas,Total,Madeira,2026-07,1005153.0
 INE-NUTS-Dormidas,Total,Madeira,2026-08,1043122.0
 INE-NUTS-Dormidas,Total,Madeira,2026-09,919627.0
 INE-NUTS-Dormidas,Total,Madeira,2026-10,887997.0
-INE-NUTS-Dormidas,Total,Portugal,2025-09,8509433.0
 INE-NUTS-Dormidas,Total,Portugal,2025-10,7712397.0
 INE-NUTS-Dormidas,Total,Portugal,2025-11,5036891.0
 INE-NUTS-Dormidas,Total,Portugal,2025-12,4260786.0
@@ -41,7 +38,6 @@ INE-NUTS-Dormidas,Total,Portugal,2026-07,9583880.0
 INE-NUTS-Dormidas,Total,Portugal,2026-08,10887648.0
 INE-NUTS-Dormidas,Total,Portugal,2026-09,8646738.0
 INE-NUTS-Dormidas,Total,Portugal,2026-10,7963863.0
-INE-NUTS-Hospedes,Total,Açores,2025-09,115134.0
 INE-NUTS-Hospedes,Total,Açores,2025-10,89251.0
 INE-NUTS-Hospedes,Total,Açores,2025-11,52497.0
 INE-NUTS-Hospedes,Total,Açores,2025-12,37912.0
@@ -55,7 +51,6 @@ INE-NUTS-Hospedes,Total,Açores,2026-07,126280.0
 INE-NUTS-Hospedes,Total,Açores,2026-08,135009.0
 INE-NUTS-Hospedes,Total,Açores,2026-09,112019.0
 INE-NUTS-Hospedes,Total,Açores,2026-10,83830.0
-INE-NUTS-Hospedes,Total,Madeira,2025-09,198533.0
 INE-NUTS-Hospedes,Total,Madeira,2025-10,200705.0
 INE-NUTS-Hospedes,Total,Madeira,2025-11,156990.0
 INE-NUTS-Hospedes,Total,Madeira,2025-12,136859.0
@@ -69,7 +64,6 @@ INE-NUTS-Hospedes,Total,Madeira,2026-07,211957.0
 INE-NUTS-Hospedes,Total,Madeira,2026-08,219332.0
 INE-NUTS-Hospedes,Total,Madeira,2026-09,201744.0
 INE-NUTS-Hospedes,Total,Madeira,2026-10,204928.0
-INE-NUTS-Hospedes,Total,Portugal,2025-09,3294084.0
 INE-NUTS-Hospedes,Total,Portugal,2025-10,3076729.0
 INE-NUTS-Hospedes,Total,Portugal,2025-11,2171584.0
 INE-NUTS-Hospedes,Total,Portugal,2025-12,1933858.0
@@ -83,7 +77,6 @@ INE-NUTS-Hospedes,Total,Portugal,2026-07,3387939.0
 INE-NUTS-Hospedes,Total,Portugal,2026-08,3876059.0
 INE-NUTS-Hospedes,Total,Portugal,2026-09,3358651.0
 INE-NUTS-Hospedes,Total,Portugal,2026-10,3207923.0
-INE-NUTS-Proveitos,Total,Açores,2025-09,33716000.0
 INE-NUTS-Proveitos,Total,Açores,2025-10,20348000.0
 INE-NUTS-Proveitos,Total,Açores,2025-11,8700000.0
 INE-NUTS-Proveitos,Total,Açores,2025-12,6587000.0
@@ -98,7 +91,6 @@ INE-NUTS-Proveitos,Total,Açores,2026-08,46079000.0
 INE-NUTS-Proveitos,Total,Açores,2026-09,34391000.0
 INE-NUTS-Proveitos,Total,Açores,2026-10,20241000.0
 INE-NUTS-Proveitos,Total,Açores,2026-11,9401000.0
-INE-NUTS-Proveitos,Total,Madeira,2025-09,89403000.0
 INE-NUTS-Proveitos,Total,Madeira,2025-10,81147000.0
 INE-NUTS-Proveitos,Total,Madeira,2025-11,60145000.0
 INE-NUTS-Proveitos,Total,Madeira,2025-12,60224000.0
@@ -113,7 +105,6 @@ INE-NUTS-Proveitos,Total,Madeira,2026-08,112051000.0
 INE-NUTS-Proveitos,Total,Madeira,2026-09,95811000.0
 INE-NUTS-Proveitos,Total,Madeira,2026-10,86713000.0
 INE-NUTS-Proveitos,Total,Madeira,2026-11,60511000.0
-INE-NUTS-Proveitos,Total,Portugal,2025-09,839087000.0
 INE-NUTS-Proveitos,Total,Portugal,2025-10,688400000.0
 INE-NUTS-Proveitos,Total,Portugal,2025-11,391272000.0
 INE-NUTS-Proveitos,Total,Portugal,2025-12,334953000.0
@@ -128,7 +119,6 @@ INE-NUTS-Proveitos,Total,Portugal,2026-08,1059783000.0
 INE-NUTS-Proveitos,Total,Portugal,2026-09,889301000.0
 INE-NUTS-Proveitos,Total,Portugal,2026-10,746576000.0
 INE-NUTS-Proveitos,Total,Portugal,2026-11,391523000.0
-INE-NUTS-Proveitos-Aposento,Total,Açores,2025-09,27421000.0
 INE-NUTS-Proveitos-Aposento,Total,Açores,2025-10,15176000.0
 INE-NUTS-Proveitos-Aposento,Total,Açores,2025-11,5757000.0
 INE-NUTS-Proveitos-Aposento,Total,Açores,2025-12,3933000.0
@@ -143,7 +133,6 @@ INE-NUTS-Proveitos-Aposento,Total,Açores,2026-08,38065000.0
 INE-NUTS-Proveitos-Aposento,Total,Açores,2026-09,27958000.0
 INE-NUTS-Proveitos-Aposento,Total,Açores,2026-10,15188000.0
 INE-NUTS-Proveitos-Aposento,Total,Açores,2026-11,6495000.0
-INE-NUTS-Proveitos-Aposento,Total,Madeira,2025-09,65053000.0
 INE-NUTS-Proveitos-Aposento,Total,Madeira,2025-10,57950000.0
 INE-NUTS-Proveitos-Aposento,Total,Madeira,2025-11,41731000.0
 INE-NUTS-Proveitos-Aposento,Total,Madeira,2025-12,41466000.0
@@ -158,7 +147,6 @@ INE-NUTS-Proveitos-Aposento,Total,Madeira,2026-08,82117000.0
 INE-NUTS-Proveitos-Aposento,Total,Madeira,2026-09,69432000.0
 INE-NUTS-Proveitos-Aposento,Total,Madeira,2026-10,61195000.0
 INE-NUTS-Proveitos-Aposento,Total,Madeira,2026-11,41869000.0
-INE-NUTS-Proveitos-Aposento,Total,Portugal,2025-09,657177000.0
 INE-NUTS-Proveitos-Aposento,Total,Portugal,2025-10,519777000.0
 INE-NUTS-Proveitos-Aposento,Total,Portugal,2025-11,287580000.0
 INE-NUTS-Proveitos-Aposento,Total,Portugal,2025-12,235250000.0
